@@ -1,0 +1,48 @@
+{
+  "source": "auto_world_macro_crypto_divergence",
+  "detector": "world_macro_crypto_divergence",
+  "archetype": "macro",
+  "category": "全球宏观Delta·美股vs加密背离",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261128/e1b0395f15f5474c8ee346b3314595e7.png"
+  ],
+  "published_text": "把全球盘面拉平对照一下：标普500 报 7,297（+1.70%）、纳指 +1.05%、道指 +3.42%，同期 $BTC 报 59,768（-2.89%）\n​\n风险偏好这条腿美股已经先走了，加密这边明显滞涨劈叉 4.6 个点，典型的“外部没崩、内部去杠杆”错杀格局；外围锚定 VIX 23.8、美债10Y 4.94%、美元DXY 104.01\n​\n用 Delta 思维做单别只盯一根 K 线：$BTC 上沿盯 62,207 补涨确认，下沿 58,750 破位才是真失效，顺带对照 $ETH（1,657）的强弱弹性做配对更划算",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_macro(+10)",
+      "trade_prompt(+10)",
+      "first_person(+6)"
+    ]
+  },
+  "learned_boost": 1,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动5.9%",
+      "15个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪10",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393055685585536,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393055685585536?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T07:47:40.827Z",
+  "published_bj": "2026-11-28 15:47:40 BJ"
+}

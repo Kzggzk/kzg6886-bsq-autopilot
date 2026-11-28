@@ -1,0 +1,73 @@
+{
+  "updated_at": "2026-11-28T07:47:34.764Z",
+  "mature_sample_count": 17,
+  "baseline_median_views": 3989,
+  "pending_6h": 0,
+  "theme_multipliers": {
+    "macro_equities": 1,
+    "options_deribit": 0.91,
+    "fng_sentiment": 1.03,
+    "etf_capital_flow": 1.27,
+    "funding_squeeze": 1.15,
+    "intraday_reversal": 1.08
+  },
+  "top_human_themes": [
+    "etf_capital_flow",
+    "funding_squeeze"
+  ],
+  "detector_boosts": {
+    "world_macro_crypto_divergence": 1,
+    "deribit_options_pain_delta": 0,
+    "fng_extreme_positioning_delta": 1,
+    "oi_funding_snapshot_delta": 2,
+    "binance_official_event_alpha": 2,
+    "world_headline_desk_take": 2,
+    "session_liquidity_clock_delta": 1,
+    "relative_strength_pair_delta": 2,
+    "intraday_reversal_delta_tape": 2,
+    "neg_funding_basis": 2,
+    "ls_crowding_radar": 2,
+    "crowded_pos_funding_vs_spot": 2,
+    "volume_dominance_bstocks": 0,
+    "whale_quiet_volume": 2,
+    "eth_btc_leverage_density": 2,
+    "taker_flow_imbalance": 2,
+    "oversold_capitulation_watch": 2,
+    "defillama_protocol_rev": 4,
+    "defillama_stablecoin_flow": 4,
+    "defillama_chain_tvl_rotation": 4,
+    "cross_asset_macro_tape": 0
+  },
+  "recent_winners": [
+    {
+      "id": "391969203952265",
+      "views": 9792,
+      "likes": 8,
+      "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
+    },
+    {
+      "id": "391786984503968",
+      "views": 5677,
+      "likes": 3,
+      "snippet": "ETH周一还冲到1842美元，我还以为这波能缓口气呢，收盘就掉回1709，周二又跌到1675美元，离2000还差325美"
+    },
+    {
+      "id": "392323414857121",
+      "views": 5418,
+      "likes": 29,
+      "snippet": "帖9 的开关兑现了一半：价格那条腿是回来了，资金那条腿压根没动。BTC 周三早上被 PCE 和关税提案砸到 57300 "
+    },
+    {
+      "id": "392676457135686",
+      "views": 5065,
+      "likes": 7,
+      "snippet": "BTC站回6万上方了，现价61710美元，Finnhub 13:52 CST快照，比周三低点57300上来7.7%，我总"
+    },
+    {
+      "id": "391979068784776",
+      "views": 4922,
+      "likes": 2,
+      "snippet": "币安合约刚刷出极端负费率信号，$BIGTIME 资金费率跌穿 -2.000%（现价 0.00614，24h +50.7%"
+    }
+  ]
+}
