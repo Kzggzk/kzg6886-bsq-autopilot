@@ -24,6 +24,7 @@ const THEME_PATTERNS = {
 };
 
 const DETECTOR_THEMES = {
+  switch_callback_verdict: ["intraday_reversal", "etf_capital_flow"],
   world_macro_crypto_divergence: ["macro_equities", "intraday_reversal"],
   deribit_options_pain_delta: ["options_deribit", "funding_squeeze"],
   fng_extreme_positioning_delta: ["fng_sentiment", "funding_squeeze"],

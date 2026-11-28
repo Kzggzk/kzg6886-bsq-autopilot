@@ -17,6 +17,7 @@ const RAW_TOKEN_CARD_RE = /\{(future|spot)\}\([^)]+\)/;
 const BAD_HASHTAG_RE = /#[^\s#]*[.%][^\s#]*/g;
 const BINARY_FLIP_RE = /不是.{1,26}而是/;
 const COLON_SUBHEAD_RE = /(^|\n)\s*(核心逻辑|交易想法|关键观察|市场影响|核心看点|操作建议|总结|结论|情景一|情景二)[：:]/;
+const PREACHY_AI_RE = /(老交易员[看从]|专业盘面从不|专业盯盘永远|用\s*Delta\s*思维做单|短线放进自选)/i;
 const HYPE_REDLINE_RE = /(必涨|稳赚|稳赢|保本|闭眼梭哈|全仓梭哈|百倍必到|躺赚)/;
 const IM_DIVERSION_RE = /(加我微信|加微|vx[:：]|V信|电报群|加tg|私信领|拉群)/i;
 const ANTI_BINANCE_RE = /(币安跑路|币安暴雷|币安拔网线|币安割韭菜|币安造假|币安诈骗|币安完蛋)/;
@@ -73,10 +74,10 @@ export function computeEvScore(text, meta = {}) {
   const hasZwsp = text.includes("\n\u200b\n");
   const hasImages = Array.isArray(meta.images) && meta.images.length > 0;
 
-  if (len >= 110 && len <= 275) {
+  if (len >= 110 && len <= 285) {
     score += 12;
     reasons.push("len_knife(+12)");
-  } else if (len > 275 && len <= 410) {
+  } else if (len > 285 && len <= 420) {
     score += 7;
     reasons.push("len_mid(+7)");
   } else {
@@ -100,21 +101,21 @@ export function computeEvScore(text, meta = {}) {
     score += 12;
     reasons.push("data_chart(+12)");
   }
-  if (/(Top\s?\d+|前[十五三]|排行|榜单|对比|分化|反超|劈叉|背离)/i.test(text) || meta.archetype === "ranking") {
+  if (/(Top\s?\d+|前[十五三]|排行|榜单|对比|分化|反超|劈叉|背离|各说各话)/i.test(text) || meta.archetype === "ranking") {
     score += 11;
     reasons.push("ranking_or_div(+11)");
   }
-  if (/(解锁|悬崖解锁|抛压|流通量|期权|Put\/Call|Deribit|恐惧贪婪)/i.test(text) || meta.archetype === "unlock" || meta.archetype === "macro") {
+  if (/(解锁|悬崖解锁|抛压|流通量|期权|Put\/Call|Deribit|恐惧贪婪|开关|重新计价|第二条腿)/i.test(text) || meta.archetype === "unlock" || meta.archetype === "macro") {
     score += 10;
-    reasons.push("catalyst_macro(+10)");
+    reasons.push("catalyst_switch(+10)");
   }
-  if (/(费率|贴水|溢价|爆仓|逼空|关口|回踩|支撑|阻力|放量|插针|成交额|日内高|前高|强弱|主动买|多头账户|空头账户|OI|持仓|盈亏比|失效|止损|变盘|蓄力|补涨|VIX|美债)/i.test(text)) {
+  if (/(费率|贴水|溢价|爆仓|逼空|关口|回踩|支撑|阻力|放量|插针|成交额|日内高|低点|前高|强弱|主动买|多头账户|空头账户|OI|持仓|盈亏比|失效|止损|变盘|蓄力|补涨|VIX|美债|承接|站稳|跌破)/i.test(text)) {
     score += 10;
     reasons.push("trade_prompt(+10)");
   }
-  if (/(我拉了|我刚翻了|我算了|我看下来|盯了|顺手拉|我查了|刚扫了一圈|扫一眼|拉了一遍|拉平|刚刷了|说白了|盘口给|对照)/.test(text)) {
+  if (/(我拉了|我刚翻了|我算了|我看下来|盯了|顺手拉|我查了|刚扫了一圈|扫一眼|拉了一遍|拉平|刚刷了|我总觉得|我还寻思|我先不赌|没敢跟着|饼子|开关)/.test(text)) {
     score += 6;
-    reasons.push("first_person(+6)");
+    reasons.push("kzg_voice(+6)");
   }
   if (text.endsWith("。")) {
     score -= 8;
@@ -131,7 +132,8 @@ export async function fetchLiveProfilePosts(uid = CONFIG.uid, targetCount = CONF
   const posts = [];
   const seenIds = new Set();
   let timeOffset = -1;
-  for (let page = 0; page < 6 && posts.length < targetCount; page++) {
+  const maxPages = Math.max(6, Math.ceil(targetCount / 20) + 1);
+  for (let page = 0; page < maxPages && posts.length < targetCount; page++) {
     const url = `https://www.binance.com/bapi/composite/v2/friendly/pgc/content/queryUserProfilePageContentsWithFilter?targetSquareUid=${encodeURIComponent(uid)}&timeOffset=${timeOffset}&filterType=ALL&pageSize=30&_t=${Date.now()}`;
     const res = await fetch(url, {
       headers: {
@@ -145,10 +147,12 @@ export async function fetchLiveProfilePosts(uid = CONFIG.uid, targetCount = CONF
     const json = await res.json();
     const list = json?.data?.contents || [];
     if (!list.length) break;
+    let added = 0;
     for (const v of list) {
       const id = String(v.id || "");
       if (!id || seenIds.has(id)) continue;
       seenIds.add(id);
+      added++;
       const rawTs = Number(v.firstReleaseTime || v.createTime || v.latestReleaseTime || 0);
       const tsMs = rawTs > 1e12 ? rawTs : rawTs * 1000;
       posts.push({
@@ -167,7 +171,7 @@ export async function fetchLiveProfilePosts(uid = CONFIG.uid, targetCount = CONF
       });
     }
     const nextOffset = json?.data?.timeOffset;
-    if (!nextOffset || nextOffset === timeOffset || !json?.data?.isExistSecondPage) break;
+    if (!nextOffset || nextOffset === timeOffset || added === 0) break;
     timeOffset = nextOffset;
   }
   return posts;
@@ -191,6 +195,7 @@ export function lintItem(item) {
   if (ANTI_BINANCE_RE.test(text)) errors.push("Violates L0 brand safety red line");
   if (BINARY_FLIP_RE.test(text)) errors.push("Lieflat lint: avoid 不是…而是…");
   if (COLON_SUBHEAD_RE.test(text)) errors.push("Lieflat lint: avoid colon subheads");
+  if (PREACHY_AI_RE.test(text)) errors.push("KZG voice lint: avoid preachy AI phrasing");
   if (text.endsWith("。")) errors.push("Lieflat lint: remove trailing 。");
   if (!text.includes("\n\u200b\n")) errors.push("Missing zero-width blank lines");
 

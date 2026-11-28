@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
- * 21-Detector Global Situational Awareness + Pro-Trading Delta-Thinking Alpha Engine (v3.0)
- * Tailored to @KZG6886's signature voice:
- *   - World macro/equities/rates/options/sentiment situational awareness
- *   - Pro-trading Delta Thinking (price leg vs flow leg, snapshot ΔOI/ΔFunding, pain trade, invalidation levels)
- *   - Self-learning priority boosts from @KZG6886's live top-performing posts
- *   - Dynamic Bloomberg-grade dark charts (ls_radar | protocol_rev | stablecoin_flow | macro_delta)
+ * 22-Detector @KZG6886 Authentic Voice + Global Situational Awareness + Delta-Thinking Alpha Engine (v3.1)
+ * Modeled directly on @KZG6886's 5K-13K view corpus:
+ *   - Cold-open verdict with hard numbers (zero preachy AI openers/closers)
+ *   - "价格腿 vs 资金腿" Delta Thinking & colloquial desk skepticism
+ *   - Crisp binary "开关" (if-then invalidation & re-pricing triggers)
+ *   - Continuous thread callback via state.last_switch (switch_callback_verdict)
+ *   - Self-learning priority boosts from ALL 120 live @KZG6886 posts
  */
 
 const P = (...paras) => paras.join("\n\u200b\n");
@@ -52,15 +53,15 @@ function safeCategory(cat) {
 
 function summarizeHeadlineZh(h) {
   const t = h.title || "";
-  if (/dow|s&p 500|nasdaq|stock|wall street/i.test(t)) return `华尔街风向刚更新：“${t.slice(0, 62)}”`;
-  if (/gdp|cpi|pce|fed|inflation|tariff|trump|rate/i.test(t)) return `全球宏观刚刷出重磅变量：“${t.slice(0, 62)}”`;
-  if (/bitcoin|btc|death cross|etf|crypto/i.test(t)) return `海外加密头版正在炒这条：“${t.slice(0, 62)}”`;
-  return `外盘刚刷出新动态：“${t.slice(0, 62)}”`;
+  if (/dow|s&p 500|nasdaq|stock|wall street/i.test(t)) return `华尔街刚甩出一条新盘面：“${t.slice(0, 62)}”`;
+  if (/gdp|cpi|pce|fed|inflation|tariff|trump|rate/i.test(t)) return `宏观这边刚冒出新变量：“${t.slice(0, 62)}”`;
+  if (/bitcoin|btc|death cross|etf|crypto/i.test(t)) return `海外加密头版都在炒这条：“${t.slice(0, 62)}”`;
+  return `外盘刚刷到一条消息：“${t.slice(0, 62)}”`;
 }
 
 /**
  * Generate ranked candidate posts from live global + market data snapshot.
- * Applies self-learned boosts from voiceMemory (all @KZG6886 live posts).
+ * Applies self-learned boosts from voiceMemory (all 120 live @KZG6886 posts).
  */
 export function generateCandidates(data, state = {}, voiceMemory = {}) {
   const candidates = [];
@@ -79,7 +80,44 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
   const nvda = enrichedMap.get("NVDAUSDT") || perps.find((x) => x.symbol === "NVDAUSDT");
 
   // =========================================================================
-  // NEW v3.0 DETECTORS: WORLD SITUATIONAL AWARENESS + PRO-TRADING DELTA THINKING
+  // #0 SIGNATURE @KZG6886 SWITCH CALLBACK DETECTOR (9K-13K view DNA!)
+  // =========================================================================
+  const sw = state.last_switch;
+  if (sw && sw.symbol && sw.ts && sw.levelHigh && sw.levelLow) {
+    const ageH = (Date.now() - Date.parse(sw.ts)) / 3600000;
+    const live = enrichedMap.get(sw.symbol);
+    if (live && ageH >= 1.2 && ageH <= 12) {
+      const brokeUp = live.mark >= sw.levelHigh;
+      const brokeDn = live.mark <= sw.levelLow;
+      const moveFromRef = sw.refPrice ? ((live.mark - sw.refPrice) / sw.refPrice) * 100 : 0;
+      if (brokeUp || brokeDn || Math.abs(moveFromRef) >= 1.2) {
+        const verdict = brokeUp
+          ? `前面留的开关先兑现了一半：${live.ticker} 已经顶过 ${fmtPrice(sw.levelHigh)}，现价 ${fmtPrice(live.mark)}（较当时 ${fmtSigned(moveFromRef)}）`
+          : brokeDn
+            ? `前面留的开关今天给答案了：${live.ticker} 还是没守住 ${fmtPrice(sw.levelLow)}，直接掉到 ${fmtPrice(live.mark)}（较当时 ${fmtSigned(moveFromRef)}）`
+            : `前面留的开关还在磨：${live.ticker} 在 ${fmtPrice(sw.levelLow)}–${fmtPrice(sw.levelHigh)} 里来回晃，现价 ${fmtPrice(live.mark)}（较当时 ${fmtSigned(moveFromRef)}）`;
+        const flowCheck = live.takerRatio !== null
+          ? `但把资金那条腿翻出来看，1h 主动买卖比 ${live.takerRatio.toFixed(2)}、资金费率 ${fmtSigned(live.fundPct, 4)}、多头账户 ${live.longPct?.toFixed(1) ?? "--"}%，${brokeUp && live.takerRatio < 1.0 ? "价格先弹、资金没跟的老毛病还在，我先不跟着嗨" : brokeDn ? "承接还是没回来，下面区间得重新计价" : "多空还在搁这各说各话"}`
+          : `眼下资金费率 ${fmtSigned(live.fundPct, 4)}、合约 OI ${live.oiUsdM ? fmtUsdM(live.oiUsdM) : "--"}，承接真伪还没彻底摊牌`;
+        candidates.push({
+          detector: "switch_callback_verdict",
+          archetype: "trade_tape",
+          category: "开关复盘·前帖兑现追踪",
+          primaryTicker: live.ticker,
+          priority: brokeUp || brokeDn ? 97 : 88,
+          switchMeta: { symbol: live.symbol, ticker: live.ticker, refPrice: live.mark, levelHigh: live.high, levelLow: live.low },
+          text: P(
+            verdict,
+            flowCheck,
+            `新开关重新划死：放量站稳 ${fmtPrice(live.high)} 才算第二条腿齐，收盘再破 ${fmtPrice(live.low)} 下面直接重新计价，没给答案前我先不赌方向`
+          ),
+        });
+      }
+    }
+  }
+
+  // =========================================================================
+  // WORLD SITUATIONAL AWARENESS + KZG DELTA THINKING DETECTORS
   // =========================================================================
 
   // A1. Global Macro vs Crypto Cross-Asset Divergence (Chart-eligible: macro_delta!)
@@ -100,7 +138,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       gold ? { label: "COMEX 黄金", pct: gold.chgPct, price: `$${fmtPrice(gold.price)}`, note: `避险资金锚`, group: "macro" } : null,
       oil ? { label: "WTI 原油", pct: oil.chgPct, price: `$${fmtPrice(oil.price)}`, note: `通胀预期先行指标`, group: "macro" } : null,
       nvda ? { label: "$NVDA 芯片锚", pct: nvda.chgPct, price: `$${fmtPrice(nvda.mark)}`, note: `币安合约 ${fmtUsdM(nvda.volM)}`, group: "macro" } : null,
-      { label: "$BTC 大饼", pct: btc.chgPct, price: `$${fmtPrice(btc.mark)}`, note: `多头 ${btc.longPct?.toFixed(1) ?? "--"}% · OI $${btc.oiUsdM ? (btc.oiUsdM / 1000).toFixed(2) + "B" : "--"}`, group: "crypto" },
+      { label: "$BTC 饼子", pct: btc.chgPct, price: `$${fmtPrice(btc.mark)}`, note: `多头 ${btc.longPct?.toFixed(1) ?? "--"}% · OI $${btc.oiUsdM ? (btc.oiUsdM / 1000).toFixed(2) + "B" : "--"}`, group: "crypto" },
       { label: "$ETH 以太", pct: eth.chgPct, price: `$${fmtPrice(eth.mark)}`, note: `日内 ${fmtPrice(eth.low)}–${fmtPrice(eth.high)}`, group: "crypto" },
       sol ? { label: "$SOL 索拉纳", pct: sol.chgPct, price: `$${fmtPrice(sol.mark)}`, note: `高 Beta 弹性标的`, group: "crypto" } : null,
       bnb ? { label: "$BNB 平台锚", pct: bnb.chgPct, price: `$${fmtPrice(bnb.mark)}`, note: `相对抗跌度基准`, group: "crypto" } : null,
@@ -119,16 +157,21 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       footer: `数据源：Yahoo Finance / Binance Futures / Deribit / Alternative.me (${bjDate()} ${bjHM()} BJ)`,
     } : null;
 
-    const divNote = spread <= -1.5
-      ? `风险偏好这条腿美股已经先走了，加密这边明显滞涨劈叉 ${Math.abs(spread).toFixed(1)} 个点，典型的“外部没崩、内部去杠杆”错杀格局`
+    const opener = spread <= -1.5
+      ? `美股已经先走了，标普500 站上 ${fmtPrice(sp.price)}（${fmtSigned(sp.chgPct)}）${dj ? `、道指 ${fmtSigned(dj.chgPct)}` : ""}，饼子 $BTC 却还趴在 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct)}）`
       : spread >= 1.5
-        ? `加密跑赢标普 ${spread.toFixed(1)} 个点，独立行情走出来了，但得防美股开盘后把高 Beta 拖回均值`
-        : `美股和加密节奏贴得很紧，眼下决定方向的是宏观利率和美元脸色`;
+        ? `饼子 $BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct)}），直接甩开标普500（${fmtSigned(sp.chgPct)}）${spread.toFixed(1)} 个点，独立行情先跑出来了`
+        : `外盘和加密今天走得贴身，标普500 报 ${fmtPrice(sp.price)}（${fmtSigned(sp.chgPct)}）、纳指 ${fmtSigned(nq.chgPct)}，$BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct)}）`;
+
     const macroTail = [
       vix ? `VIX ${vix.price.toFixed(1)}` : null,
       tnx ? `美债10Y ${tnx.price.toFixed(2)}%` : null,
       dxy ? `美元DXY ${dxy.price.toFixed(2)}` : null,
     ].filter(Boolean).join("、");
+
+    const mid = spread <= -1.5
+      ? `钱回来了但先回没包袱的资产，加密这边还在内部消化杠杆，跟美股劈叉 ${Math.abs(spread).toFixed(1)} 个点${macroTail ? `；外围 ${macroTail}` : ""}`
+      : `外围 ${macroTail || "利率和美元"} 没给出单边破位信号，同期 $ETH 报 ${fmtPrice(eth.mark)}（${fmtSigned(eth.chgPct)}），强弱全写在盘面里`;
 
     candidates.push({
       detector: "world_macro_crypto_divergence",
@@ -137,10 +180,11 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: "$BTC",
       priority: (wantChart ? 99 : 91) + (Math.abs(spread) >= 2 ? 6 : 0),
       chartSpec,
+      switchMeta: { symbol: "BTCUSDT", ticker: "$BTC", refPrice: btc.mark, levelHigh: btc.high, levelLow: btc.low },
       text: P(
-        `把全球盘面拉平对照一下：标普500 报 ${fmtPrice(sp.price)}（${fmtSigned(sp.chgPct)}）、纳指 ${fmtSigned(nq.chgPct)}${dj ? `、道指 ${fmtSigned(dj.chgPct)}` : ""}，同期 $BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct)}）`,
-        `${divNote}${macroTail ? `；外围锚定 ${macroTail}` : ""}`,
-        `用 Delta 思维做单别只盯一根 K 线：$BTC 上沿盯 ${fmtPrice(btc.high)} 补涨确认，下沿 ${fmtPrice(btc.low)} 破位才是真失效，顺带对照 $ETH（${fmtPrice(eth.mark)}）的强弱弹性做配对更划算`
+        opener,
+        mid,
+        `开关很直白：$BTC 补涨站回 ${fmtPrice(btc.high)} 才算跟队成功，收盘跌破 ${fmtPrice(btc.low)} 那就是真掉队，顺手拿 $ETH（${fmtPrice(eth.mark)}）对照强弱就行`
       ),
     });
   }
@@ -149,47 +193,49 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
   if (deribit.btc && btc) {
     const db = deribit.btc;
     const de = deribit.eth;
-    const skewRead = db.pcRatio >= 0.85
-      ? `Put/Call 干到 ${db.pcRatio}，机构手里握着大量看跌保护单，向下真砸反倒容易触发做市商 Gamma 回补，别在恐慌谷底追空`
+    const skewRead = db.pcRatio >= 0.82
+      ? `Put/Call 干到 ${db.pcRatio}，底下全是堆着的看跌对冲盘，真往下砸反而容易把防守盘砸成实值回补，我是没敢在底边追空`
       : db.pcRatio <= 0.60
-        ? `Put/Call 压到 ${db.pcRatio}，看涨期权明显偏挤，冲高不放量的话上沿压力会非常黏`
-        : `Put/Call 落在 ${db.pcRatio} 的中性偏防御区间，说明大资金嘴上保守、手里仍在用期权对冲双向波动`;
+        ? `Put/Call 压到 ${db.pcRatio}，看涨仓位明显偏挤，冲高不带量的话上沿会非常黏，反弹先按超卖修复看`
+        : `Put/Call 卡在 ${db.pcRatio}，大资金手里双向保护都没撤，说明真金白银还不信单边能一口气走完`;
     candidates.push({
       detector: "deribit_options_pain_delta",
       archetype: "macro",
       category: "期权定价·Deribit痛点与对冲",
       primaryTicker: "$BTC",
       priority: 92,
+      switchMeta: { symbol: "BTCUSDT", ticker: "$BTC", refPrice: btc.mark, levelHigh: btc.high, levelLow: btc.low },
       text: P(
-        `刚翻了 Deribit 实时期权全盘：$BTC 期权总持仓高达 $${db.totalOiUsdB}B（看涨 ${db.callOi.toLocaleString()} 枚 vs 看跌 ${db.putOi.toLocaleString()} 枚），Put/Call 比报 ${db.pcRatio}${db.topExpiry ? `，最大到期压在 ${db.topExpiry.code}（$${db.topExpiry.oiUsdB}B）` : ""}`,
-        `${skewRead}${de ? `；$ETH 期权总 OI 同步报 $${de.totalOiUsdB}B（Put/Call ${de.pcRatio}）` : ""}`,
-        `专业盘面从不猜涨跌只算赔率：合约现价 ${fmtPrice(btc.mark)}（日内 ${fmtPrice(btc.low)}–${fmtPrice(btc.high)}），期权大仓位压顶期，区间两头假突破猎杀止损的概率远高于单边直冲`
+        `Deribit 上 $BTC 期权总持仓堆到 $${db.totalOiUsdB}B（看涨 ${db.callOi.toLocaleString()} 枚、看跌 ${db.putOi.toLocaleString()} 枚）${db.topExpiry ? `，最大到期压在 ${db.topExpiry.code}（$${db.topExpiry.oiUsdB}B）` : ""}`,
+        `${skewRead}${de ? `；$ETH 期权盘子同步报 $${de.totalOiUsdB}B（Put/Call ${de.pcRatio}）` : ""}`,
+        `饼子现价 ${fmtPrice(btc.mark)}，开关放在日内两头：站稳 ${fmtPrice(btc.high)} 才看抛压卸完后的真突破，收盘跌破 ${fmtPrice(btc.low)} 下面直接重新计价`
       ),
     });
   }
 
-  // A3. Fear & Greed Extreme vs Futures Positioning Divergence (Delta Thinking!)
+  // A3. Fear & Greed Extreme vs Futures Positioning Divergence
   if (fng && btc && eth) {
     const isFear = fng.today <= 25;
     const isGreed = fng.today >= 72;
-    const fngTrend = fng.delta7d < 0 ? `较 7 天前又掉了 ${Math.abs(fng.delta7d)} 点` : fng.delta7d > 0 ? `较 7 天前回升了 +${fng.delta7d} 点` : `和 7 天前持平`;
+    const fngTrend = fng.delta7d < 0 ? `比 7 天前又掉了 ${Math.abs(fng.delta7d)} 点` : fng.delta7d > 0 ? `比 7 天前弹了 +${fng.delta7d} 点` : `跟 7 天前持平`;
     const posDivergence = isFear && btc.longPct && btc.longPct >= 62
-      ? `但滑稽的是币安 $BTC 多头账户占比仍高达 ${btc.longPct.toFixed(1)}%（$ETH ${eth.longPct?.toFixed(1) ?? "--"}%），典型的“嘴上极度恐慌、手里还在硬扛多单”，杠杆还没真正出清`
+      ? `我还寻思恐慌成这样多头早洗干净了呢，结果币安 $BTC 多头账户还占着 ${btc.longPct.toFixed(1)}%（$ETH ${eth.longPct?.toFixed(1) ?? "--"}%），嘴上极度恐慌、手里死扛多单，搁这各说各话呢`
       : isFear
-        ? `同时币安 $BTC 资金费率压到 ${fmtSigned(btc.fundPct, 4)}，恐慌情绪和合约定价终于同步见底，左侧分批博弈赔率开始大于右侧追空`
+        ? `币安 $BTC 资金费率同步压到 ${fmtSigned(btc.fundPct, 4)}，情绪和合约定价总算站到一边了，但恐慌泡得久不等于承接马上回来`
         : isGreed
-          ? `市场情绪冲到高位，币安 $BTC 多头账户 ${btc.longPct?.toFixed(1) ?? "--"}%、费率 ${fmtSigned(btc.fundPct, 4)}，高贪婪区宁可收紧止盈也别加杠杆追高`
-          : `情绪处于 ${fng.today} 中性偏弱区，币安 $BTC 合约 OI ${btc.oiUsdM ? fmtUsdM(btc.oiUsdM) : "--"}、多头 ${btc.longPct?.toFixed(1) ?? "--"}%，行情更吃筹码结构而不是情绪口号`;
+          ? `情绪热到高位，币安 $BTC 多头账户 ${btc.longPct?.toFixed(1) ?? "--"}%、费率 ${fmtSigned(btc.fundPct, 4)}，我总觉得这个位置追高还是虚`
+          : `情绪落回 ${fng.today} 中性偏冷区，币安 $BTC 合约 OI ${btc.oiUsdM ? fmtUsdM(btc.oiUsdM) : "--"}、多头 ${btc.longPct?.toFixed(1) ?? "--"}%，眼下拼的是筹码谁先松手`;
     candidates.push({
       detector: "fng_extreme_positioning_delta",
       archetype: "macro",
       category: "情绪vs仓位背离·Delta体检",
       primaryTicker: "$BTC",
       priority: (isFear || isGreed) ? 93 : 82,
+      switchMeta: { symbol: "BTCUSDT", ticker: "$BTC", refPrice: btc.mark, levelHigh: btc.high, levelLow: btc.low },
       text: P(
-        `今天恐惧贪婪指数打到 ${fng.today}（${fng.label}），较昨天 ${fmtSigned(fng.delta1d, 0, "")}、${fngTrend}${globalCrypto ? `；全网加密总市值 $${globalCrypto.mcapT}T（24h ${fmtSigned(globalCrypto.chg24h)}），BTC 市占率 ${globalCrypto.btcDom}%` : ""}`,
+        `恐惧贪婪指数掉到 ${fng.today}（${fng.label}），较昨天 ${fmtSigned(fng.delta1d, 0, "")}、${fngTrend}${globalCrypto ? `；全网加密总市值 $${globalCrypto.mcapT}T（24h ${fmtSigned(globalCrypto.chg24h)}），BTC 市占 ${globalCrypto.btcDom}%` : ""}`,
         posDivergence,
-        `做交易最怕情绪和仓位看反了：盯死 $BTC 日内低点 ${fmtPrice(btc.low)} 和上沿 ${fmtPrice(btc.high)}，没看到放量洗出真止损前，仓位宁轻勿重`
+        `开关没变：币安 $BTC 守住 ${fmtPrice(btc.low)} 且主动买盘回来，反弹才不是用来卖的；破了 ${fmtPrice(btc.low)} 我先不赌底`
       ),
     });
   }
@@ -203,13 +249,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     if (topCoil && (Math.abs(topCoil.dOiUsdM || 0) >= 8 || Math.abs(topCoil.dPricePct) >= 0.45)) {
       const oiDir = topCoil.dOiUsdM !== null
         ? `合约 OI 净${topCoil.dOiUsdM >= 0 ? "增" : "减"} ${Math.abs(topCoil.dOiUsdM).toFixed(1)}M 美元（${fmtSigned(topCoil.dOiPct)}）`
-        : `资金费率变动 ${fmtSigned(topCoil.dFundBps, 1, " bps")}`;
+        : `资金费率挪了 ${fmtSigned(topCoil.dFundBps, 1, " bps")}`;
       const diag = topCoil.dOiUsdM > 10 && Math.abs(topCoil.dPricePct) < 0.6
-        ? `价格横着几乎没动、持仓先往上堆，典型的“弹簧蓄力”结构，接下来极易出一根清洗双向止损的大阳或大阴`
+        ? `价格横在原地几乎没动，仓位先顶上去了——典型的新筹码憋大招，这种盘口一般不给温和走势，要出就是双向扫止损的针`
         : topCoil.dOiUsdM < -10
-          ? `持仓快速撤退说明获利盘或恐慌盘正在离场，减仓引发的波动往往持续性弱，追单极易吃回头草`
-          : `价格与资金流同步异动，短线动量正在切档，顺着放量方向设好硬止损比猜顶底靠谱得多`;
+          ? `价格在晃但 OI 明显在撤，说明是平仓驱动不是增量资金进场，减仓拉出来的反弹持续性一向一般`
+          : `价格和持仓一起加速，说明真有资金在切方向，顺着新增筹码走比逆着猜顶底省心`;
       const second = deltas.items.find((x) => x.symbol !== topCoil.symbol && x.dOiUsdM !== null);
+      const enTop = enrichedMap.get(topCoil.symbol);
       candidates.push({
         detector: "oi_funding_snapshot_delta",
         archetype: "trade_tape",
@@ -217,36 +264,37 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
         primaryTicker: topCoil.ticker,
         priority: 92,
         text: P(
-          `对照 ${deltas.elapsedMin} 分钟前的实时快照，盘口变化量最扎眼的是 ${topCoil.ticker} ：价格变动 ${fmtSigned(topCoil.dPricePct)} 至 ${fmtPrice(topCoil.mark)}，但 ${oiDir}`,
+          `比 ${deltas.elapsedMin} 分钟前那份快照变动最扎眼的是 ${topCoil.ticker} ：价只动了 ${fmtSigned(topCoil.dPricePct)} 报 ${fmtPrice(topCoil.mark)}，${oiDir}`,
           `${diag}${second ? `；同期 ${second.ticker} 变动 ${fmtSigned(second.dPricePct)}（OI ${second.dOiUsdM >= 0 ? "+" : ""}${second.dOiUsdM.toFixed(1)}M）` : ""}`,
-          `专业盯盘永远看“变化量”而不是静态报价：把 ${topCoil.ticker} 切到 5 分钟图，等这波新增筹码选出方向后再顺势吃中段`
+          `开关看 ${enTop ? `${fmtPrice(enTop.low)} 和 ${fmtPrice(enTop.high)}` : "这波蓄力区间两头"}：哪边放量破就认哪边，中间晃悠先当噪音看`
         ),
       });
     }
   }
 
-  // A5. Intraday Reversal Delta: Price Leg vs Capital Flow Leg (Mirrors @KZG6886's 5k+ view style!)
+  // A5. Intraday Reversal Delta: Price Leg vs Capital Flow Leg (Pure @KZG6886 DNA!)
   const majors = [btc, eth, sol, bnb, xrp].filter(Boolean);
   const revPick = [...majors].sort((a, b) => Math.max(b.offLowPct, Math.abs(b.offHighPct)) - Math.max(a.offLowPct, Math.abs(a.offHighPct)))[0];
   if (revPick && (revPick.offLowPct >= 1.8 || Math.abs(revPick.offHighPct) >= 1.8)) {
     const reboundDominant = revPick.offLowPct >= Math.abs(revPick.offHighPct);
     const legCheck = revPick.takerRatio !== null
       ? (reboundDominant && revPick.takerRatio < 0.96
-          ? `我总觉得这波反抽有点虚：价格从低点上来 ${revPick.offLowPct.toFixed(1)}%，但 1h 主动买卖比才 ${revPick.takerRatio.toFixed(2)}，说明价格腿回来了、市价买盘腿还没真正跟上`
+          ? `但我总觉得还是虚：价格那条腿确实弹回来了，资金那条腿压根没动——1h 主动买卖比才 ${revPick.takerRatio.toFixed(2)}，反弹先按空头回补加超卖修复看`
           : reboundDominant && revPick.takerRatio >= 1.05
-            ? `难得的是这次价格腿和资金腿对上了：1h 主动买卖比抬到 ${revPick.takerRatio.toFixed(2)}，费率仅 ${fmtSigned(revPick.fundPct, 4)}，承接盘是真的在吃货`
-            : `盘口 1h 主动买卖比压在 ${revPick.takerRatio.toFixed(2)}、资金费率 ${fmtSigned(revPick.fundPct, 4)}，反弹如果过不了前高，空头大概率还会二次回踩`)
-      : `当前资金费率 ${fmtSigned(revPick.fundPct, 4)}，多头账户占 ${revPick.longPct?.toFixed(1) ?? "--"}%，筹码换手仍未彻底分出胜负`;
+            ? `这次难得两条腿对上了：1h 主动买卖比顶到 ${revPick.takerRatio.toFixed(2)}，资金费率还压在 ${fmtSigned(revPick.fundPct, 4)}，底下是真的有人在接`
+            : `1h 主动买卖比压在 ${revPick.takerRatio.toFixed(2)}、资金费率 ${fmtSigned(revPick.fundPct, 4)}，抛压卸了不等于有人接，前高过不去大概率还得二次回踩`)
+      : `当前资金费率 ${fmtSigned(revPick.fundPct, 4)}，多头账户占 ${revPick.longPct?.toFixed(1) ?? "--"}%，承接还没彻底表态`;
     candidates.push({
       detector: "intraday_reversal_delta_tape",
       archetype: "trade_tape",
       category: "日内反转体检·价格腿vs资金腿",
       primaryTicker: revPick.ticker,
-      priority: 89,
+      priority: 90,
+      switchMeta: { symbol: revPick.symbol, ticker: revPick.ticker, refPrice: revPick.mark, levelHigh: revPick.high, levelLow: revPick.low },
       text: P(
-        `拆一下 ${revPick.ticker} 今天的日内振幅：现价 ${fmtPrice(revPick.mark)}（24h ${fmtSigned(revPick.chgPct, 1)}），已经从日内低点 ${fmtPrice(revPick.low)} 拉回来 +${revPick.offLowPct.toFixed(1)}%，距日内高点 ${fmtPrice(revPick.high)} 还差 ${Math.abs(revPick.offHighPct).toFixed(1)}%`,
+        `${revPick.ticker} 从日内低点 ${fmtPrice(revPick.low)} 拉回来 +${revPick.offLowPct.toFixed(1)}%，现价 ${fmtPrice(revPick.mark)}（24h ${fmtSigned(revPick.chgPct, 1)}），离日内高点 ${fmtPrice(revPick.high)} 还差 ${Math.abs(revPick.offHighPct).toFixed(1)}%`,
         legCheck,
-        `短线盈亏比最肥的位置永远在区间边缘：回踩不破 ${fmtPrice(revPick.low)} 才看右侧承接，放量站稳 ${fmtPrice(revPick.high)} 再谈趋势延续，中间位置乱开单全是给市场交手续费`
+        `开关很简单：放量站稳 ${fmtPrice(revPick.high)} 第二条腿才算齐，回踩破了 ${fmtPrice(revPick.low)} 这波反抽直接作废`
       ),
     });
   }
@@ -266,9 +314,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
         primaryTicker: strong.ticker,
         priority: 87,
         text: P(
-          `主流盘面做单最怕在震荡市赌单边方向，拉一眼 24h 强弱梯度，今天的配对价差已经拉开 ${spreadPct.toFixed(1)} 个点`,
-          `领跑的 ${strong.ticker} 报 ${fmtPrice(strong.mark)}（24h ${fmtSigned(strong.chgPct, 1)}，费率 ${fmtSigned(strong.fundPct, 4)}），垫底的 ${weak.ticker} 报 ${fmtPrice(weak.mark)}（24h ${fmtSigned(weak.chgPct, 1)}，多头账户仍挤着 ${weak.longPct?.toFixed(1) ?? "--"}%）`,
-          `遇到大盘方向不明时，多强空弱的 Delta 对冲往往比裸押 $BTC 更稳：盯紧 ${strong.ticker} 回踩不破 ${fmtPrice(strong.low)} 的强势延续，同时警惕 ${weak.ticker} 弱势反抽无力后的二次领跌`
+          `主流币今天弹得极不均匀，24h 强弱直接拉开 ${spreadPct.toFixed(1)} 个点，钱明显在挑没包袱的走`,
+          `领跑的 ${strong.ticker} 报 ${fmtPrice(strong.mark)}（24h ${fmtSigned(strong.chgPct, 1)}，费率 ${fmtSigned(strong.fundPct, 4)}）；垫底的 ${weak.ticker} 报 ${fmtPrice(weak.mark)}（24h ${fmtSigned(weak.chgPct, 1)}，多头账户却还挤着 ${weak.longPct?.toFixed(1) ?? "--"}%）`,
+          `大盘 $BTC 方向磨叽的时候，多 ${strong.ticker} 空 ${weak.ticker} 的价差比裸赌单边划算——只要 ${strong.ticker} 回踩不破 ${fmtPrice(strong.low)}，强弱分化大概率继续走`
         ),
       });
     }
@@ -282,13 +330,13 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     const nextSettleH = Math.ceil((utcH + utcM / 60) / 8) * 8;
     const minsToFunding = Math.round((nextSettleH - (utcH + utcM / 60)) * 60);
     const sessionName =
-      hBj >= 20 || hBj < 4 ? "美股与华尔街主力交易时段"
+      hBj >= 20 || hBj < 4 ? "美盘主力换手时段"
       : hBj >= 15 && hBj < 20 ? "欧洲盘接棒、美股盘前定价窗口"
-      : hBj >= 8 && hBj < 15 ? "亚洲盘流动性主战场"
-      : "美盘尾盘切换亚洲盘的低流动性真空期";
+      : hBj >= 8 && hBj < 15 ? "亚洲盘时段"
+      : "美盘尾盘切亚洲盘的低流动性真空期";
     const fundingNote = minsToFunding <= 90
-      ? `距离下一次币安 8 小时资金费率结算只剩约 ${minsToFunding} 分钟，高负费率和高正费率标的极易在结算前后出现集中平仓插针`
-      : `当前进入${sessionName}，市场热度指数 ${heat?.score ?? 50}/100（${heat?.drivers?.slice(0, 2).join(" / ") || "常规博弈"}）`;
+      ? `离币安下一次 8 小时资金费率结算只剩约 ${minsToFunding} 分钟，高负费率和高正费率票在这个窗口最爱拉出平仓插针`
+      : `眼下盘面热度 ${heat?.score ?? 50}/100（${heat?.drivers?.slice(0, 2).join(" / ") || "常规换手"}），$BTC 合约 OI 压在 ${btc.oiUsdM ? fmtUsdM(btc.oiUsdM) : "--"}、费率 ${fmtSigned(btc.fundPct, 4)}`;
     candidates.push({
       detector: "session_liquidity_clock_delta",
       archetype: "macro",
@@ -296,9 +344,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: "$BTC",
       priority: minsToFunding <= 75 ? 90 : 80,
       text: P(
-        `现在是北京时间 ${bjHM()}，盘面正处在${sessionName}：$BTC 卡在 ${fmtPrice(btc.mark)}（日内振幅 ${btc.low > 0 ? (((btc.high - btc.low) / btc.low) * 100).toFixed(1) : "--"}%），$ETH 报 ${fmtPrice(eth.mark)}`,
-        `${fundingNote}；$BTC 当前合约 OI ${btc.oiUsdM ? fmtUsdM(btc.oiUsdM) : "--"}，费率 ${fmtSigned(btc.fundPct, 4)}`,
-        `不同时段的假突破规律完全不同：换手低谷期别轻信突破单，真正放量换手往往发生在美盘开盘和资金费率结算窗口，把关键位挂好预警再动手`
+        `北京时间 ${bjHM()}，正卡在${sessionName}：饼子 $BTC 报 ${fmtPrice(btc.mark)}（日内振幅 ${btc.low > 0 ? (((btc.high - btc.low) / btc.low) * 100).toFixed(1) : "--"}%），$ETH 报 ${fmtPrice(eth.mark)}`,
+        fundingNote,
+        `薄流动性时段走出来的假突破我一般先打引号，真方向等换手放出来再认：上沿 ${fmtPrice(btc.high)}、下沿 ${fmtPrice(btc.low)}`
       ),
     });
   }
@@ -313,9 +361,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: "$BNB",
       priority: ann.ageH <= 6 ? 94 : 84,
       text: P(
-        `刚刷到币安官方 ${ann.ageH <= 1 ? "刚刚" : `${ann.ageH} 小时前`}发的新公告（${ann.catalog}）：“${ann.title.slice(0, 68)}”`,
-        `同步看一眼盘口反应：$BNB 现报 ${fmtPrice(bnb.mark)}（24h ${fmtSigned(bnb.chgPct, 1)}，费率 ${fmtSigned(bnb.fundPct, 4)}），$BTC 稳在 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}）`,
-        `老交易员看交易所公告从不只看标题，看的是新流动性往哪边切、存量资金会被从哪个板块抽走——盯紧公告相关板块和 $BNB 接下来 1–4 小时的成交量与 OI 放大斜率`
+        `币安官方 ${ann.ageH <= 1 ? "刚刚" : `${ann.ageH} 小时前`}发了条新公告（${ann.catalog}）：“${ann.title.slice(0, 68)}”`,
+        `盘口暂时还没过度定价：$BNB 现报 ${fmtPrice(bnb.mark)}（24h ${fmtSigned(bnb.chgPct, 1)}，费率 ${fmtSigned(bnb.fundPct, 4)}），$BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}）`,
+        `这类平台动作真正值钱的是资金流向变化——接下来 1 到 4 小时盯紧相关板块和 $BNB 的成交量跟 OI 能不能放大，没放量就先按情绪噪音处理`
       ),
     });
   }
@@ -326,8 +374,8 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     const sp = macro.sp500;
     const gold = macro.gold;
     const macroRef = sp
-      ? `眼下标普500 报 ${fmtPrice(sp.price)}（${fmtSigned(sp.chgPct)}）${gold ? `、黄金 ${fmtSigned(gold.chgPct)}` : ""}`
-      : `${nvda ? `美股芯片锚 $NVDA 报 ${fmtPrice(nvda.mark)}（${fmtSigned(nvda.chgPct, 1)}）` : `全网总市值 $${globalCrypto?.mcapT ?? "--"}T`}${paxg ? `、黄金 $PAXG ${fmtSigned(paxg.chgPct, 2)}` : ""}`;
+      ? `标普500 报 ${fmtPrice(sp.price)}（${fmtSigned(sp.chgPct)}）${gold ? `、黄金 ${fmtSigned(gold.chgPct)}` : ""}`
+      : `${nvda ? `芯片锚 $NVDA 报 ${fmtPrice(nvda.mark)}（${fmtSigned(nvda.chgPct, 1)}）` : `全网总市值 $${globalCrypto?.mcapT ?? "--"}T`}${paxg ? `、黄金 $PAXG ${fmtSigned(paxg.chgPct, 2)}` : ""}`;
     candidates.push({
       detector: "world_headline_desk_take",
       archetype: "macro",
@@ -336,14 +384,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       priority: h.ageH <= 5 ? 91 : 85,
       text: P(
         `${summarizeHeadlineZh(h)}（${h.source} · ${h.ageH <= 1 ? "刚刚" : `${h.ageH}h 前`}）`,
-        `消息落到真金白银的定价上才算数：${macroRef}，而 $BTC 报 ${fmtPrice(btc.mark)}（24h ${fmtSigned(btc.chgPct, 1)}），情绪恐贪指数 ${fng ? fng.today : "--"}`,
-        `做宏观事件交易的核心是“预期差”：利好出尽不涨就是弱，利空砸不穿日内低点 ${fmtPrice(btc.low)} 就是强，让价格在关键位自己表态再扣扳机`
+        `落到盘面上看定价才算数：${macroRef}，饼子 $BTC 现报 ${fmtPrice(btc.mark)}（24h ${fmtSigned(btc.chgPct, 1)}），恐惧贪婪指数还在 ${fng ? fng.today : "--"} 泡着`,
+        `落地那一下的恐慌或兴奋从来不是方向——利好推不动 ${fmtPrice(btc.high)} 就是弱，利空砸不穿 ${fmtPrice(btc.low)} 才是真承接，出结果前先不猜`
       ),
     });
   }
 
   // =========================================================================
-  // CORE 12 LIVE BINANCE + DEFILLAMA DETECTORS (v3.0 refined pro-desk voice)
+  // CORE 12 LIVE BINANCE + DEFILLAMA DETECTORS (KZG Tone v3.1 refined)
   // =========================================================================
 
   // 1. Extreme Negative Funding / Basis Dislocation
@@ -354,10 +402,6 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     const basisNote = a.basisPct !== null && Math.abs(a.basisPct) >= 0.5
       ? `，期现基差拉开到 ${a.basisPct.toFixed(2)}%`
       : `，24h 合约放量 ${fmtUsdM(a.volM)}`;
-    const openers = [
-      `刚扫了一圈币安合约资金费率榜，最极端的负费率异动在 ${a.ticker} ：费率直接打到 ${a.fundPct.toFixed(3)}%${basisNote}`,
-      `币安合约刚刷出极端负费率信号，${a.ticker} 资金费率跌穿 ${a.fundPct.toFixed(3)}%（现价 ${fmtPrice(a.mark)}，24h ${fmtSigned(a.chgPct, 1)}）${basisNote}`,
-    ];
     candidates.push({
       detector: "neg_funding_basis",
       archetype: "trade_tape",
@@ -365,9 +409,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: a.ticker,
       priority: Math.abs(a.fundPct) >= 0.25 ? 95 : 84,
       text: P(
-        pick(openers, seed),
-        `排在第二的 ${b.ticker} 同样给出 ${b.fundPct.toFixed(3)}% 负费率（24h ${fmtSigned(b.chgPct, 1)}，成交 ${fmtUsdM(b.volM)}），空头正贴着高额费率排队下注`,
-        `这种深负费率盘口在结算窗口前极易拉出暴力逼空针，想做空别硬扛费率，等费率收敛或放量破日内低点 ${fmtPrice(a.low)} 再动手更稳`
+        `币安合约资金费率榜刷出极端负值，${a.ticker} 直接跌穿 ${a.fundPct.toFixed(3)}%（现价 ${fmtPrice(a.mark)}，24h ${fmtSigned(a.chgPct, 1)}）${basisNote}`,
+        `紧跟着的 ${b.ticker} 同样打到 ${b.fundPct.toFixed(3)}%（24h ${fmtSigned(b.chgPct, 1)}，成交 ${fmtUsdM(b.volM)}），空头正贴着高额费率排队往里挤`,
+        `深负费率盘口在结算前最容易拉出暴力逼空针，想做空别硬扛费率——开关放在费率收敛或放量跌破日内低点 ${fmtPrice(a.low)}，这之前我宁可旁观`
       ),
     });
   }
@@ -400,7 +444,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       kpis: [
         { label: "最拥挤散户多头", value: `${mostLong.base} ${mostLong.longPct.toFixed(1)}% 多`, sub: `资金费率 ${fmtSigned(mostLong.fundPct, 4)} · OI $${Math.round(mostLong.oiUsdM)}M`, accent: "gold" },
         { label: "最拥挤空头账户", value: `${mostShort.base} ${(100 - mostShort.longPct).toFixed(1)}% 空`, sub: `24h ${fmtSigned(mostShort.chgPct, 1)} · 防逼空加速`, accent: "green" },
-        { label: "大饼多空结构锚", value: btc ? `BTC ${btc.longPct.toFixed(1)}% 多` : "实时监控", sub: btc ? `OI $${(btc.oiUsdM / 1000).toFixed(2)}B · 费率 ${fmtSigned(btc.fundPct, 4)}` : "实时盘口", accent: "red" },
+        { label: "饼子多空结构锚", value: btc ? `BTC ${btc.longPct.toFixed(1)}% 多` : "实时监控", sub: btc ? `OI $${(btc.oiUsdM / 1000).toFixed(2)}B · 费率 ${fmtSigned(btc.fundPct, 4)}` : "实时盘口", accent: "red" },
       ],
       rows: chartRows,
       footer: `数据源：Binance Futures 实时多空人数比 (1h) / OI / 资金费率 (${bjDate()} ${bjHM()} BJ)`,
@@ -414,9 +458,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       priority: wantChart ? 98 : 88,
       chartSpec,
       text: P(
-        `扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天`,
-        `最挤的多头在 ${mostLong.ticker} ：高达 ${mostLong.longPct.toFixed(1)}% 账户站在多头侧（OI ${fmtUsdM(mostLong.oiUsdM)}），资金费率却只有 ${fmtSigned(mostLong.fundPct, 4)}，车重难拉的特征非常明显`,
-        `另一头 ${mostShort.ticker} 仍有 ${(100 - mostShort.longPct).toFixed(1)}% 账户押空（24h ${fmtSigned(mostShort.chgPct, 1)}），短线盯紧 ${mostShort.ticker} ${mostShort.chgPct >= 0 ? "逼空延续" : "空头拥挤后的超跌反抽"} 与 ${mostLong.ticker} ${fmtPrice(mostLong.low)} 下方回踩承接`
+        `币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大`,
+        `最挤的多头在 ${mostLong.ticker} ：高达 ${mostLong.longPct.toFixed(1)}% 账户站在多头侧（OI ${fmtUsdM(mostLong.oiUsdM)}），资金费率却只有 ${fmtSigned(mostLong.fundPct, 4)}，典型车重难拉`,
+        `另一头 ${mostShort.ticker} 仍有 ${(100 - mostShort.longPct).toFixed(1)}% 账户押空（24h ${fmtSigned(mostShort.chgPct, 1)}），这俩放一起看开关很清晰：${mostShort.ticker} 防逼空延续，${mostLong.ticker} 先看 ${fmtPrice(mostLong.low)} 下方承接够不够硬`
       ),
     });
   }
@@ -436,7 +480,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       text: P(
         `同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆`,
         `${cleanGainer.ticker} 24h 涨 ${cleanGainer.chgPct.toFixed(1)}% 至 ${fmtPrice(cleanGainer.mark)}（合约成交 ${fmtUsdM(cleanGainer.volM)}），资金费率却压在 ${fmtSigned(cleanGainer.fundPct, 4)}，追高情绪克制`,
-        `反观 ${c.ticker} 资金费率飙到 +${c.fundPct.toFixed(4)}%（24h ${fmtSigned(c.chgPct, 1)}，成交 ${fmtUsdM(c.volM)}），高正费率下杠杆多头过于拥挤，短线宁可盯 ${cleanGainer.ticker} 回踩强弱也别硬追高费率`
+        `反观 ${c.ticker} 资金费率飙到 +${c.fundPct.toFixed(4)}%（24h ${fmtSigned(c.chgPct, 1)}，成交 ${fmtUsdM(c.volM)}），高正费率下多头太挤，我宁可看 ${cleanGainer.ticker} 回踩强弱也不去接高费率接力棒`
       ),
     });
   }
@@ -455,9 +499,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: t1.ticker,
       priority: 86,
       text: P(
-        `刚拉了一遍币安合约 24h 成交前十，美股和大宗商品标的竟然抢走了 ${tradPerps.length} 个席位，合计干出 ${fmtUsdM(tradSumM)} 换手`,
-        `排头兵 ${t1.base} 成交 ${fmtUsdM(t1.volM)}（24h ${fmtSigned(t1.chgPct, 1)}）、${t2.base} 成交 ${fmtUsdM(t2.volM)}（${fmtSigned(t2.chgPct, 1)}），直接把大部分山寨流动性吸干`,
-        `同期 $BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}）、$SOL 报 ${fmtPrice(sol.mark)}，跨市场资金分流期做币圈波段，务必同步盯紧美股风向与 ${t1.ticker} 情绪拐点`
+        `币安合约 24h 成交前十里，美股和大宗标的直接抢走 ${tradPerps.length} 个席位，合计干出 ${fmtUsdM(tradSumM)} 换手`,
+        `打头的 ${t1.base} 成交 ${fmtUsdM(t1.volM)}（24h ${fmtSigned(t1.chgPct, 1)}）、${t2.base} 成交 ${fmtUsdM(t2.volM)}（${fmtSigned(t2.chgPct, 1)}），把大部分山寨流动性直接抽干`,
+        `同期 $BTC 报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}）、$SOL 报 ${fmtPrice(sol.mark)}，场内钱被 TradFi 吸走的时候，山寨假突破率翻倍，先看 ${t1.ticker} 情绪拐点`
       ),
     });
   }
@@ -469,7 +513,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
   if (altVol.length >= 2) {
     const pickAlt = altVol[seed % Math.min(4, altVol.length)];
     const en = enrichedMap.get(pickAlt.symbol);
-    const oiTxt = en?.oiUsdM ? `，实时 OI 高达 ${fmtUsdM(en.oiUsdM)}` : "";
+    const oiTxt = en?.oiUsdM ? `，实时 OI 顶到 ${fmtUsdM(en.oiUsdM)}` : "";
     const lsTxt = en?.longPct ? `，多头账户占 ${en.longPct.toFixed(1)}%` : "";
     candidates.push({
       detector: "whale_quiet_volume",
@@ -478,9 +522,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: pickAlt.ticker,
       priority: 85,
       text: P(
-        `全网盯着大饼时，币安山寨合约里换手最猛的暗流在 ${pickAlt.ticker} ：24h 成交冲到 ${fmtUsdM(pickAlt.volM)}${oiTxt}`,
-        `现价卡在 ${fmtPrice(pickAlt.mark)}（24h ${fmtSigned(pickAlt.chgPct, 1)}），日内高低区间 ${fmtPrice(pickAlt.low)}–${fmtPrice(pickAlt.high)}${lsTxt}，资金费率 ${fmtSigned(pickAlt.fundPct, 4)}`,
-        `亿级换手区从来不是散户撑起来的，短线放进自选盯紧 ${fmtPrice(pickAlt.high)} 放量突破或 ${fmtPrice(pickAlt.low)} 失守后的趋势加速`
+        `全网都在盯饼子，币安山寨合约里换手最猛的暗流其实在 ${pickAlt.ticker} ：24h 成交冲到 ${fmtUsdM(pickAlt.volM)}${oiTxt}`,
+        `现价卡在 ${fmtPrice(pickAlt.mark)}（24h ${fmtSigned(pickAlt.chgPct, 1)}），日内高低 ${fmtPrice(pickAlt.low)}–${fmtPrice(pickAlt.high)}${lsTxt}，资金费率 ${fmtSigned(pickAlt.fundPct, 4)}`,
+        `亿级换手区从来不是散户能托起来的，开关就看 ${fmtPrice(pickAlt.high)} 放量破位还是 ${fmtPrice(pickAlt.low)} 失守，没出区间前先不动手`
       ),
     });
   }
@@ -495,9 +539,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: "$ETH",
       priority: 84,
       text: P(
-        `拉一眼币安实时持仓结构，$BTC 合约 OI ${fmtUsdM(btc.oiUsdM)}，$ETH 合约 OI 高达 ${fmtUsdM(eth.oiUsdM)}，接近大饼体量的 ${ratio}%`,
-        `单位市值杠杆明显更重导致以太波动率持续放大：当前 $ETH 报 ${fmtPrice(eth.mark)}（日内 ${fmtPrice(eth.low)}–${fmtPrice(eth.high)}），多头账户 ${eth.longPct?.toFixed(1) ?? "--"}%、费率 ${fmtSigned(eth.fundPct, 4)}`,
-        `$BTC 盯紧 ${fmtPrice(btc.low)} 支撑与 ${fmtPrice(btc.high)} 压力，事件窗口期用 BTC 扛趋势、用 ETH 抓插针回补的盈亏比截然不同`
+        `币安实时持仓有个很刺眼的比例：$BTC 合约 OI ${fmtUsdM(btc.oiUsdM)}，$ETH 合约 OI 却干到 ${fmtUsdM(eth.oiUsdM)}，接近饼子体量的 ${ratio}%`,
+        `单位市值杠杆重这么多，以太一遇波动就容易放大插针：现价 $ETH 报 ${fmtPrice(eth.mark)}（日内 ${fmtPrice(eth.low)}–${fmtPrice(eth.high)}），多头 ${eth.longPct?.toFixed(1) ?? "--"}%、费率 ${fmtSigned(eth.fundPct, 4)}`,
+        `饼子 $BTC 守好 ${fmtPrice(btc.low)}–${fmtPrice(btc.high)} 当锚，事件窗口期用 BTC 扛趋势、拿 ETH 盯插针回补，两边的盈亏比完全不是一回事`
       ),
     });
   }
@@ -515,9 +559,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
         primaryTicker: strongestBuy.ticker,
         priority: 83,
         text: P(
-          `刚拉了一遍币安主流 1 小时合约主动买卖比（Taker Buy/Sell），市价资金正在明显挑边站`,
-          `主动吃单买盘最强的是 ${strongestBuy.ticker} ，买卖比达到 ${strongestBuy.takerRatio.toFixed(2)}（现价 ${fmtPrice(strongestBuy.mark)}，24h ${fmtSigned(strongestBuy.chgPct, 1)}）`,
-          `主动砸盘最重的是 ${strongestSell.ticker} ，买卖比压到 ${strongestSell.takerRatio.toFixed(2)}（现价 ${fmtPrice(strongestSell.mark)}），短线强弱配对紧盯这两个标的的延续度，别逆着主动流向硬扛`
+          `币安主流 1 小时合约主动买卖比（Taker Buy/Sell）刚拉出一轮分化，市价资金正在挑边站`,
+          `主动吃单最硬的是 ${strongestBuy.ticker} ，买卖比抬到 ${strongestBuy.takerRatio.toFixed(2)}（现价 ${fmtPrice(strongestBuy.mark)}，24h ${fmtSigned(strongestBuy.chgPct, 1)}）`,
+          `主动砸盘最重的是 ${strongestSell.ticker} ，买卖比压到 ${strongestSell.takerRatio.toFixed(2)}（现价 ${fmtPrice(strongestSell.mark)}），顺着主动资金配对强弱就行，逆着市价流硬扛没必要`
         ),
       });
     }
@@ -528,8 +572,8 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
   if (losers.length >= 1) {
     const l = losers[seed % Math.min(2, losers.length)];
     const fundDiag = l.fundPct < -0.01
-      ? `好消息是资金费率已经打成 ${l.fundPct.toFixed(4)}%，恐慌空头开始拥挤，存在超跌逼空反抽条件`
-      : `但风险点在于资金费率仍维持在 ${fmtSigned(l.fundPct, 4)}，说明左侧抄底盘还没洗透`;
+      ? `好在资金费率已经打成 ${l.fundPct.toFixed(4)}%，恐慌空头开始扎堆，真放量收针有逼空反抽条件`
+      : `麻烦的是资金费率还悬在 ${fmtSigned(l.fundPct, 4)}，说明左侧抄底盘压根没洗透，跌势还没走干净`;
     candidates.push({
       detector: "oversold_capitulation_watch",
       archetype: "trade_tape",
@@ -537,9 +581,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: l.ticker,
       priority: 81,
       text: P(
-        `今天币安高成交跌幅榜前列有 ${l.ticker} ：24h 重挫 ${l.chgPct.toFixed(1)}% 报 ${fmtPrice(l.mark)}，合约放量 ${fmtUsdM(l.volM)}`,
+        `币安高成交跌幅榜前排砸出了 ${l.ticker} ：24h 重挫 ${l.chgPct.toFixed(1)}% 报 ${fmtPrice(l.mark)}，合约放量 ${fmtUsdM(l.volM)}`,
         fundDiag,
-        `日内低点卡在 ${fmtPrice(l.low)}，高波动回撤票最忌半山腰盲目补仓，等 15 分钟级别放量收针且费率拐头再看博弈盈亏比`
+        `日内低点卡在 ${fmtPrice(l.low)}，高波动回撤票最忌半山腰盲目补仓——等 15 分钟级别放量收针且费率拐头再看赔率`
       ),
     });
   }
@@ -580,14 +624,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       priority: wantChart ? 96 : 80,
       chartSpec,
       text: P(
-        `刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然`,
-        `${t1.name}（${t1.rev7dM.toFixed(1)}M）与 ${t2.name}（${t2.rev7dM.toFixed(1)}M）包揽前二吃掉 ${top2Share}% 利润；应用层 ${app1.name} 以 ${app1.rev7dM.toFixed(2)}M 断层第三，领先 ${app2.name}（${app2.rev7dM.toFixed(2)}M）与 ${app3.name}（${app3.rev7dM.toFixed(2)}M）`,
-        `震荡市选标的只认真实收入，做强弱配对盯紧 $HYPE ${hype ? `(${fmtPrice(hype.mark)})` : ""} 与 $TRX 相对 $ETH 的抗跌溢价`
+        `我刚拉了一遍 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事，能持续印钞的现金牛其实就那几家`,
+        `${t1.name}（${t1.rev7dM.toFixed(1)}M）和 ${t2.name}（${t2.rev7dM.toFixed(1)}M）直接吃掉前十 ${top2Share}% 利润；应用层 ${app1.name} 以 ${app1.rev7dM.toFixed(2)}M 断层第三，领先 ${app2.name}（${app2.rev7dM.toFixed(2)}M）与 ${app3.name}（${app3.rev7dM.toFixed(2)}M）`,
+        `熊市和震荡市选标的我只认真实收入：做强弱配对看 $HYPE ${hype ? `(${fmtPrice(hype.mark)})` : ""} 和 $TRX 相对 $ETH 的抗跌溢价最直观`
       ),
     });
   }
 
-  // 10. DefiLlama Stablecoin 30d/7d Net Flow Divergence (Chart-eligible: stablecoin_flow!)
+  // 10. DefiLlama Stablecoin 30d/7d Net Flow Divergence (Chart-eligible: stablecoin_flow! 13K-view DNA!)
   if (stables.length >= 8) {
     const totalB = stables.reduce((s, x) => s + x.mcapB, 0);
     const net30B = stables.reduce((s, x) => s + x.chg30dB, 0);
@@ -619,12 +663,12 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       archetype: "ranking",
       category: "链上真钱·稳定币流向榜",
       primaryTicker: "$USDT",
-      priority: wantChart ? 95 : 79,
+      priority: wantChart ? 96 : 82,
       chartSpec,
       text: P(
-        `刚拉了一遍 DefiLlama 美元稳定币实时盘子：市值超 5 亿的稳定币合计 ${totalB.toFixed(1)}B，近 30 日净${net30B >= 0 ? "流入" : "流出"} ${Math.abs(net30B).toFixed(2)}B`,
-        `内部换仓极其撕裂：${topDrop.symbol} 30 日缩水 ${Math.abs(topDrop.chg30dPct).toFixed(1)}%（现 ${topDrop.mcapB.toFixed(2)}B），而 ${topGain.symbol} 逆势扩张 +${topGain.chg30dPct.toFixed(1)}% 至 ${topGain.mcapB.toFixed(2)}B`,
-        `$USDT（7日 ${usdt ? (usdt.chg7dB >= 0 ? "+" : "") + usdt.chg7dB.toFixed(2) + "B" : "--"}）和 $USDC 何时从净流出切回净增发，才是判断 $BTC 场外活水回归最硬的先行指标`
+        `我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜：市值超 5 亿的盘子合计 ${totalB.toFixed(1)}B，近 30 日净${net30B >= 0 ? "流入" : "流出"} ${Math.abs(net30B).toFixed(2)}B，背后藏着极其刺眼的分化`,
+        `${topDrop.symbol} 30 日直接缩水 ${Math.abs(topDrop.chg30dPct).toFixed(1)}%（现 ${topDrop.mcapB.toFixed(2)}B），另一头 ${topGain.symbol} 逆势扩张 +${topGain.chg30dPct.toFixed(1)}% 至 ${topGain.mcapB.toFixed(2)}B`,
+        `开关很硬：$USDT（7日 ${usdt ? (usdt.chg7dB >= 0 ? "+" : "") + usdt.chg7dB.toFixed(2) + "B" : "--"}）和 $USDC 一天不从净流出切回净增发，饼子 $BTC 的反弹第二条腿就还是空话`
       ),
     });
   }
@@ -640,9 +684,9 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
         primaryTicker: "$SOL",
         priority: 76,
         text: P(
-          `扫一眼 DefiLlama 全链实时 TVL 座次，除以太坊外真正锁住大钱的公链梯队非常清晰`,
-          `前排分别是 ${topNonEth[0].name}（$${topNonEth[0].tvlB.toFixed(2)}B）、${topNonEth[1].name}（$${topNonEth[1].tvlB.toFixed(2)}B）和 ${topNonEth[2].name}（$${topNonEth[2].tvlB.toFixed(2)}B），资金正高度向头部高流动生态集中`,
-          `存量博弈阶段别碰没 TVL 支撑的空气公链，中线波段只盯 $SOL 、$BNB 和 $ETH 这类真实沉淀资金最多的主战场`
+          `除以太坊外，全链真正还锁着大钱的公链梯队其实越来越集中`,
+          `DefiLlama 实时 TVL 前排分别是 ${topNonEth[0].name}（$${topNonEth[0].tvlB.toFixed(2)}B）、${topNonEth[1].name}（$${topNonEth[1].tvlB.toFixed(2)}B）和 ${topNonEth[2].name}（$${topNonEth[2].tvlB.toFixed(2)}B），存量钱正在向高流动生态抱团`,
+          `缩量博弈期空气链的反弹基本都是用来卖的，中线主战场还是盯着 $SOL 、$BNB 和 $ETH 这几个真金白银沉淀最厚的池子`
         ),
       });
     }
@@ -657,14 +701,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       primaryTicker: "$PAXG",
       priority: 83,
       text: P(
-        `同一时刻拉平三条全球资金温度计，跨市场轮动逻辑一目了然`,
+        `同一时刻拉平三条全球资金温度计，资金往哪边走一眼看穿`,
         `风险端 $NVDA 报 ${fmtPrice(nvda.mark)}（24h ${fmtSigned(nvda.chgPct, 1)}，币安合约成交 ${fmtUsdM(nvda.volM)}），避险端黄金 $PAXG 稳在 ${fmtPrice(paxg.mark)}（${fmtSigned(paxg.chgPct, 2)}）`,
-        `夹在中间的 $BTC 现报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}），当芯片和黄金同时走强而大饼滞涨时，盯紧大饼补涨突破 ${fmtPrice(btc.high)} 或失守 ${fmtPrice(btc.low)} 的方向确认`
+        `夹在中间的饼子 $BTC 现报 ${fmtPrice(btc.mark)}（${fmtSigned(btc.chgPct, 1)}）——芯片和黄金都不弱、大饼却还在磨，开关放 ${fmtPrice(btc.high)} 补涨确认与 ${fmtPrice(btc.low)} 破位失效`
       ),
     });
   }
 
-  // Apply self-learned boosts from ALL @KZG6886 live posts
+  // Apply self-learned boosts from ALL 120 live @KZG6886 posts
   for (const c of candidates) {
     const b = Number(boosts[c.detector] || 0);
     c.learnedBoost = b;

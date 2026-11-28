@@ -22,8 +22,9 @@
   "min_ev_score": 72,
   "max_tickers": 3,
   "chart_every_n_posts": 5,
-  "live_profile_fetch_limit": 100,
+  "live_profile_fetch_limit": 120,
   "detector_cooldown_min": {
+    "switch_callback_verdict": 180,
     "world_macro_crypto_divergence": 150,
     "deribit_options_pain_delta": 180,
     "fng_extreme_positioning_delta": 210,

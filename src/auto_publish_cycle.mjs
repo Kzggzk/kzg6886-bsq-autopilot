@@ -234,7 +234,14 @@ if (!chosen) {
       });
       attempts.push({ detector: c.detector, pass, ok: gate.ok, ev: gate.ev.score, learnedBoost: c.learnedBoost || 0, errors: gate.errors });
       if (gate.ok) {
-        chosen = { source: `auto_${c.detector}`, file: `${bjTime().slice(0, 16).replace(/[- :]/g, "")}_${c.detector}.json`, item, gate, learnedBoost: c.learnedBoost || 0 };
+        chosen = {
+          source: `auto_${c.detector}`,
+          file: `${bjTime().slice(0, 16).replace(/[- :]/g, "")}_${c.detector}.json`,
+          item,
+          gate,
+          learnedBoost: c.learnedBoost || 0,
+          switchMeta: c.switchMeta || null,
+        };
         break;
       }
     }
@@ -322,6 +329,9 @@ if (chosen.item.detector) {
 state.tickers = state.tickers || {};
 for (const tk of chosen.gate.tickers) {
   state.tickers[tk] = nowIso();
+}
+if (chosen.switchMeta) {
+  state.last_switch = { ...chosen.switchMeta, ts: nowIso(), postId: result?.id ?? null };
 }
 saveState(state);
 
