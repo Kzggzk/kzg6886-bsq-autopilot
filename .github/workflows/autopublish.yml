@@ -2,8 +2,8 @@ name: "@KZG6886 Auto-Publish (40-80/day Ultra-High-Quality)"
 
 on:
   schedule:
-    # Every 20 minutes = 72 triggers/day -> reliably delivers 48-68 ultra-high-quality posts/day (target 40-80)
-    - cron: "*/20 * * * *"
+    # Off-peak 20-minute cadence (72 triggers/day -> 48-68 ultra-high-quality posts/day) to avoid :00/:20/:40 GitHub cron drops
+    - cron: "9,29,49 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -38,10 +38,21 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install Python chart deps & Noto CJK fonts
+      - name: Install Python chart deps & Noto CJK fonts (only when chart due)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq python3-matplotlib python3-pil fonts-noto-cjk >/dev/null
+          NEED_CHART="false"
+          if [ "${{ github.event.inputs.force_chart }}" = "true" ]; then
+            NEED_CHART="true"
+          else
+            CNT=$(node -e 'try{const s=JSON.parse(require("fs").readFileSync("state/cooldowns.json","utf8"));console.log(Number(s.posts_since_last_chart||0))}catch{console.log(99)}')
+            if [ "$CNT" -ge 3 ]; then NEED_CHART="true"; fi
+          fi
+          if [ "$NEED_CHART" = "true" ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq python3-matplotlib python3-pil fonts-noto-cjk >/dev/null
+          else
+            echo "Skipping chart apt deps (posts_since_last_chart < 3)"
+          fi
 
       - name: Run 20-minute ultra-high-quality publish cycle
         env:
