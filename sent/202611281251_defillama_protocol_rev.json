@@ -1,0 +1,30 @@
+{
+  "source": "auto_defillama_protocol_rev",
+  "detector": "defillama_protocol_rev",
+  "archetype": "ranking",
+  "category": "现金流Top10·强弱配对",
+  "has_image": true,
+  "published_text": "刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然\n​\nTether（119.1M）与 Circle USDC（47.4M）包揽前二吃掉 79% 利润；应用层 Hyperliquid Perps 以 18.94M 断层第三，领先 pump.fun（6.15M）与 Polymarket International（5.25M）\n​\n震荡市选标的只认真实收入，做强弱配对盯紧 $HYPE (64.18) 与 $TRX 相对 $ETH 的抗跌溢价",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "data_chart(+12)",
+      "ranking(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "tickers": [
+    "$HYPE",
+    "$TRX",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393012498773619,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393012498773619?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T04:51:57.207Z",
+  "published_bj": "2026-11-28 12:51:57 BJ"
+}
