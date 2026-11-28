@@ -1,0 +1,44 @@
+{
+  "source": "auto_neg_funding_basis",
+  "detector": "neg_funding_basis",
+  "archetype": "trade_tape",
+  "category": "极端负费率·防逼空插针",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安合约资金费率榜刷出极端负值，$CFG 直接跌穿 -0.913%（现价 0.0594，24h +7.7%），期现基差拉开到 -1.77%\n​\n紧跟着的 $TLM 同样打到 -0.910%（24h +9.0%，成交 2700 万美元），空头正贴着高额费率排队往里挤\n​\n深负费率盘口在结算前最容易拉出暴力逼空针，想做空别硬扛费率——开关放在费率收敛或放量跌破日内低点 0.0534，这之前我宁可旁观",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 2,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动5.9%",
+      "16个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪10",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$CFG",
+    "$TLM"
+  ],
+  "publish_result": {
+    "id": 393059330407867,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393059330407867?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T08:02:30.691Z",
+  "published_bj": "2026-11-28 16:02:30 BJ"
+}
