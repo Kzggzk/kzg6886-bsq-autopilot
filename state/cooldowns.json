@@ -1,12 +1,15 @@
 {
-  "posts_since_last_chart": 0,
+  "posts_since_last_chart": 1,
   "detectors": {
-    "defillama_protocol_rev": "2026-11-28T04:51:57.208Z"
+    "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
+    "neg_funding_basis": "2026-11-28T05:53:21.865Z"
   },
   "tickers": {
     "$HYPE": "2026-11-28T04:51:57.208Z",
     "$TRX": "2026-11-28T04:51:57.208Z",
-    "$ETH": "2026-11-28T04:51:57.208Z"
+    "$ETH": "2026-11-28T04:51:57.208Z",
+    "$CFG": "2026-11-28T05:53:21.865Z",
+    "$HAEDAL": "2026-11-28T05:53:21.865Z"
   },
-  "variant_cursor": 1
+  "variant_cursor": 2
 }

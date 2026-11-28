@@ -1,0 +1,29 @@
+{
+  "source": "auto_neg_funding_basis",
+  "detector": "neg_funding_basis",
+  "archetype": "trade_tape",
+  "category": "极端负费率·防逼空插针",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "刚扫了一圈币安合约资金费率榜，最极端的负费率异动在 $CFG ：费率直接打到 -1.552%，期现基差拉开到 -3.12%\n​\n排在第二的 $HAEDAL 同样给出 -1.075% 负费率（24h -25.8%，成交 1.14 亿美元），空头正贴着高额费率排队下注\n​\n这种深负费率盘口在结算窗口前极易拉出暴力逼空针，想做空别硬扛费率，等费率收敛或放量破日内低点 0.0511 再动手更稳",
+  "ev": {
+    "score": 94,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "trade_prompt(+10)",
+      "first_person(+6)"
+    ]
+  },
+  "tickers": [
+    "$CFG",
+    "$HAEDAL"
+  ],
+  "publish_result": {
+    "id": 393027591154286,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393027591154286?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T05:53:21.865Z",
+  "published_bj": "2026-11-28 13:53:21 BJ"
+}
