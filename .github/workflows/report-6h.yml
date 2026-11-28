@@ -3,7 +3,7 @@ name: "@KZG6886 Every-6h Performance Data Summary"
 on:
   schedule:
     # 00:05, 06:05, 12:05, 18:05 Beijing Time (UTC+8)
-    - cron: "5 4,10,16,22 * * *"
+    - cron: "6 4,10,16,22 * * *"
   workflow_dispatch:
 
 permissions:
@@ -38,7 +38,7 @@ jobs:
           git config user.email "bsq-autopilot@users.noreply.github.com"
           git add reports/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(report-6h): update 6h performance summary [skip ci]"
+            git commit -m "chore(report-6h): update 6h performance summary"
             git pull --rebase origin main || true
             git push origin main
           fi
