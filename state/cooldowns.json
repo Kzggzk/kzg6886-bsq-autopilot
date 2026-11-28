@@ -1,31 +1,32 @@
 {
-  "posts_since_last_chart": 2,
+  "posts_since_last_chart": 3,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
     "crowded_pos_funding_vs_spot": "2026-11-28T07:22:55.314Z",
-    "world_macro_crypto_divergence": "2026-11-28T16:26:08.729Z"
+    "world_macro_crypto_divergence": "2026-11-28T16:26:08.729Z",
+    "fng_extreme_positioning_delta": "2026-11-28T22:33:27.224Z"
   },
   "tickers": {
     "$HYPE": "2026-11-28T04:51:57.208Z",
     "$TRX": "2026-11-28T04:51:57.208Z",
-    "$ETH": "2026-11-28T16:26:08.729Z",
+    "$ETH": "2026-11-28T22:33:27.224Z",
     "$CFG": "2026-11-28T08:02:30.692Z",
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-28T07:22:55.314Z",
-    "$BTC": "2026-11-28T16:26:08.729Z",
+    "$BTC": "2026-11-28T22:33:27.224Z",
     "$TLM": "2026-11-28T08:02:30.692Z"
   },
-  "variant_cursor": 6,
-  "last_6h_report_slot": "2026-11-29_H00",
+  "variant_cursor": 7,
+  "last_6h_report_slot": "2026-11-29_H06",
   "last_switch": {
     "symbol": "BTCUSDT",
     "ticker": "$BTC",
-    "refPrice": 59382.2,
-    "levelHigh": 60537,
+    "refPrice": 59407.5417971,
+    "levelHigh": 60243.1,
     "levelLow": 58900.3,
-    "ts": "2026-11-28T16:26:08.729Z",
-    "postId": 393183103421587
+    "ts": "2026-11-28T22:33:27.224Z",
+    "postId": 393273373183375
   }
 }

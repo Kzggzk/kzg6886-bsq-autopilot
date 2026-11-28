@@ -1,0 +1,44 @@
+{
+  "source": "auto_fng_extreme_positioning_delta",
+  "detector": "fng_extreme_positioning_delta",
+  "archetype": "macro",
+  "category": "情绪vs仓位背离·Delta体检",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "恐惧贪婪指数掉到 10（Extreme Fear），较昨天 -2、比 7 天前又掉了 1 点；全网加密总市值 $2.06T（24h -3.44%），BTC 市占 57.7%\n​\n我还寻思恐慌成这样多头早洗干净了呢，结果币安 $BTC 多头账户还占着 74.8%（$ETH 72.7%），嘴上极度恐慌、手里死扛多单，搁这各说各话呢\n​\n开关没变：币安 $BTC 守住 58,900 且主动买盘回来，反弹才不是用来卖的；破了 58,900 我先不赌底",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 4,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "16个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪10",
+      "突发消息3条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393273373183375,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393273373183375?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T22:33:27.224Z",
+  "published_bj": "2026-11-29 06:33:27 BJ"
+}
