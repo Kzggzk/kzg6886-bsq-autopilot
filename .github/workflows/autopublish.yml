@@ -3,7 +3,7 @@ name: "@KZG6886 Auto-Publish (40-80/day Ultra-High-Quality)"
 on:
   schedule:
     # Off-peak 20-minute cadence (72 triggers/day -> 48-68 ultra-high-quality posts/day) to avoid :00/:20/:40 GitHub cron drops
-    - cron: "9,29,49 * * * *"
+    - cron: "14,34,54 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -71,7 +71,7 @@ jobs:
           git config user.email "bsq-autopilot@users.noreply.github.com"
           git add state/ sent/ queue/ logs/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(autopublish): record live cycle [skip ci]"
+            git commit -m "chore(autopublish): record live cycle"
             git pull --rebase origin main || true
             git push origin main
           fi
