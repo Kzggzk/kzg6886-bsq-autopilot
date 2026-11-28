@@ -1,0 +1,29 @@
+{
+  "source": "auto_crowded_pos_funding_vs_spot",
+  "detector": "crowded_pos_funding_vs_spot",
+  "archetype": "ranking",
+  "category": "涨幅榜解剖·费率体检",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆\n​\n$PORTAL 24h 涨 32.3% 至 0.0165（合约成交 8.98 亿美元），资金费率却压在 -0.0271%，追高情绪克制\n​\n反观 $BULLA 资金费率飙到 +0.0992%（24h -9.9%，成交 1.78 亿美元），高正费率下杠杆多头过于拥挤，短线宁可盯 $PORTAL 回踩强弱也别硬追高费率",
+  "ev": {
+    "score": 99,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "tickers": [
+    "$PORTAL",
+    "$BULLA"
+  ],
+  "publish_result": {
+    "id": 393049600796123,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393049600796123?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-28T07:22:55.314Z",
+  "published_bj": "2026-11-28 15:22:55 BJ"
+}
