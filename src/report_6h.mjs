@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 /**
- * Every-6-Hour Performance Analytics & RSI Review Engine for @KZG6886
+ * Every-6-Hour Performance Analytics & Self-Learning RSI Review Engine for @KZG6886 (v3.0)
  * Pulls live metrics for ALL @KZG6886 posts in the last 6h and 24h windows,
- * joins with sent/ metadata (detector, archetype, EV, image), computes lift,
+ * runs self-learner against all live posts, updates state/voice_memory.json,
  * saves reports/LATEST_6H_REPORT.md + timestamped archives + ISSUE_BODY.md.
  */
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { CONFIG, fetchLiveProfilePosts } from "./gatekeeper.mjs";
+import { learnFromLivePosts } from "./self_learner.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -36,7 +37,6 @@ const nowMs = Date.now();
 const h6 = 6 * 3600 * 1000;
 const h24 = 24 * 3600 * 1000;
 
-// Load local sent metadata map by post id
 const metaById = new Map();
 if (fs.existsSync(SENT_DIR)) {
   for (const f of fs.readdirSync(SENT_DIR).filter((x) => x.endsWith(".json"))) {
@@ -49,6 +49,7 @@ if (fs.existsSync(SENT_DIR)) {
 }
 
 const livePosts = (await fetchLiveProfilePosts(CONFIG.uid, 120)).filter((p) => !p.sticky);
+const voiceMemory = learnFromLivePosts(livePosts, { persist: true });
 
 const enriched = livePosts.map((p) => {
   const m = metaById.get(p.id);
@@ -112,7 +113,7 @@ md.push("## 1. 核心流量与健康指标");
 md.push(`| 统计窗口 | 实发条数 | 总阅读 | 均阅读 | 中位阅读 | >=5K 爆款 | 赞 / 评 / 转 | PENDING 限流 |`);
 md.push(`|---|---:|---:|---:|---:|---:|---:|---:|`);
 md.push(`| **近 6 小时** | ${s6.count} | ${s6.totalViews.toLocaleString()} | ${s6.avgViews.toLocaleString()} | ${s6.medViews.toLocaleString()} | ${s6.over5k} (${s6.over5kPct}%) | ${s6.likes} / ${s6.comments} / ${s6.shares} | ${s6.pending} |`);
-md.push(`| **近 24 小时** | ${s24.count} / 80 | ${s24.totalViews.toLocaleString()} | ${s24.avgViews.toLocaleString()} | ${s24.medViews.toLocaleString()} | ${s24.over5k} (${s24.over5kPct}%) | ${s24.likes} / ${s24.comments} / ${s24.shares} | ${s24.pending} |`);
+md.push(`| **近 24 小时** | ${s24.count} / ${CONFIG.max_per_24h} | ${s24.totalViews.toLocaleString()} | ${s24.avgViews.toLocaleString()} | ${s24.medViews.toLocaleString()} | ${s24.over5k} (${s24.over5kPct}%) | ${s24.likes} / ${s24.comments} / ${s24.shares} | ${s24.pending} |`);
 md.push(`| ↳ 24h 带图帖 | ${img24.count} | ${img24.totalViews.toLocaleString()} | ${img24.avgViews.toLocaleString()} | ${img24.medViews.toLocaleString()} | ${img24.over5k} | ${img24.likes} / ${img24.comments} / ${img24.shares} | ${img24.pending} |`);
 md.push(`| ↳ 24h 纯文短刀 | ${txt24.count} | ${txt24.totalViews.toLocaleString()} | ${txt24.avgViews.toLocaleString()} | ${txt24.medViews.toLocaleString()} | ${txt24.over5k} | ${txt24.likes} / ${txt24.comments} / ${txt24.shares} | ${txt24.pending} |`);
 md.push("");
@@ -137,27 +138,28 @@ if (w6.length) {
   md.push("");
 }
 
-md.push("## 4. RSI 自动诊断与下个 6 小时调优");
+md.push("## 4. RSI 自我学习与下个 6 小时调优");
 if (s24.pending > 0) {
-  md.push(`- ⚠️ **风控告警**：24h 内出现 ${s24.pending} 条 \`PENDING\`，建议检查间隔或适当拉长 \`min_gap_min\` 至 22–25 分钟。`);
+  md.push(`- ⚠️ **风控告警**：24h 内出现 ${s24.pending} 条 \`PENDING\`，安全刹车已自动拉长发帖间隔。`);
 } else {
-  md.push(`- ✅ **风控健康**：24h 内 0 条 \`PENDING\`，当前发帖节拍与防重策略稳定。`);
+  md.push(`- ✅ **风控健康**：24h 内 0 条 \`PENDING\`，热度自适应节拍与防重策略稳定。`);
 }
-if (s24.count < 40) {
-  md.push(`- 📈 **产能提示**：近 24h 累计 ${s24.count} 条（目标 40–80 条超高质量/日），Autopilot 每 20 分钟自动触发将稳步拉升至 48–68 条/日。`);
-} else if (s24.count >= 74) {
-  md.push(`- 🛡️ **限额保护**：近 24h 已达 ${s24.count}/78，接近安全红线，后续自动限速保安全。`);
+md.push(`- 🧠 **自我学习基线（基于全量 @KZG6886 线上真帖）**：成熟帖中位阅读 **${voiceMemory.baseline_median_views.toLocaleString()}**；当前受众最买单主题：${voiceMemory.top_human_themes.length ? voiceMemory.top_human_themes.map((t) => `\`${t}\``).join("、") : "均衡分布"}（已自动写入 \`state/voice_memory.json\` 加权下一周期）。`);
+if (s24.count < CONFIG.daily_target_min) {
+  md.push(`- 📈 **产能爬坡中**：近 24h 累计 ${s24.count} 条（目标 ${CONFIG.daily_target_min}–${CONFIG.daily_target_max} 条/日随行情热度自适应）。`);
+} else if (s24.count >= CONFIG.max_per_24h - 4) {
+  md.push(`- 🛡️ **限额保护**：近 24h 已达 ${s24.count}/${CONFIG.max_per_24h}，接近安全缓冲线，自动限速。`);
 }
 if (img24.count > 0 && txt24.count > 0 && img24.avgViews > txt24.avgViews * 1.4) {
-  md.push(`- 🖼️ **配图增益显著**：带原创数据图均阅读 ${img24.avgViews.toLocaleString()} vs 纯文 ${txt24.avgViews.toLocaleString()}（${(img24.avgViews / Math.max(txt24.avgViews, 1)).toFixed(1)}x），继续保持每 5 条配 1 张实时雷达/榜单图。`);
+  md.push(`- 🖼️ **配图增益显著**：带原创黑金图均阅读 ${img24.avgViews.toLocaleString()} vs 纯文 ${txt24.avgViews.toLocaleString()}（${(img24.avgViews / Math.max(txt24.avgViews, 1)).toFixed(1)}x），继续保持每 5 条配 1 张动态图。`);
 }
 if (bot3.length) {
-  md.push(`- 🔍 **低流量样本观察（发布超 45 分钟后）**：最低阅读 ${bot3[0].views}（\`${bot3[0].category}\`），持续监控该类触发器表现。`);
+  md.push(`- 🔍 **低流量样本观察（发布超 45 分钟后）**：最低阅读 ${bot3[0].views}（\`${bot3[0].category}\`），持续降权观察。`);
 }
 
 const stamp = bjStamp(nowMs);
 const mdText = md.join("\n") + "\n";
-const jsonObj = { generated_at_bj: bjStr(nowMs) + " BJ", window_6h: s6, window_24h: s24, img24, txt24, top5, recent_6h: w6 };
+const jsonObj = { generated_at_bj: bjStr(nowMs) + " BJ", window_6h: s6, window_24h: s24, img24, txt24, top5, recent_6h: w6, voice_memory: voiceMemory };
 
 fs.writeFileSync(path.join(REPORT_DIR, `report_${stamp}.md`), mdText);
 fs.writeFileSync(path.join(REPORT_DIR, `report_${stamp}.json`), JSON.stringify(jsonObj, null, 2) + "\n");

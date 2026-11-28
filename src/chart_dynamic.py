@@ -1,8 +1,8 @@
 #!/usr/bin/python3
 """
-Dynamic Dark-Theme Financial Chart Generator for @KZG6886 GitHub Actions Autopilot.
+Dynamic Dark-Theme Financial Chart Generator for @KZG6886 GitHub Actions Autopilot (v3.0).
 Usage: python3 src/chart_dynamic.py <spec.json> <output.png>
-Supported chart types: ls_radar | protocol_rev | stablecoin_flow
+Supported chart types: ls_radar | protocol_rev | stablecoin_flow | macro_delta
 """
 import json
 import os
@@ -257,6 +257,63 @@ def render_stablecoin_flow(spec, out_path):
     plt.close(fig)
 
 
+def render_macro_delta(spec, out_path):
+    rows = list(reversed(spec["rows"][:10]))
+    fig = plt.figure(figsize=(16, 10.6), dpi=120, facecolor=BG)
+    bg = fig.add_axes([0, 0, 1, 1], facecolor=BG)
+    bg.axis("off")
+
+    bg.add_patch(patches.Rectangle((0.038, 0.940), 0.006, 0.038, facecolor=GOLD, transform=bg.transAxes))
+    bg.text(0.052, 0.973, spec["title"], fontproperties=FP_TITLE, color=TEXT, va="top", ha="left", transform=bg.transAxes)
+    bg.text(0.052, 0.928, spec["subtitle"], fontproperties=FP_SUB, color=MUTED, va="top", ha="left", transform=bg.transAxes)
+
+    xs = [0.038, 0.352, 0.666]
+    for i, k in enumerate(spec["kpis"][:3]):
+        draw_kpi(bg, xs[i], 0.784, 0.296, 0.100, k["label"], k["value"], k["sub"], COLOR_MAP.get(k.get("accent", "gold"), GOLD))
+
+    bg.text(0.042, 0.744, "跨市场资产", fontproperties=FP_SEC, color=MUTED, ha="left", va="center", transform=bg.transAxes)
+    bg.text(0.390, 0.744, "24h / 日内涨跌幅对比 (%)", fontproperties=FP_SEC, color=MUTED, ha="center", va="center", transform=bg.transAxes)
+    bg.text(0.680, 0.744, "最新报价", fontproperties=FP_SEC, color=MUTED, ha="right", va="center", transform=bg.transAxes)
+    bg.text(0.715, 0.744, "盘口结构 / Delta 信号", fontproperties=FP_SEC, color=MUTED, ha="left", va="center", transform=bg.transAxes)
+    bg.plot([0.038, 0.962], [0.725, 0.725], color=BORDER, linewidth=1.2, transform=bg.transAxes)
+
+    pcts = [float(r["pct"]) for r in rows]
+    max_abs = max([abs(p) for p in pcts] + [2.5]) * 1.45
+    ax = fig.add_axes([0.195, 0.088, 0.385, 0.622], facecolor="none")
+    ax.set_xlim(-max_abs, max_abs)
+    ax.set_ylim(-0.6, len(rows) - 0.4)
+    ax.axvline(0, color="#6B7280", linewidth=1.4, zorder=2)
+
+    for idx, r in enumerate(rows):
+        pct = float(r["pct"])
+        y_fig = ax.transData.transform((0, idx))[1] / (fig.get_figheight() * fig.dpi)
+        if idx % 2 == 1:
+            bg.add_patch(patches.Rectangle((0.038, y_fig - 0.028), 0.924, 0.056, facecolor="#121720", edgecolor="none", transform=bg.transAxes, zorder=0))
+        is_crypto = r.get("group") == "crypto"
+        bar_col = (GOLD if is_crypto else GREEN) if pct >= 0 else RED
+        ax.barh(idx, pct, height=0.54, color=bar_col, edgecolor="none", zorder=3, alpha=0.93)
+        pad = max_abs * 0.04
+        if pct >= 0:
+            ax.text(pct + pad, idx, f"+{pct:.2f}%", fontproperties=FP_VAL, color=bar_col, va="center", ha="left", zorder=4)
+        else:
+            ax.text(pct - pad, idx, f"{pct:.2f}%", fontproperties=FP_VAL, color=RED, va="center", ha="right", zorder=4)
+        bg.text(0.042, y_fig, r["label"], fontproperties=FP_LABEL, color=GOLD if is_crypto else TEXT, va="center", ha="left", transform=bg.transAxes)
+        bg.text(0.680, y_fig, r["price"], fontproperties=FP_VAL, color=TEXT, va="center", ha="right", transform=bg.transAxes)
+        bg.text(0.715, y_fig, r["note"], fontproperties=FP_META, color=MUTED, va="center", ha="left", transform=bg.transAxes)
+
+    ax.set_yticks([])
+    for sp in ["top", "right", "left"]:
+        ax.spines[sp].set_visible(False)
+    ax.spines["bottom"].set_color(BORDER)
+    ax.tick_params(axis="x", colors=MUTED, length=4)
+
+    bg.plot([0.038, 0.962], [0.052, 0.052], color=BORDER, linewidth=1.0, transform=bg.transAxes)
+    bg.text(0.038, 0.026, spec["footer"], fontproperties=FP_FOOT, color=MUTED, va="center", ha="left", transform=bg.transAxes)
+    bg.text(0.962, 0.026, "@KZG6886 · 口罩哥", fontproperties=FP_WM, color=GOLD, va="center", ha="right", transform=bg.transAxes)
+    fig.savefig(out_path, dpi=120, facecolor=BG)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     spec_path, out_path = sys.argv[1], sys.argv[2]
     with open(spec_path, "r", encoding="utf-8") as f:
@@ -269,6 +326,8 @@ if __name__ == "__main__":
         render_protocol_rev(spec, out_path)
     elif kind == "stablecoin_flow":
         render_stablecoin_flow(spec, out_path)
+    elif kind == "macro_delta":
+        render_macro_delta(spec, out_path)
     else:
         raise ValueError(f"Unknown chart type: {kind}")
     print(f"CHART_OK: {out_path}")

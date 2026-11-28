@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * RSI v5.0 Pre-Publish Gatekeeper for @KZG6886 (7x24 GitHub Actions Edition)
+ * RSI v5.1 Pre-Publish Gatekeeper for @KZG6886 (7x24 Heat-Adaptive v3.0 Edition)
  * Enforces OpenAPI limits, zero-width spacing, Lieflat 2.0 voice rules,
- * L0 red lines, live 48h dedup, 18m anti-burst spacing, and 78/24h hard cap.
+ * L0 red lines, live 48h dedup, dynamic heat-adaptive spacing, and 90/24h hard cap.
  */
 import fs from "fs";
 import path from "path";
@@ -73,10 +73,10 @@ export function computeEvScore(text, meta = {}) {
   const hasZwsp = text.includes("\n\u200b\n");
   const hasImages = Array.isArray(meta.images) && meta.images.length > 0;
 
-  if (len >= 110 && len <= 260) {
+  if (len >= 110 && len <= 275) {
     score += 12;
     reasons.push("len_knife(+12)");
-  } else if (len > 260 && len <= 390) {
+  } else if (len > 275 && len <= 410) {
     score += 7;
     reasons.push("len_mid(+7)");
   } else {
@@ -100,19 +100,19 @@ export function computeEvScore(text, meta = {}) {
     score += 12;
     reasons.push("data_chart(+12)");
   }
-  if (/(Top\s?\d+|前[十五三]|排行|榜单|对比|分化|反超)/i.test(text) || meta.archetype === "ranking") {
+  if (/(Top\s?\d+|前[十五三]|排行|榜单|对比|分化|反超|劈叉|背离)/i.test(text) || meta.archetype === "ranking") {
     score += 11;
-    reasons.push("ranking(+11)");
+    reasons.push("ranking_or_div(+11)");
   }
-  if (/(解锁|悬崖解锁|抛压|流通量)/i.test(text) || meta.archetype === "unlock") {
+  if (/(解锁|悬崖解锁|抛压|流通量|期权|Put\/Call|Deribit|恐惧贪婪)/i.test(text) || meta.archetype === "unlock" || meta.archetype === "macro") {
     score += 10;
-    reasons.push("unlock(+10)");
+    reasons.push("catalyst_macro(+10)");
   }
-  if (/(费率|贴水|溢价|爆仓|逼空|关口|回踩|支撑|阻力|放量|插针|成交额|日内高|前高|强弱|主动买|多头账户|空头账户|OI|持仓)/.test(text)) {
+  if (/(费率|贴水|溢价|爆仓|逼空|关口|回踩|支撑|阻力|放量|插针|成交额|日内高|前高|强弱|主动买|多头账户|空头账户|OI|持仓|盈亏比|失效|止损|变盘|蓄力|补涨|VIX|美债)/i.test(text)) {
     score += 10;
     reasons.push("trade_prompt(+10)");
   }
-  if (/(我拉了|我刚翻了|我算了|我看下来|盯了|顺手拉|我查了|刚扫了一圈|扫一眼|拉了一遍)/.test(text)) {
+  if (/(我拉了|我刚翻了|我算了|我看下来|盯了|顺手拉|我查了|刚扫了一圈|扫一眼|拉了一遍|拉平|刚刷了|说白了|盘口给|对照)/.test(text)) {
     score += 6;
     reasons.push("first_person(+6)");
   }
@@ -209,7 +209,10 @@ export function lintItem(item) {
   return { ok: errors.length === 0, text, cleanLen, tickers, ev, errors };
 }
 
-export async function gateCheck(item, { livePosts = null, ignoreTiming = false } = {}) {
+export async function gateCheck(
+  item,
+  { livePosts = null, ignoreTiming = false, effectiveMax24h = CONFIG.max_per_24h, effectiveMinGapMin = CONFIG.min_gap_min } = {}
+) {
   const lint = lintItem(item);
   const errors = [...lint.errors];
   const posts = livePosts || (await fetchLiveProfilePosts());
@@ -223,11 +226,11 @@ export async function gateCheck(item, { livePosts = null, ignoreTiming = false }
   const newest = nonSticky.length ? nonSticky.reduce((a, b) => (a.tsMs >= b.tsMs ? a : b)) : null;
   const minsSinceLast = newest ? (nowMs - newest.tsMs) / 60000 : 9999;
 
-  if (last24h.length >= CONFIG.max_per_24h) {
-    errors.push(`Rolling 24h cap reached (${last24h.length}/${CONFIG.max_per_24h})`);
+  if (last24h.length >= effectiveMax24h) {
+    errors.push(`Rolling 24h cap reached (${last24h.length}/${effectiveMax24h})`);
   }
-  if (!ignoreTiming && minsSinceLast < CONFIG.min_gap_min) {
-    errors.push(`Spacing gate: last live post was ${minsSinceLast.toFixed(1)}m ago (< ${CONFIG.min_gap_min}m)`);
+  if (!ignoreTiming && minsSinceLast < effectiveMinGapMin) {
+    errors.push(`Spacing gate: last live post was ${minsSinceLast.toFixed(1)}m ago (< ${effectiveMinGapMin}m)`);
   }
 
   let maxSim = 0;
@@ -251,8 +254,9 @@ export async function gateCheck(item, { livePosts = null, ignoreTiming = false }
     ev: lint.ev,
     liveState: {
       rolling24h: last24h.length,
-      maxPer24h: CONFIG.max_per_24h,
+      maxPer24h: effectiveMax24h,
       minsSinceLast: Number(minsSinceLast.toFixed(1)),
+      minGapMin: effectiveMinGapMin,
       max48hJaccard: Number(maxSim.toFixed(3)),
     },
     errors,

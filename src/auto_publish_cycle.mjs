@@ -1,25 +1,24 @@
 #!/usr/bin/env node
 /**
- * Single 20-Minute Autopilot Publishing Cycle (GitHub Actions + Local CLI)
+ * Single Heat-Adaptive 15-Minute Autopilot Publishing Cycle (v3.0 Pro-Trading Edition)
  * Order of execution:
  *   1. Kill-switch check (HALT file or env HALT_POSTING=true)
- *   2. Live @KZG6886 spacing (>=18m) & rolling 24h cap (<78/80) check BEFORE heavy work
- *   3. Priority bespoke queue/*.json (auto-skips expired items)
- *   4. Otherwise live multi-source fetch -> 12-detector alpha engine -> cooldown filter
- *      -> dynamic PNG chart generation (~15-18% cadence) -> RSI v5.0 Gatekeeper check
- *   5. Official square-post OpenAPI upload + publish -> persist sent/, state/cooldowns.json, logs/ledger.jsonl
- *
- * Flags:
- *   --dry-run   Generate, render chart if triggered, run full Gatekeeper, DO NOT publish.
- *   --force-chart  Force chart rendering on chart-eligible candidate (for testing).
+ *   2. Fetch live @KZG6886 posts -> self-learn voice/theme/detector multipliers (state/voice_memory.json)
+ *   3. Fetch global situational awareness + market data -> compute Market Heat Index (0-100) + Snapshot Deltas
+ *   4. Compute dynamic heat-adaptive pacing (60-90/day: hot=14m/90, normal=16m/78, quiet=20m/64, PENDING brake=24m)
+ *   5. Priority bespoke queue/*.json -> otherwise 21-detector pro-trading Delta Thinking engine
+ *      -> dynamic dark chart (~1-in-5) -> RSI v5.1 Gatekeeper -> Binance Square OpenAPI publish
+ *   6. Save state/cooldowns.json, state/market_snapshot.json, sent/*.json, logs/ledger.jsonl,
+ *      tmp/LATEST_PUBLISHED_COMMENT.md (Issue #2), and auto-run 6h report (Issue #1) whenever a 6h BJ window crosses!
  */
 import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
 import { fileURLToPath } from "url";
 import { CONFIG, fetchLiveProfilePosts, gateCheck } from "./gatekeeper.mjs";
-import { fetchAllLiveData } from "./market_data.mjs";
+import { fetchAllLiveData, saveSnapshot } from "./market_data.mjs";
 import { generateCandidates } from "./alpha_engine.mjs";
+import { learnFromLivePosts } from "./self_learner.mjs";
 import { publish, resolveApiKey, uploadImage } from "../square-post/scripts/lib.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -45,6 +44,13 @@ function bjTime(ms = Date.now()) {
   return new Date(ms + 8 * 3600 * 1000).toISOString().replace("T", " ").slice(0, 19) + " BJ";
 }
 
+function currentBj6hSlot(ms = Date.now()) {
+  const d = new Date(ms + 8 * 3600 * 1000);
+  const dateStr = d.toISOString().slice(0, 10);
+  const slot = Math.floor(d.getUTCHours() / 6) * 6; // 0, 6, 12, 18
+  return `${dateStr}_H${String(slot).padStart(2, "0")}`;
+}
+
 function logEvent(obj) {
   const line = JSON.stringify({ ts: nowIso(), bj: bjTime(), ...obj });
   if (!DRY_RUN) fs.appendFileSync(LEDGER_FILE, line + "\n");
@@ -55,7 +61,7 @@ function loadState() {
   try {
     return JSON.parse(fs.readFileSync(STATE_FILE, "utf8"));
   } catch {
-    return { posts_since_last_chart: 0, detectors: {}, tickers: {}, variant_cursor: 0 };
+    return { posts_since_last_chart: 0, detectors: {}, tickers: {}, variant_cursor: 0, last_6h_report_slot: null };
   }
 }
 
@@ -79,33 +85,84 @@ function renderDynamicChart(chartSpec) {
   return outPath;
 }
 
+function maybeRun6hReport(state) {
+  if (DRY_RUN) return;
+  const slot = currentBj6hSlot();
+  if (state.last_6h_report_slot === slot) return;
+  try {
+    execFileSync(process.execPath, [path.join(__dirname, "report_6h.mjs")], { stdio: "inherit" });
+    state.last_6h_report_slot = slot;
+    saveState(state);
+    fs.writeFileSync(path.join(TMP_DIR, "REPORT_6H_DUE"), slot + "\n");
+  } catch (err) {
+    logEvent({ event: "auto_report_6h_error", error: err.message });
+  }
+}
+
+function computeAdaptivePacing(heat, pending6h) {
+  const hp = CONFIG.heat_pacing || {};
+  let minGapMin = CONFIG.min_gap_min || 16;
+  let maxPer24h = CONFIG.max_per_24h || 80;
+  if (heat.regime === "hot") {
+    minGapMin = hp.hot_gap_min ?? 14;
+    maxPer24h = hp.hot_cap_24h ?? 90;
+  } else if (heat.regime === "normal") {
+    minGapMin = hp.normal_gap_min ?? 16;
+    maxPer24h = hp.normal_cap_24h ?? 78;
+  } else {
+    minGapMin = hp.quiet_gap_min ?? 20;
+    maxPer24h = hp.quiet_cap_24h ?? 64;
+  }
+  if (pending6h > 0) {
+    minGapMin = Math.max(minGapMin, hp.pending_safety_gap_min ?? 24);
+  }
+  return { minGapMin, maxPer24h };
+}
+
 // 1. Kill switch check
 if (process.env.HALT_POSTING === "true" || fs.existsSync(path.join(ROOT, "HALT"))) {
   logEvent({ event: "skipped_halt", reason: "HALT_POSTING=true or HALT file exists" });
   process.exit(0);
 }
 
-// 2. Live profile pacing check
-const livePosts = await fetchLiveProfilePosts();
+const state = loadState();
+if (FORCE_CHART) state.posts_since_last_chart = 99;
+
+// 2. Fetch live profile + global market data in parallel so we always learn, snapshot deltas, and measure heat
+const [livePosts, liveData] = await Promise.all([
+  fetchLiveProfilePosts(),
+  fetchAllLiveData(),
+]);
+
+const voiceMemory = learnFromLivePosts(livePosts, { persist: !DRY_RUN });
+if (!DRY_RUN) saveSnapshot(liveData);
+
+const { minGapMin, maxPer24h } = computeAdaptivePacing(liveData.heat, voiceMemory.pending_6h);
+
 const nonSticky = livePosts.filter((p) => !p.sticky);
 const nowMs = Date.now();
 const last24h = nonSticky.filter((p) => nowMs - p.tsMs <= 24 * 3600 * 1000);
 const newest = nonSticky.length ? nonSticky.reduce((a, b) => (a.tsMs >= b.tsMs ? a : b)) : null;
 const minsSinceLast = newest ? (nowMs - newest.tsMs) / 60000 : 9999;
 
+// Even if spacing skips a post, check if the 6-hour report window crossed
+maybeRun6hReport(state);
+
 if (!DRY_RUN) {
-  if (last24h.length >= CONFIG.max_per_24h) {
-    logEvent({ event: "skipped_24h_cap", rolling24h: last24h.length, cap: CONFIG.max_per_24h });
+  if (last24h.length >= maxPer24h) {
+    logEvent({ event: "skipped_24h_cap", rolling24h: last24h.length, cap: maxPer24h, heat: liveData.heat });
     process.exit(0);
   }
-  if (minsSinceLast < CONFIG.min_gap_min) {
-    logEvent({ event: "skipped_spacing", minsSinceLast: Number(minsSinceLast.toFixed(1)), minGap: CONFIG.min_gap_min });
+  if (minsSinceLast < minGapMin) {
+    logEvent({
+      event: "skipped_spacing",
+      minsSinceLast: Number(minsSinceLast.toFixed(1)),
+      minGap: minGapMin,
+      heat: liveData.heat,
+    });
     process.exit(0);
   }
 }
-
-const state = loadState();
-if (FORCE_CHART) state.posts_since_last_chart = 99;
 
 let chosen = null;
 let queueFileToRemove = null;
@@ -121,7 +178,12 @@ for (const f of qFiles) {
     continue;
   }
   if (item.not_before && Date.parse(item.not_before) > nowMs) continue;
-  const gate = await gateCheck(item, { livePosts, ignoreTiming: DRY_RUN });
+  const gate = await gateCheck(item, {
+    livePosts,
+    ignoreTiming: DRY_RUN,
+    effectiveMax24h: maxPer24h,
+    effectiveMinGapMin: minGapMin,
+  });
   if (gate.ok) {
     chosen = { source: "manual_queue", file: f, item, gate };
     queueFileToRemove = full;
@@ -131,18 +193,17 @@ for (const f of qFiles) {
   }
 }
 
-// 4. Live autonomous 12-detector alpha engine
+// 4. Live autonomous 21-detector pro-trading & global situational awareness engine
 if (!chosen) {
-  const liveData = await fetchAllLiveData();
-  const candidates = generateCandidates(liveData, state);
+  const candidates = generateCandidates(liveData, state, voiceMemory);
   const attempts = [];
 
   for (const pass of ["strict_cooldown", "relaxed_ticker", "relaxed_all"]) {
     if (chosen) break;
     for (const c of candidates) {
-      const detCd = CONFIG.detector_cooldown_min?.[c.detector] ?? 180;
+      const detCd = CONFIG.detector_cooldown_min?.[c.detector] ?? 150;
       const detCool = isCoolingDown(state.detectors?.[c.detector], detCd);
-      const tkrCool = isCoolingDown(state.tickers?.[c.primaryTicker], CONFIG.ticker_cooldown_min ?? 120);
+      const tkrCool = isCoolingDown(state.tickers?.[c.primaryTicker], CONFIG.ticker_cooldown_min ?? 75);
 
       if (pass === "strict_cooldown" && (detCool || tkrCool)) continue;
       if (pass === "relaxed_ticker" && detCool) continue;
@@ -165,25 +226,32 @@ if (!chosen) {
         images,
         text: c.text,
       };
-      const gate = await gateCheck(item, { livePosts, ignoreTiming: DRY_RUN });
-      attempts.push({ detector: c.detector, pass, ok: gate.ok, ev: gate.ev.score, errors: gate.errors });
+      const gate = await gateCheck(item, {
+        livePosts,
+        ignoreTiming: DRY_RUN,
+        effectiveMax24h: maxPer24h,
+        effectiveMinGapMin: minGapMin,
+      });
+      attempts.push({ detector: c.detector, pass, ok: gate.ok, ev: gate.ev.score, learnedBoost: c.learnedBoost || 0, errors: gate.errors });
       if (gate.ok) {
-        chosen = { source: `auto_${c.detector}`, file: `${bjTime().slice(0, 16).replace(/[- :]/g, "")}_${c.detector}.json`, item, gate };
+        chosen = { source: `auto_${c.detector}`, file: `${bjTime().slice(0, 16).replace(/[- :]/g, "")}_${c.detector}.json`, item, gate, learnedBoost: c.learnedBoost || 0 };
         break;
       }
     }
   }
 
   if (!chosen) {
-    logEvent({ event: "no_candidate_passed", attempts: attempts.slice(0, 10) });
+    logEvent({ event: "no_candidate_passed", heat: liveData.heat, attempts: attempts.slice(0, 12) });
     process.exit(0);
   }
 }
 
 // 5. Dry-run preview OR live publish
 if (DRY_RUN) {
-  console.log("\n=== DRY RUN SELECTED CANDIDATE ===");
-  console.log("Source:", chosen.source, "| Category:", chosen.item.category, "| EV:", chosen.gate.ev.score, "| Len:", chosen.gate.cleanLen);
+  console.log("\n=== DRY RUN SELECTED CANDIDATE (v3.0) ===");
+  console.log("Heat:", JSON.stringify(liveData.heat), "| Adaptive Pacing:", { minGapMin, maxPer24h });
+  console.log("Voice Memory Top Themes:", voiceMemory.top_human_themes, "| Baseline Med Views:", voiceMemory.baseline_median_views);
+  console.log("Source:", chosen.source, "| Category:", chosen.item.category, "| EV:", chosen.gate.ev.score, "| LearnedBoost:", chosen.learnedBoost || 0, "| Len:", chosen.gate.cleanLen);
   console.log("Tickers:", chosen.gate.tickers.join(", "), "| Images:", chosen.item.images);
   console.log("Live State:", JSON.stringify(chosen.gate.liveState));
   console.log("--- TEXT ---");
@@ -212,6 +280,8 @@ const sentRecord = {
   image_urls: body.imageList || [],
   published_text: chosen.gate.text,
   ev: chosen.gate.ev,
+  learned_boost: chosen.learnedBoost || 0,
+  market_heat: liveData.heat,
   tickers: chosen.gate.tickers,
   publish_result: result,
   published_at: nowIso(),
@@ -224,7 +294,7 @@ if (queueFileToRemove && fs.existsSync(queueFileToRemove)) {
   fs.unlinkSync(queueFileToRemove);
 }
 
-// Write markdown snippet for GitHub Issue live post feed
+// Write markdown snippet for GitHub Issue #2 live post feed
 const webLink = result?.id ? `https://www.binance.com/zh-CN/square/post/${result.id}` : (result?.shareLink || "N/A");
 const cleanText = chosen.gate.text.replace(/\u200b/g, "");
 const quoteBody = cleanText.split("\n").map((line) => (line.trim() ? `> ${line}` : ">")).join("\n");
@@ -233,7 +303,7 @@ const imgSection = (body.imageList || []).length
   : "";
 const issueComment = [
   `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）`,
-  `- **分类 / 检测器**：${sentRecord.category}（\`${sentRecord.detector}\`）｜EV \`${chosen.gate.ev.score}\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
+  `- **分类 / 检测器**：${sentRecord.category}（\`${sentRecord.detector}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
   `- **币安广场链接**：${webLink}`,
   result?.shareLink ? `- **分享短链**：${result.shareLink}` : null,
   "",
@@ -263,6 +333,8 @@ logEvent({
   shareLink: result?.shareLink ?? null,
   image_urls: body.imageList || [],
   ev: chosen.gate.ev.score,
+  heat: liveData.heat,
+  pacing: { minGapMin, maxPer24h },
   tickers: chosen.gate.tickers,
   has_image: sentRecord.has_image,
   rolling24h_before: last24h.length,

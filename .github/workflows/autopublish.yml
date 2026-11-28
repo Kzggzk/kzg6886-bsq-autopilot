@@ -1,9 +1,9 @@
-name: "@KZG6886 Auto-Publish (40-80/day Ultra-High-Quality)"
+name: "@KZG6886 Auto-Publish (60-90/day Heat-Adaptive Pro Trading)"
 
 on:
   schedule:
-    # Off-peak 20-minute cadence (72 triggers/day -> 48-68 ultra-high-quality posts/day) to avoid :00/:20/:40 GitHub cron drops
-    - cron: "14,34,54 * * * *"
+    # Every 15 minutes off-peak = 96 triggers/day -> adapts to 60-90 ultra-high-quality posts/day by live Market Heat Index
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -54,7 +54,7 @@ jobs:
             echo "Skipping chart apt deps (posts_since_last_chart < 3)"
           fi
 
-      - name: Run 20-minute ultra-high-quality publish cycle
+      - name: Run heat-adaptive pro-trading publish cycle
         env:
           BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
           HALT_POSTING: ${{ vars.HALT_POSTING }}
@@ -64,19 +64,19 @@ jobs:
           if [ "${{ github.event.inputs.force_chart }}" = "true" ]; then FLAGS="$FLAGS --force-chart"; fi
           node src/auto_publish_cycle.mjs $FLAGS
 
-      - name: Commit updated state, sent records, and audit ledger
+      - name: Commit updated state, voice memory, sent records, reports, and ledger
         if: github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "bsq-autopilot[bot]"
           git config user.email "bsq-autopilot@users.noreply.github.com"
-          git add state/ sent/ queue/ logs/
+          git add state/ sent/ queue/ logs/ reports/
           if ! git diff --cached --quiet; then
-            git commit -m "chore(autopublish): record live cycle"
+            git commit -m "chore(autopublish): record live v3 cycle"
             git pull --rebase origin main || true
             git push origin main
           fi
 
-      - name: Post live published text & link to tracking GitHub Issue
+      - name: Post live published text & link to tracking GitHub Issue (#2)
         if: github.event.inputs.dry_run != 'true'
         continue-on-error: true
         env:
@@ -89,5 +89,21 @@ jobs:
               gh issue create --title "$TITLE" --body-file tmp/LATEST_PUBLISHED_COMMENT.md
             else
               gh issue comment "$ISSUE_NUM" --body-file tmp/LATEST_PUBLISHED_COMMENT.md
+            fi
+          fi
+
+      - name: Post 6-hour summary to pinned Issue (#1) if window crossed
+        if: github.event.inputs.dry_run != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f tmp/REPORT_6H_DUE ] && [ -f reports/ISSUE_BODY.md ]; then
+            TITLE="📊 @KZG6886 每6小时发帖数据总结"
+            ISSUE_NUM=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number // empty')
+            if [ -z "$ISSUE_NUM" ]; then
+              gh issue create --title "$TITLE" --body-file reports/ISSUE_BODY.md
+            else
+              gh issue comment "$ISSUE_NUM" --body-file reports/ISSUE_BODY.md
             fi
           fi
