@@ -1,0 +1,30 @@
+{
+  "account": "@KZG6886",
+  "uid": "cg6carkj3Hl_UC4AwCnxig",
+  "daily_target_min": 40,
+  "daily_target_max": 80,
+  "max_per_24h": 78,
+  "hard_api_ceiling_24h": 100,
+  "min_gap_min": 18,
+  "dedup_window_h": 48,
+  "dedup_jaccard_max": 0.28,
+  "min_ev_score": 72,
+  "max_tickers": 3,
+  "chart_every_n_posts": 5,
+  "live_profile_fetch_limit": 90,
+  "detector_cooldown_min": {
+    "neg_funding_basis": 150,
+    "ls_crowding_radar": 210,
+    "crowded_pos_funding_vs_spot": 180,
+    "volume_dominance_bstocks": 210,
+    "whale_quiet_volume": 150,
+    "eth_btc_leverage_density": 180,
+    "taker_flow_imbalance": 150,
+    "oversold_capitulation_watch": 180,
+    "defillama_protocol_rev": 600,
+    "defillama_stablecoin_flow": 600,
+    "defillama_chain_tvl_rotation": 420,
+    "cross_asset_macro_tape": 210
+  },
+  "ticker_cooldown_min": 100
+}

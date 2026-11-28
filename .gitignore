@@ -1,0 +1,8 @@
+tmp/
+node_modules/
+.env
+.env.*
+*.key
+.DS_Store
+__pycache__/
+*.pyc
