@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: kzg6886-bsq-autopilot
@@ -62,4 +63,20 @@ jobs:
             git commit -m "chore(autopublish): record live cycle [skip ci]"
             git pull --rebase origin main || true
             git push origin main
+          fi
+
+      - name: Post live published text & link to tracking GitHub Issue
+        if: github.event.inputs.dry_run != 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f tmp/LATEST_PUBLISHED_COMMENT.md ]; then
+            TITLE="📰 @KZG6886 实时发帖全文与链接流水"
+            ISSUE_NUM=$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number // empty')
+            if [ -z "$ISSUE_NUM" ]; then
+              gh issue create --title "$TITLE" --body-file tmp/LATEST_PUBLISHED_COMMENT.md
+            else
+              gh issue comment "$ISSUE_NUM" --body-file tmp/LATEST_PUBLISHED_COMMENT.md
+            fi
           fi

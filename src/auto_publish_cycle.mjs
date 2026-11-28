@@ -209,6 +209,7 @@ const sentRecord = {
   archetype: chosen.item.archetype || "general",
   category: chosen.item.category || "general",
   has_image: (chosen.item.images || []).length > 0,
+  image_urls: body.imageList || [],
   published_text: chosen.gate.text,
   ev: chosen.gate.ev,
   tickers: chosen.gate.tickers,
@@ -222,6 +223,24 @@ fs.writeFileSync(path.join(SENT_DIR, outName), JSON.stringify(sentRecord, null, 
 if (queueFileToRemove && fs.existsSync(queueFileToRemove)) {
   fs.unlinkSync(queueFileToRemove);
 }
+
+// Write markdown snippet for GitHub Issue live post feed
+const webLink = result?.id ? `https://www.binance.com/zh-CN/square/post/${result.id}` : (result?.shareLink || "N/A");
+const cleanText = chosen.gate.text.replace(/\u200b/g, "");
+const quoteBody = cleanText.split("\n").map((line) => (line.trim() ? `> ${line}` : ">")).join("\n");
+const imgSection = (body.imageList || []).length
+  ? `\n\n${body.imageList.map((u, idx) => `![chart-${idx + 1}](${u})`).join("\n")}`
+  : "";
+const issueComment = [
+  `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）`,
+  `- **分类 / 检测器**：${sentRecord.category}（\`${sentRecord.detector}\`）｜EV \`${chosen.gate.ev.score}\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
+  `- **币安广场链接**：${webLink}`,
+  result?.shareLink ? `- **分享短链**：${result.shareLink}` : null,
+  "",
+  quoteBody + imgSection,
+  "",
+].filter((x) => x !== null).join("\n");
+fs.writeFileSync(path.join(TMP_DIR, "LATEST_PUBLISHED_COMMENT.md"), issueComment);
 
 // Update cooldowns state
 state.variant_cursor = Number(state.variant_cursor || 0) + 1;
@@ -242,6 +261,7 @@ logEvent({
   file: outName,
   id: result?.id ?? null,
   shareLink: result?.shareLink ?? null,
+  image_urls: body.imageList || [],
   ev: chosen.gate.ev.score,
   tickers: chosen.gate.tickers,
   has_image: sentRecord.has_image,
