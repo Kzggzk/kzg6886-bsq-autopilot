@@ -1,0 +1,42 @@
+{
+  "source": "auto_oi_funding_snapshot_delta",
+  "detector": "oi_funding_snapshot_delta",
+  "archetype": "trade_tape",
+  "category": "盘口二阶Delta·实时OI变化量",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "比 128 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 +0.06% 报 59,403，合约 OI 净增 18.2M 美元（+0.31%）\n​\n价格横在原地几乎没动，仓位先顶上去了——典型的新筹码憋大招，这种盘口一般不给温和走势，要出就是双向扫止损的针；同期 $ETH 变动 -0.04%（OI +5.7M）\n​\n开关看 58,900 和 59,888：哪边放量破就认哪边，中间晃悠先当噪音看",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 3,
+  "market_heat": {
+    "score": 84,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393373396787559,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393373396787559?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T05:20:27.065Z",
+  "published_bj": "2026-11-29 13:20:27 BJ"
+}

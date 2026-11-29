@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-11-29T03:12:52.627Z",
+  "updated_at": "2026-11-29T05:20:26.326Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 2994,
+  "baseline_median_views": 3022,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.05,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.43,
-    "etf_capital_flow": 1.27,
-    "funding_squeeze": 1.12,
-    "intraday_reversal": 1.16
+    "fng_sentiment": 1.41,
+    "etf_capital_flow": 1.26,
+    "funding_squeeze": 1.18,
+    "intraday_reversal": 1.18
   },
   "top_human_themes": [
     "fng_sentiment",
     "etf_capital_flow",
-    "intraday_reversal",
-    "funding_squeeze"
+    "funding_squeeze",
+    "intraday_reversal"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 3,
-    "world_macro_crypto_divergence": 1,
-    "deribit_options_pain_delta": -2,
+    "world_macro_crypto_divergence": 2,
+    "deribit_options_pain_delta": -1,
     "fng_extreme_positioning_delta": 4,
-    "oi_funding_snapshot_delta": 2,
+    "oi_funding_snapshot_delta": 3,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
-    "session_liquidity_clock_delta": 1,
-    "relative_strength_pair_delta": 2,
+    "session_liquidity_clock_delta": 2,
+    "relative_strength_pair_delta": 3,
     "intraday_reversal_delta_tape": 3,
-    "neg_funding_basis": -2,
-    "ls_crowding_radar": 2,
-    "crowded_pos_funding_vs_spot": 2,
+    "neg_funding_basis": -1,
+    "ls_crowding_radar": 3,
+    "crowded_pos_funding_vs_spot": 3,
     "volume_dominance_bstocks": 1,
-    "whale_quiet_volume": 2,
-    "eth_btc_leverage_density": 2,
-    "taker_flow_imbalance": 2,
-    "oversold_capitulation_watch": 2,
+    "whale_quiet_volume": 3,
+    "eth_btc_leverage_density": 3,
+    "taker_flow_imbalance": 3,
+    "oversold_capitulation_watch": 3,
     "defillama_protocol_rev": 4,
     "defillama_stablecoin_flow": 4,
     "defillama_chain_tvl_rotation": 4,
@@ -44,7 +44,7 @@
   "recent_winners": [
     {
       "id": "391362425187713",
-      "views": 13350,
+      "views": 13351,
       "likes": 3,
       "snippet": "我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜，大盘净流出 160.1 亿美元背后，藏着极其刺眼的分化"
     },
@@ -56,7 +56,7 @@
     },
     {
       "id": "393007875675447",
-      "views": 12471,
+      "views": 13138,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },
