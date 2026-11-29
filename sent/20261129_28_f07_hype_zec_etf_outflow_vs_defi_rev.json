@@ -1,0 +1,47 @@
+{
+  "source": "antigravity_newsroom_f07_hype_zec_etf_outflow_vs_defi_rev",
+  "detector": "ag_newsroom_f07_hype_zec_etf_outflow_vs_defi_rev",
+  "archetype": "ranking",
+  "category": "现金流对比·山寨ETF失血vs链上收费",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261129/c4a95e2118ce48a5808c9754482d4c7f.png"
+  ],
+  "published_text": "华尔街新山寨现货ETF正挨寒流：11月25日美股 $HYPE 与 $ZEC 基金单日共流出398万美元，THYP撤107万、BHYP出69万（累计仍留1.03亿），$ZEC 赎回223万\n​\n拿DefiLlama交易与资管7日净收入榜对比，去杠杆下的营收分化立现：Hyperliquid单周1,705万、30日狂揽7,505万稳坐应用层第一，pump.fun守620万、Grayscale收281万资管费，而 $TRX 公链收入撤11.1%至467万\n​\n美股赎回砸的是短线情绪，链上真收费才是底牌：$HYPE 报 66.19、$ZEC 报 742.80，开关盯 $HYPE 60承接与ETF流出收窄，$ZEC 守700才算稳",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 91,
+    "regime": "hot",
+    "drivers": [
+      "16个活跃币波动>=10%",
+      "15个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$HYPE",
+    "$ZEC",
+    "$TRX"
+  ],
+  "publish_result": {
+    "id": 393558841440767,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393558841440767?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T17:55:01.640Z",
+  "published_bj": "2026-11-30 01:55:01 BJ"
+}
