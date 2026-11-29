@@ -1,0 +1,47 @@
+{
+  "source": "antigravity_editorial_16_ls_crowding_radar_nvda_sol",
+  "detector": "ag_16_ls_crowding_radar_nvda_sol",
+  "archetype": "ranking",
+  "category": "多空背离雷达·散户扎堆NVDA与SOL",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261129/c16dee0899904cfc80b9e1dc04881a95.png"
+  ],
+  "published_text": "把币安主流合约的多空人数比排成一排，全市场多头几乎清一色超载：$NVDA 88.7%、$SOL 78.6%、大饼 75.3%、以太 73.0%\n​\n大家嘴上都在喊恐贪指数 11、极度恐慌，手上的账户却把多头仓位干到了接近八成。唯独成交冲到全网第三（8.33 亿）的 $ZEC 多空还保持在 52.7% 附近，筹码干净得多\n​\n行情最难熬的阶段往往在于散户抄底买满以后大盘横向阴跌磨耐心。开关看多头占比什么时候先回落到 65% 下方，车轻了拉起来才省劲",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 91,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$NVDA",
+    "$SOL",
+    "$ZEC"
+  ],
+  "publish_result": {
+    "id": 393472108882692,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393472108882692?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T12:02:06.691Z",
+  "published_bj": "2026-11-29 20:02:06 BJ"
+}
