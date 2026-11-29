@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_a01_deribit_btc_vol_inversion",
+  "detector": "ag_newsroom_a01_deribit_btc_vol_inversion",
+  "archetype": "trade_tape",
+  "category": "期权结构·期限倒挂与最大痛点",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "刚拉了一遍Deribit期权链，饼子 $BTC 月底交割完立马打出罕见波动率倒挂：下周12月4日平值IV飙到54.7%，反超12月25日年末交割的49.8%，24h成交Put/Call冲上1.58\n​\n盘口拆开很扎眼：12月4日58,000看跌压着6,694枚BTC，54K Put隐波高达71.5%，近端全是抢买暴跌保险的钱；年末12月25日沉淀16.8万枚（痛点70,000），期权定价年底摸10万仅0.4%，Polymarket还给到1.4%\n​\n$BTC 报 60,000（+1.3%），近端恐慌已提前计价：开关盯58,000与62,000，跌破58,000做市商对冲加速砸盘，站回62,000高波Put回吐就出反抽",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "15个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息4条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393526164221721,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393526164221721?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T15:42:03.801Z",
+  "published_bj": "2026-11-29 23:42:03 BJ"
+}

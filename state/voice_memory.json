@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-29T15:10:04.166Z",
-  "mature_sample_count": 116,
-  "baseline_median_views": 2534,
-  "pending_6h": 2,
+  "updated_at": "2026-11-29T15:42:03.009Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 2482,
+  "pending_6h": 3,
   "theme_multipliers": {
-    "macro_equities": 1.17,
-    "options_deribit": 0.67,
-    "fng_sentiment": 1.35,
-    "etf_capital_flow": 1.08,
-    "funding_squeeze": 0.88,
-    "intraday_reversal": 1.28
+    "macro_equities": 1.21,
+    "options_deribit": 0.68,
+    "fng_sentiment": 1.38,
+    "etf_capital_flow": 1.03,
+    "funding_squeeze": 0.9,
+    "intraday_reversal": 1.3
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -17,30 +17,30 @@
     "macro_equities"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": 3,
-    "world_macro_crypto_divergence": 6,
+    "switch_callback_verdict": 2,
+    "world_macro_crypto_divergence": 7,
     "deribit_options_pain_delta": -3,
     "fng_extreme_positioning_delta": 2,
     "oi_funding_snapshot_delta": 1,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
-    "session_liquidity_clock_delta": 3,
+    "session_liquidity_clock_delta": 4,
     "relative_strength_pair_delta": 1,
-    "intraday_reversal_delta_tape": 3,
+    "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": 1,
-    "neg_funding_basis": -5,
-    "ls_crowding_radar": -2,
+    "neg_funding_basis": -4,
+    "ls_crowding_radar": -1,
     "crowded_pos_funding_vs_spot": 1,
-    "volume_dominance_bstocks": 2,
+    "volume_dominance_bstocks": 3,
     "whale_quiet_volume": 1,
     "eth_btc_leverage_density": 1,
     "taker_flow_imbalance": 1,
     "oversold_capitulation_watch": 1,
-    "defillama_protocol_rev": 1,
-    "defillama_stablecoin_flow": 1,
-    "defillama_chain_tvl_rotation": 1,
-    "cross_asset_macro_tape": 2
+    "defillama_protocol_rev": 0,
+    "defillama_stablecoin_flow": 0,
+    "defillama_chain_tvl_rotation": 0,
+    "cross_asset_macro_tape": 3
   },
   "recent_winners": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "393007875675447",
-      "views": 13312,
+      "views": 13316,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },
