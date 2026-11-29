@@ -70,6 +70,7 @@ const enriched = livePosts.map((p) => {
     hasImage: p.imageCount > 0 || Boolean(m?.has_image),
     len: cleanLen,
     category: m?.category || "live_post",
+    source: m?.source || "external_or_manual",
     detector: m?.detector || "external_or_manual",
     ev: m?.ev?.score ?? null,
     snippet: p.body.replace(/\s+/g, " ").slice(0, 42),
@@ -103,6 +104,8 @@ const s6 = agg(w6);
 const s24 = agg(w24);
 const img24 = agg(w24.filter((x) => x.hasImage));
 const txt24 = agg(w24.filter((x) => !x.hasImage));
+const ag24 = agg(w24.filter((x) => String(x.source).startsWith("antigravity_")));
+const auto24 = agg(w24.filter((x) => String(x.source).startsWith("auto_")));
 const top5 = [...w24].sort((a, b) => b.views - a.views).slice(0, 5);
 const bot3 = [...w24].filter((x) => nowMs - x.tsMs >= 45 * 60000).sort((a, b) => a.views - b.views).slice(0, 3);
 
@@ -114,6 +117,8 @@ md.push(`| 统计窗口 | 实发条数 | 总阅读 | 均阅读 | 中位阅读 | 
 md.push(`|---|---:|---:|---:|---:|---:|---:|---:|`);
 md.push(`| **近 6 小时** | ${s6.count} | ${s6.totalViews.toLocaleString()} | ${s6.avgViews.toLocaleString()} | ${s6.medViews.toLocaleString()} | ${s6.over5k} (${s6.over5kPct}%) | ${s6.likes} / ${s6.comments} / ${s6.shares} | ${s6.pending} |`);
 md.push(`| **近 24 小时** | ${s24.count} / ${CONFIG.max_per_24h} | ${s24.totalViews.toLocaleString()} | ${s24.avgViews.toLocaleString()} | ${s24.medViews.toLocaleString()} | ${s24.over5k} (${s24.over5kPct}%) | ${s24.likes} / ${s24.comments} / ${s24.shares} | ${s24.pending} |`);
+md.push(`| ↳ 24h 🧠 Antigravity 前沿原创 | ${ag24.count} | ${ag24.totalViews.toLocaleString()} | ${ag24.avgViews.toLocaleString()} | ${ag24.medViews.toLocaleString()} | ${ag24.over5k} | ${ag24.likes} / ${ag24.comments} / ${ag24.shares} | ${ag24.pending} |`);
+md.push(`| ↳ 24h ⚡ 云端实时雷达 | ${auto24.count} | ${auto24.totalViews.toLocaleString()} | ${auto24.avgViews.toLocaleString()} | ${auto24.medViews.toLocaleString()} | ${auto24.over5k} | ${auto24.likes} / ${auto24.comments} / ${auto24.shares} | ${auto24.pending} |`);
 md.push(`| ↳ 24h 带图帖 | ${img24.count} | ${img24.totalViews.toLocaleString()} | ${img24.avgViews.toLocaleString()} | ${img24.medViews.toLocaleString()} | ${img24.over5k} | ${img24.likes} / ${img24.comments} / ${img24.shares} | ${img24.pending} |`);
 md.push(`| ↳ 24h 纯文短刀 | ${txt24.count} | ${txt24.totalViews.toLocaleString()} | ${txt24.avgViews.toLocaleString()} | ${txt24.medViews.toLocaleString()} | ${txt24.over5k} | ${txt24.likes} / ${txt24.comments} / ${txt24.shares} | ${txt24.pending} |`);
 md.push("");

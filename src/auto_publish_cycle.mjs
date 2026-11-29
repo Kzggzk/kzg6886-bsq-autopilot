@@ -167,7 +167,104 @@ if (!DRY_RUN) {
 let chosen = null;
 let queueFileToRemove = null;
 
-// 3. Priority bespoke manual queue (non-expired items)
+function fmtPriceSmart(v) {
+  const n = Number(v);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  if (n >= 1000) return Math.round(n).toLocaleString("en-US");
+  if (n >= 10) return n.toFixed(2);
+  if (n >= 1) return n.toFixed(3);
+  if (n >= 0.01) return n.toFixed(4);
+  return n.toFixed(6);
+}
+
+function fmtUsdCn(usdM) {
+  const n = Number(usdM);
+  if (!Number.isFinite(n) || n <= 0) return null;
+  if (n >= 100) return `${(n / 100).toFixed(2)}亿美元`;
+  return `${Math.round(n * 100).toLocaleString("en-US")}万美元`;
+}
+
+function findLiveAsset(symRaw, liveData) {
+  const sym = String(symRaw || "").toUpperCase().replace(/^\$/, "");
+  const pair = sym.endsWith("USDT") ? sym : `${sym}USDT`;
+  const pair1000 = `1000${pair}`;
+  const enriched = liveData.enrichedMap?.get(pair) || liveData.enrichedMap?.get(pair1000) || null;
+  if (enriched) return enriched;
+  const perp = (liveData.perps || []).find((p) => p.symbol === pair || p.symbol === pair1000 || p.base === sym);
+  if (perp) return perp;
+  const sp = liveData.spotMap?.get(pair) || liveData.spotMap?.get(pair1000);
+  if (sp) return { symbol: sp.symbol, base: sp.base, mark: sp.close, chgPct: sp.chgPct, volM: sp.volM };
+  return null;
+}
+
+async function fetchMissingMetric(symbol, kind, mark) {
+  try {
+    const controller = new AbortController();
+    const t = setTimeout(() => controller.abort(), 5000);
+    let url = "";
+    if (kind === "OI") url = `https://www.binance.com/fapi/v1/openInterest?symbol=${symbol}`;
+    else if (kind === "LS") url = `https://www.binance.com/futures/data/globalLongShortAccountRatio?symbol=${symbol}&period=1h&limit=1`;
+    else if (kind === "TAKER") url = `https://www.binance.com/futures/data/takerlongshortRatio?symbol=${symbol}&period=1h&limit=1`;
+    else return null;
+    const res = await fetch(url, { signal: controller.signal, headers: { "User-Agent": "Mozilla/5.0" } });
+    clearTimeout(t);
+    if (!res.ok) return null;
+    const d = await res.json();
+    if (kind === "OI" && d?.openInterest && mark) return fmtUsdCn((Number(d.openInterest) * mark) / 1e6);
+    if (kind === "LS" && d?.[0]?.longAccount) return `${(Number(d[0].longAccount) * 100).toFixed(1)}%`;
+    if (kind === "TAKER" && d?.[0]?.buySellRatio) return Number(d[0].buySellRatio).toFixed(2);
+  } catch {}
+  return null;
+}
+
+async function hydrateLivePlaceholders(text, liveData) {
+  if (!text || !text.includes("{{")) return { text, unresolved: [] };
+  const matches = [...text.matchAll(/\{\{([A-Z]+)(?::([A-Z0-9]+))?\}\}/g)];
+  let out = text;
+  const unresolved = [];
+  for (const m of matches) {
+    const [token, kind, sym] = m;
+    let val = null;
+    if (kind === "FNG") {
+      val = liveData.fng?.value != null ? String(liveData.fng.value) : null;
+    } else if (kind === "HEAT") {
+      val = liveData.heat?.score != null ? String(liveData.heat.score) : null;
+    } else if (sym) {
+      const a = findLiveAsset(sym, liveData);
+      if (a) {
+        if (kind === "PRICE") val = fmtPriceSmart(a.mark);
+        else if (kind === "CHG" && Number.isFinite(a.chgPct)) val = `${a.chgPct >= 0 ? "+" : ""}${a.chgPct.toFixed(1)}%`;
+        else if (kind === "FUND" && Number.isFinite(a.fundPct)) val = `${a.fundPct >= 0 ? "+" : ""}${a.fundPct.toFixed(4)}%`;
+        else if (kind === "VOL" && Number.isFinite(a.volM)) val = fmtUsdCn(a.volM);
+        else if (kind === "OI") val = Number.isFinite(a.oiUsdM) ? fmtUsdCn(a.oiUsdM) : await fetchMissingMetric(a.symbol, "OI", a.mark);
+        else if (kind === "LS") val = Number.isFinite(a.longPct) ? `${a.longPct.toFixed(1)}%` : await fetchMissingMetric(a.symbol, "LS", a.mark);
+        else if (kind === "TAKER") val = Number.isFinite(a.takerRatio) ? a.takerRatio.toFixed(2) : await fetchMissingMetric(a.symbol, "TAKER", a.mark);
+      }
+    }
+    if (val !== null) {
+      out = out.split(token).join(val);
+    } else {
+      unresolved.push(token);
+    }
+  }
+  return { text: out, unresolved: [...new Set(unresolved)] };
+}
+
+function checkThesisGuard(item, liveData) {
+  const g = item.thesisGuard;
+  if (!g || !g.symbol) return { ok: true };
+  const a = findLiveAsset(g.symbol, liveData);
+  if (!a || !Number.isFinite(a.mark)) return { ok: true };
+  if (Number.isFinite(g.minPrice) && a.mark < g.minPrice) {
+    return { ok: false, reason: `${g.symbol} live ${a.mark} < minPrice ${g.minPrice}` };
+  }
+  if (Number.isFinite(g.maxPrice) && a.mark > g.maxPrice) {
+    return { ok: false, reason: `${g.symbol} live ${a.mark} > maxPrice ${g.maxPrice}` };
+  }
+  return { ok: true };
+}
+
+// 3. Priority bespoke Antigravity / manual queue (non-expired, live-hydrated items)
 const qFiles = fs.readdirSync(QUEUE_DIR).filter((f) => f.endsWith(".json")).sort();
 for (const f of qFiles) {
   const full = path.join(QUEUE_DIR, f);
@@ -178,6 +275,21 @@ for (const f of qFiles) {
     continue;
   }
   if (item.not_before && Date.parse(item.not_before) > nowMs) continue;
+
+  const guard = checkThesisGuard(item, liveData);
+  if (!guard.ok) {
+    logEvent({ event: "queue_thesis_invalidated", file: f, reason: guard.reason });
+    if (!DRY_RUN) fs.unlinkSync(full);
+    continue;
+  }
+
+  const hydrated = await hydrateLivePlaceholders(item.text, liveData);
+  if (hydrated.unresolved.length > 0) {
+    logEvent({ event: "queue_placeholder_unresolved", file: f, unresolved: hydrated.unresolved });
+    continue;
+  }
+  item.text = hydrated.text;
+
   if (item.chartSpec && (!Array.isArray(item.images) || item.images.length === 0)) {
     try {
       item.images = [renderDynamicChart(item.chartSpec)];
@@ -316,9 +428,11 @@ const quoteBody = cleanText.split("\n").map((line) => (line.trim() ? `> ${line}`
 const imgSection = (body.imageList || []).length
   ? `\n\n${body.imageList.map((u, idx) => `![chart-${idx + 1}](${u})`).join("\n")}`
   : "";
+const isAgEditorial = String(chosen.source || "").startsWith("antigravity_");
+const engineBadge = isAgEditorial ? "🧠 Antigravity 前沿原创" : "⚡ 云端实时雷达";
 const issueComment = [
-  `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）`,
-  `- **分类 / 检测器**：${sentRecord.category}（\`${sentRecord.detector}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
+  `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）｜${engineBadge}`,
+  `- **分类 / 来源**：${sentRecord.category}（\`${sentRecord.source}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
   `- **币安广场链接**：${webLink}`,
   result?.shareLink ? `- **分享短链**：${result.shareLink}` : null,
   "",
