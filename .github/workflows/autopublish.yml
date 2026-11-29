@@ -51,6 +51,13 @@ jobs:
       - name: Run 5.2-hour continuous heat-adaptive publish cruise (60-90/day)
         env:
           BINANCE_SQUARE_OPENAPI_KEY: ${{ secrets.BINANCE_SQUARE_OPENAPI_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          STRICT_LLM_ONLY: ${{ vars.STRICT_LLM_ONLY }}
           HALT_POSTING: ${{ vars.HALT_POSTING }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CRUISE_MINUTES: ${{ github.event.inputs.cruise_minutes || '310' }}

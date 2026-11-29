@@ -18,6 +18,7 @@ import { fileURLToPath } from "url";
 import { CONFIG, fetchLiveProfilePosts, gateCheck } from "./gatekeeper.mjs";
 import { fetchAllLiveData, saveSnapshot } from "./market_data.mjs";
 import { generateCandidates } from "./alpha_engine.mjs";
+import { detectLlmProvider, generateCloudLlmCandidate } from "./llm_newsroom.mjs";
 import { learnFromLivePosts } from "./self_learner.mjs";
 import { publish, resolveApiKey, uploadImage } from "../square-post/scripts/lib.mjs";
 
@@ -314,7 +315,36 @@ for (const f of qFiles) {
   }
 }
 
-// 4. Live autonomous 21-detector pro-trading & global situational awareness engine
+// 4. Tier-2 Cloud Multi-Pass Frontier LLM Editorial Engine (runs automatically when queue/ empties & any LLM API key is configured)
+const llmCfg = detectLlmProvider();
+const STRICT_LLM_ONLY = process.env.STRICT_LLM_ONLY === "true";
+
+if (!chosen && llmCfg) {
+  try {
+    chosen = await generateCloudLlmCandidate(liveData, livePosts, state, voiceMemory, {
+      minGapMin,
+      maxPer24h,
+      ignoreTiming: DRY_RUN,
+      renderDynamicChart,
+    });
+    if (!chosen) {
+      logEvent({ event: "cloud_llm_no_valid_candidate", provider: llmCfg.provider, model: llmCfg.model });
+    }
+  } catch (err) {
+    logEvent({ event: "cloud_llm_error", provider: llmCfg.provider, model: llmCfg.model, error: err.message });
+  }
+}
+
+// 5. Tier-3 Live autonomous 24-detector real-time radar fallback (disabled when STRICT_LLM_ONLY=true)
+if (!chosen && STRICT_LLM_ONLY) {
+  logEvent({
+    event: "skipped_strict_llm_only",
+    reason: "queue/ empty and Cloud LLM unavailable while STRICT_LLM_ONLY=true",
+    llm_configured: Boolean(llmCfg),
+  });
+  process.exit(0);
+}
+
 if (!chosen) {
   const candidates = generateCandidates(liveData, state, voiceMemory);
   const attempts = [];
@@ -374,13 +404,15 @@ if (!chosen) {
   }
 }
 
-// 5. Dry-run preview OR live publish
+// 6. Dry-run preview OR live publish
 if (DRY_RUN) {
-  console.log("\n=== DRY RUN SELECTED CANDIDATE (v3.0) ===");
+  console.log("\n=== DRY RUN SELECTED CANDIDATE (v4.1 3-Tier) ===");
   console.log("Heat:", JSON.stringify(liveData.heat), "| Adaptive Pacing:", { minGapMin, maxPer24h });
   console.log("Voice Memory Top Themes:", voiceMemory.top_human_themes, "| Baseline Med Views:", voiceMemory.baseline_median_views);
+  console.log("Tier-2 Cloud LLM:", llmCfg ? `${llmCfg.provider}/${llmCfg.model}` : "not_configured", "| STRICT_LLM_ONLY:", STRICT_LLM_ONLY);
   console.log("Source:", chosen.source, "| Category:", chosen.item.category, "| EV:", chosen.gate.ev.score, "| LearnedBoost:", chosen.learnedBoost || 0, "| Len:", chosen.gate.cleanLen);
   console.log("Tickers:", chosen.gate.tickers.join(", "), "| Images:", chosen.item.images);
+  if (chosen.llmMeta) console.log("LLM Meta:", JSON.stringify(chosen.llmMeta));
   console.log("Live State:", JSON.stringify(chosen.gate.liveState));
   console.log("--- TEXT ---");
   console.log(chosen.gate.text.replace(/\u200b/g, ""));
@@ -411,6 +443,7 @@ const sentRecord = {
   learned_boost: chosen.learnedBoost || 0,
   market_heat: liveData.heat,
   tickers: chosen.gate.tickers,
+  ...(chosen.llmMeta ? { llm_meta: chosen.llmMeta } : {}),
   publish_result: result,
   published_at: nowIso(),
   published_bj: bjTime(),
@@ -422,6 +455,35 @@ if (queueFileToRemove && fs.existsSync(queueFileToRemove)) {
   fs.unlinkSync(queueFileToRemove);
 }
 
+// Track queue health & emit low-water alert so there is NEVER silent degradation
+const remainingQueue = fs.readdirSync(QUEUE_DIR).filter((x) => x.endsWith(".json")).length;
+const runwayHours = Number(((remainingQueue * minGapMin) / 60).toFixed(1));
+const queueHealth = {
+  remaining_queue: remainingQueue,
+  runway_hours: runwayHours,
+  low_water_threshold: 12,
+  llm_api_configured: Boolean(llmCfg),
+  llm_provider: llmCfg ? `${llmCfg.provider}/${llmCfg.model}` : null,
+  strict_llm_only: STRICT_LLM_ONLY,
+  updated_at: nowIso(),
+  updated_bj: bjTime(),
+};
+fs.writeFileSync(path.join(ROOT, "state", "queue_health.json"), JSON.stringify(queueHealth, null, 2) + "\n");
+
+const lowWaterCooldownOk = !state.last_low_water_alert_at || (Date.now() - Date.parse(state.last_low_water_alert_at)) >= 6 * 3600 * 1000;
+if (remainingQueue <= 12 && !llmCfg && lowWaterCooldownOk) {
+  state.last_low_water_alert_at = nowIso();
+  const alertMd = [
+    `### ⚠️ 弹药低水位预警（${bjTime()}）`,
+    `- 当前 \`queue/\` 仅剩 **${remainingQueue} 条** Antigravity 前沿原创（预计续航 **~${runwayHours} 小时**），且未配置 Tier-2 云端大模型 API Key。`,
+    `- **防退化建议（任选其一）**：`,
+    `  1. 在 Antigravity 输入 \`/goal\` 或触发 \`kzg6886-antigravity-newsroom\` 补弹 35–50 条（\$0 额外费用，继续纯烧 Antigravity 额度）；`,
+    `  2. 或在 GitHub Repo Secrets 添加 \`GEMINI_API_KEY\`（支持原生 Google 实时搜索）/ \`ANTHROPIC_API_KEY\` / \`OPENAI_API_KEY\` / \`OPENROUTER_API_KEY\`，队列耗尽后自动切换为 **3-Pass 云端大模型多轮写作**，365 天 0 模板退化。`,
+    "",
+  ].join("\n");
+  fs.writeFileSync(path.join(TMP_DIR, "LOW_WATER_ALERT.md"), alertMd);
+}
+
 // Write markdown snippet for GitHub Issue #2 live post feed
 const webLink = result?.id ? `https://www.binance.com/zh-CN/square/post/${result.id}` : (result?.shareLink || "N/A");
 const cleanText = chosen.gate.text.replace(/\u200b/g, "");
@@ -429,11 +491,15 @@ const quoteBody = cleanText.split("\n").map((line) => (line.trim() ? `> ${line}`
 const imgSection = (body.imageList || []).length
   ? `\n\n${body.imageList.map((u, idx) => `![chart-${idx + 1}](${u})`).join("\n")}`
   : "";
-const isAgEditorial = String(chosen.source || "").startsWith("antigravity_");
-const engineBadge = isAgEditorial ? "🧠 Antigravity 前沿原创" : "⚡ 云端实时雷达";
+const srcStr = String(chosen.source || "");
+const engineBadge = srcStr.startsWith("antigravity_")
+  ? "🧠 Antigravity 前沿原创"
+  : srcStr.startsWith("cloud_llm_")
+    ? `🤖 云端大模型多轮原创 (${chosen.llmMeta?.model || "LLM"} · ${chosen.llmMeta?.tokens?.total || 0} tok)`
+    : "⚡ 云端实时雷达兜底";
 const issueComment = [
   `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）｜${engineBadge}`,
-  `- **分类 / 来源**：${sentRecord.category}（\`${sentRecord.source}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}`,
+  `- **分类 / 来源**：${sentRecord.category}（\`${sentRecord.source}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}｜队列余量：\`${remainingQueue}\``,
   `- **币安广场链接**：${webLink}`,
   result?.shareLink ? `- **分享短链**：${result.shareLink}` : null,
   "",
@@ -470,5 +536,7 @@ logEvent({
   pacing: { minGapMin, maxPer24h },
   tickers: chosen.gate.tickers,
   has_image: sentRecord.has_image,
+  remaining_queue: remainingQueue,
+  ...(chosen.llmMeta ? { llm_tokens: chosen.llmMeta.tokens, llm_model: chosen.llmMeta.model } : {}),
   rolling24h_before: last24h.length,
 });

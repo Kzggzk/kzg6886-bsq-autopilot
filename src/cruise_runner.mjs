@@ -110,8 +110,10 @@ while (Date.now() < DEADLINE_MS - 90 * 1000 && publishedCount < MAX_POSTS) {
   // Clear per-iteration issue markers
   const postCommentFile = path.join(TMP_DIR, "LATEST_PUBLISHED_COMMENT.md");
   const reportDueFile = path.join(TMP_DIR, "REPORT_6H_DUE");
+  const lowWaterFile = path.join(TMP_DIR, "LOW_WATER_ALERT.md");
   if (fs.existsSync(postCommentFile)) fs.unlinkSync(postCommentFile);
   if (fs.existsSync(reportDueFile)) fs.unlinkSync(reportDueFile);
+  if (fs.existsSync(lowWaterFile)) fs.unlinkSync(lowWaterFile);
 
   const cycleArgs = [path.join(__dirname, "auto_publish_cycle.mjs")];
   if (DRY_RUN) cycleArgs.push("--dry-run");
@@ -129,6 +131,10 @@ while (Date.now() < DEADLINE_MS - 90 * 1000 && publishedCount < MAX_POSTS) {
     postIssueComment("📰 @KZG6886 实时发帖全文与链接流水", postCommentFile);
   } else {
     commitAndPush("chore(cruise): update snapshot/report state");
+  }
+
+  if (fs.existsSync(lowWaterFile)) {
+    postIssueComment("📰 @KZG6886 实时发帖全文与链接流水", lowWaterFile);
   }
 
   if (fs.existsSync(reportDueFile)) {
