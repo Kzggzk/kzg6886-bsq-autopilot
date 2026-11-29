@@ -1,10 +1,10 @@
 {
-  "remaining_queue": 19,
-  "runway_hours": 10.1,
+  "remaining_queue": 18,
+  "runway_hours": 9.6,
   "low_water_threshold": 12,
   "llm_api_configured": false,
   "llm_provider": null,
   "strict_llm_only": false,
-  "updated_at": "2026-11-29T22:18:32.567Z",
-  "updated_bj": "2026-11-30 06:18:32 BJ"
+  "updated_at": "2026-11-29T22:51:46.255Z",
+  "updated_bj": "2026-11-30 06:51:46 BJ"
 }
