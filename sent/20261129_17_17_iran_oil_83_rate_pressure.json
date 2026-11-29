@@ -1,0 +1,41 @@
+{
+  "source": "antigravity_editorial_17_iran_oil_83_rate_pressure",
+  "detector": "ag_17_iran_oil_83_rate_pressure",
+  "archetype": "macro",
+  "category": "地缘宏观·中东扰动油价上83压制降息",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "宏观这边又冒出一条压制风险资产的暗线：中东冲突升级开始动摇市场原本押注的“原油供应过剩”剧本，WTI 原油一口气拉涨 +3.63% 冲上 83.08 美元\n​\n油价一抬头，最难受的就是美联储——核心 PCE 刚报 3.3% 已经凉不下来，美债 10Y 顶在 4.94%，如果原油再往 85 上方拱，12 月加息 25bp 几乎板上钉钉，甚至 50bp 的尾巴都甩不掉\n​\n这也是为什么美股和加密现在都怕通胀二次抬头：做 $BTC 波段这周别只盯链上，直接盯原油 85 美元和美债 10Y 5.0% 这两条宏观红线，那俩只要冲破，高杠杆多单就得立刻缩仓",
+  "ev": {
+    "score": 96,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "14个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息3条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393478146430521,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393478146430521?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T12:26:40.698Z",
+  "published_bj": "2026-11-29 20:26:40 BJ"
+}
