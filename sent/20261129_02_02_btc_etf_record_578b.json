@@ -1,0 +1,41 @@
+{
+  "source": "antigravity_editorial_02_btc_etf_record_578b",
+  "detector": "ag_02_btc_etf_record_578b",
+  "archetype": "macro",
+  "category": "机构流向·ETF史诗流出vs鲸鱼抄底",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "美国现货 $BTC ETF 11 月净流出正式冲破 57.8 亿美元，把 6 月 45.1 亿的旧纪录直接甩开 28%，周五黑五半天又跑了 3.89 亿、走完八连流出\n​\n拆开看全是贝莱德一家在主导：IBIT 周五单日出 3.27 亿占 84%，整个 11 月出了 48.3 亿。偏偏底下有人反着走——摩根士丹利基金 11 月逆势净流入 1.14 亿，链上 1,000–10,000 枚大户钱包同期净增持超 12.1 万枚\n​\n华尔街渠道在砍仓、链上老钱在闷头接，两股资金刚好在 6 万关口顶牛。开关很硬：IBIT 单日流出不缩到 1 亿以内，反弹我都先按机构减仓窗口看",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 81,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393384303084930,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393384303084930?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T06:04:49.734Z",
+  "published_bj": "2026-11-29 14:04:49 BJ"
+}
