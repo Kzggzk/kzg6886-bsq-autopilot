@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 2,
+  "posts_since_last_chart": 0,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -8,7 +8,8 @@
     "fng_extreme_positioning_delta": "2026-11-28T22:33:27.224Z",
     "ls_crowding_radar": "2026-11-29T03:12:59.861Z",
     "oi_funding_snapshot_delta": "2026-11-29T05:20:27.065Z",
-    "perp_spot_basis_arbitrage": "2026-11-29T05:35:13.139Z"
+    "perp_spot_basis_arbitrage": "2026-11-29T05:35:13.139Z",
+    "ag_01_us_bank_failure_fdic": "2026-11-29T05:50:02.718Z"
   },
   "tickers": {
     "$HYPE": "2026-11-28T04:51:57.208Z",
@@ -18,21 +19,22 @@
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-28T07:22:55.314Z",
-    "$BTC": "2026-11-29T05:20:27.065Z",
+    "$BTC": "2026-11-29T05:50:02.718Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
     "$NVDA": "2026-11-29T03:12:59.861Z",
     "$EVAA": "2026-11-29T03:12:59.861Z",
-    "$MMT": "2026-11-29T05:35:13.139Z"
+    "$MMT": "2026-11-29T05:35:13.139Z",
+    "$PAXG": "2026-11-29T05:50:02.718Z"
   },
-  "variant_cursor": 10,
+  "variant_cursor": 11,
   "last_6h_report_slot": "2026-11-29_H12",
   "last_switch": {
     "symbol": "BTCUSDT",
     "ticker": "$BTC",
-    "refPrice": 59407.5417971,
-    "levelHigh": 60243.1,
-    "levelLow": 58900.3,
-    "ts": "2026-11-28T22:33:27.224Z",
-    "postId": 393273373183375
+    "refPrice": 59398,
+    "levelHigh": 59888,
+    "levelLow": 58900,
+    "ts": "2026-11-29T05:50:02.718Z",
+    "postId": 393380669668819
   }
 }
