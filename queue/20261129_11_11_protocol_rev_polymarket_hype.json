@@ -1,0 +1,93 @@
+{
+  "source": "antigravity_editorial_11_protocol_rev_polymarket_hype",
+  "detector": "ag_11_protocol_rev_polymarket_hype",
+  "archetype": "ranking",
+  "category": "现金流排行·Polymarket大涨32%vsHYPE回撤",
+  "primaryTicker": "$HYPE",
+  "text": "翻了一遍 DefiLlama 本周全链真实协议净收入，应用层出现了一个很扎眼的剪刀差：Hyperliquid 7 日收入回撤 17.1% 到 1,705 万美元，而 Polymarket 逆势大涨 +32.6% 冲到 538 万美元，快追上 pump.fun（620 万）了\n​\n但瘦死的骆驼依然比马大：$HYPE 这边即使缩量回撤，一周净收入仍是第二名应用层的 2.75 倍；今天 $HYPE 报 62.13（24h -2.0%，OI 2.59 亿），周五相关 ETF 也只微流出了 103 万美元\n​\n行情冷清的时候，预测市场靠宏观大事件吃红利，永续 DEX 吃波动率。开关盯 $HYPE 61.9 支撑：收入端能稳在 1,500 万周线以上，估值锚就比纯故事币硬得多",
+  "expires_at": "2026-11-29T15:35:14.262Z",
+  "chartSpec": {
+    "type": "protocol_rev",
+    "title": "全链协议 7 日真实净收入 Top 10：Polymarket 逆势狂飙 +32.6%",
+    "subtitle": "DefiLlama 7 日真实协议收入 (USD) · 去掉通胀补贴看谁真赚钱 · 2026-11-29 BJ",
+    "kpis": [
+      {
+        "label": "#1 Tether (同期加仓Bitdeer)",
+        "value": "$119.0M",
+        "sub": "7日净收入稳居全链第一 · 24h $16.9M",
+        "accent": "gold"
+      },
+      {
+        "label": "#2 Circle USDC",
+        "value": "$47.5M",
+        "sub": "前二稳定币巨兽吃掉 Top10 80% 现金流",
+        "accent": "blue"
+      },
+      {
+        "label": "#3 应用层龙头 · Hyperliquid",
+        "value": "$17.05M",
+        "sub": "环比 -17.1% 仍领先 pump.fun 2.75 倍",
+        "accent": "green"
+      }
+    ],
+    "rows": [
+      {
+        "label": "#3  Hyperliquid Perps",
+        "rev7dM": 17.05,
+        "chgStr": "-17.1%",
+        "note": "Derivatives",
+        "color": "gold"
+      },
+      {
+        "label": "#4  pump.fun",
+        "rev7dM": 6.2,
+        "chgStr": "-3.1%",
+        "note": "Launchpad",
+        "color": "blue"
+      },
+      {
+        "label": "#5  Polymarket Intl",
+        "rev7dM": 5.38,
+        "chgStr": "+32.6%",
+        "note": "预测市场",
+        "color": "green"
+      },
+      {
+        "label": "#6  Tron",
+        "rev7dM": 4.67,
+        "chgStr": "-11.1%",
+        "note": "Chain",
+        "color": "red"
+      },
+      {
+        "label": "#7  Sky Lending",
+        "rev7dM": 3.6,
+        "chgStr": "+10.6%",
+        "note": "CDP",
+        "color": "green"
+      },
+      {
+        "label": "#8  Grayscale",
+        "rev7dM": 2.81,
+        "chgStr": "-8.2%",
+        "note": "RWA",
+        "color": "blue"
+      },
+      {
+        "label": "#9  Ripple USD",
+        "rev7dM": 2.03,
+        "chgStr": "+0.9%",
+        "note": "Stablecoin",
+        "color": "green"
+      },
+      {
+        "label": "#10 Collector Crypt",
+        "rev7dM": 1.97,
+        "chgStr": "+48.1%",
+        "note": "Physical TCG",
+        "color": "green"
+      }
+    ],
+    "footer": "数据源：DefiLlama Protocol Revenue 实时追踪 (2026-11-29 Antigravity 深度调研)"
+  }
+}

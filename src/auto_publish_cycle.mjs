@@ -178,6 +178,14 @@ for (const f of qFiles) {
     continue;
   }
   if (item.not_before && Date.parse(item.not_before) > nowMs) continue;
+  if (item.chartSpec && (!Array.isArray(item.images) || item.images.length === 0)) {
+    try {
+      item.images = [renderDynamicChart(item.chartSpec)];
+    } catch (err) {
+      logEvent({ event: "queue_chart_fallback_text", file: f, error: err.message });
+      item.images = [];
+    }
+  }
   const gate = await gateCheck(item, {
     livePosts,
     ignoreTiming: DRY_RUN,
@@ -185,7 +193,7 @@ for (const f of qFiles) {
     effectiveMinGapMin: minGapMin,
   });
   if (gate.ok) {
-    chosen = { source: "manual_queue", file: f, item, gate };
+    chosen = { source: item.source || "antigravity_queue", file: f, item, gate, switchMeta: item.switchMeta || null };
     queueFileToRemove = full;
     break;
   } else {
