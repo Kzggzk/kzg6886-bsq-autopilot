@@ -1,0 +1,41 @@
+{
+  "source": "antigravity_editorial_07_us_pmi_stagflation_trap",
+  "detector": "ag_07_us_pmi_stagflation_trap",
+  "archetype": "macro",
+  "category": "全球宏观·美股狂欢背后的PMI降温",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "上周美股涨得像过年：标普周涨 5.6%、纳指涨 6.7%，96% 的标普成分股都红了，创 2025 年 4 月来最好一周。可翻开月线和先行指标，味儿其实没那么甜\n​\n标普 11 月整月还是跌 3.7%、纳指跌 5.1%；更硬的是标普全球 Flash PMI——美国综合 PMI 从 55.9 掉到 54.6，服务业掉到 54.7 创 4 个月新低，G4 均值连降两个月落到 52.5\n​\n需求在慢下来、核心 PCE 还黏在 3.3%、WTI 原油又冲上 83 美元，这就是最折磨人的滞胀夹缝。12 月 8–9 日美联储议息会前，美股反弹能走多远我先打问号，饼子 $BTC 守住 58,900 才谈跟涨",
+  "ev": {
+    "score": 87,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "6个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393419018676028,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393419018676028?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T08:26:05.227Z",
+  "published_bj": "2026-11-29 16:26:05 BJ"
+}
