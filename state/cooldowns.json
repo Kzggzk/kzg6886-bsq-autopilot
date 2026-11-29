@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 2,
+  "posts_since_last_chart": 3,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -21,7 +21,8 @@
     "ag_10_sol_78pct_long_trap": "2026-11-29T09:37:45.443Z",
     "ag_11_protocol_rev_polymarket_hype": "2026-11-29T10:01:58.427Z",
     "ag_12_base_tvl_flips_solana": "2026-11-29T10:25:35.306Z",
-    "ag_13_bulla_falling_knife_trap": "2026-11-29T10:49:20.917Z"
+    "ag_13_bulla_falling_knife_trap": "2026-11-29T10:49:20.917Z",
+    "ag_14_ace_basis_discount_460": "2026-11-29T11:13:49.477Z"
   },
   "tickers": {
     "$HYPE": "2026-11-29T10:01:58.427Z",
@@ -42,9 +43,10 @@
     "$USDC": "2026-11-29T07:53:11.621Z",
     "$ZEC": "2026-11-29T09:13:57.380Z",
     "$SOL": "2026-11-29T10:25:35.306Z",
-    "$BNB": "2026-11-29T10:25:35.306Z"
+    "$BNB": "2026-11-29T10:25:35.306Z",
+    "$ACE": "2026-11-29T11:13:49.477Z"
   },
-  "variant_cursor": 23,
+  "variant_cursor": 24,
   "last_6h_report_slot": "2026-11-29_H18",
   "last_switch": {
     "symbol": "BTCUSDT",

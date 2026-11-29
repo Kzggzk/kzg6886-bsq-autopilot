@@ -1,0 +1,41 @@
+{
+  "source": "antigravity_editorial_14_ace_basis_discount_460",
+  "detector": "ag_14_ace_basis_discount_460",
+  "archetype": "trade_tape",
+  "category": "基差错价·ACE永续贴水4.6%反涨5.7%",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安盘口刚拉出一个非常经典的逼空结构：$ACE 24h 逆势上涨 +5.7% 报 0.0790，成交额冲到 1.27 亿美元，但永续合约居然比现货深贴水 -4.60%，资金费率打到 -0.277%\n​\n现货在往上拉、合约空头死活不信还在拼命加空贴水，这种“现货硬顶 + 合约深贴水”组合最容易在费率结算前触发踩踏式逼空\n​\n想顺势抓逼空别追在尖上，盯紧现货和永续的基差：只要贴水还压在 -2% 以下且现货不放量砸盘，空头就一直处于被动挨打位置；一旦基差瞬间拉平，短线兑现盘马上就来",
+  "ev": {
+    "score": 92,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$ACE"
+  ],
+  "publish_result": {
+    "id": 393460241902439,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393460241902439?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T11:13:49.477Z",
+  "published_bj": "2026-11-29 19:13:49 BJ"
+}
