@@ -272,10 +272,11 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     }
   }
 
-  // A5. Intraday Reversal Delta: Price Leg vs Capital Flow Leg (Pure @KZG6886 DNA!)
-  const majors = [btc, eth, sol, bnb, xrp].filter(Boolean);
-  const revPick = [...majors].sort((a, b) => Math.max(b.offLowPct, Math.abs(b.offHighPct)) - Math.max(a.offLowPct, Math.abs(a.offHighPct)))[0];
-  if (revPick && (revPick.offLowPct >= 1.8 || Math.abs(revPick.offHighPct) >= 1.8)) {
+  // A5. Intraday Reversal Delta: Price Leg vs Capital Flow Leg (Rotates across top 3 majors!)
+  const majors = [btc, eth, sol, bnb, xrp, hype].filter(Boolean);
+  const revRanked = [...majors].sort((a, b) => Math.max(b.offLowPct, Math.abs(b.offHighPct)) - Math.max(a.offLowPct, Math.abs(a.offHighPct)));
+  const revPick = revRanked[seed % Math.min(3, revRanked.length)];
+  if (revPick && (revPick.offLowPct >= 1.2 || Math.abs(revPick.offHighPct) >= 1.2)) {
     const reboundDominant = revPick.offLowPct >= Math.abs(revPick.offHighPct);
     const legCheck = revPick.takerRatio !== null
       ? (reboundDominant && revPick.takerRatio < 0.96
@@ -299,14 +300,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     });
   }
 
-  // A6. Pro-Desk Relative Strength / Pair-Trade Spread Delta
+  // A6. Pro-Desk Relative Strength / Pair-Trade Spread Delta (Rotates across top 2 strong vs weak pairs!)
   const rvPool = [btc, eth, sol, bnb, xrp, hype].filter(Boolean);
   if (rvPool.length >= 4) {
     const sortedRv = [...rvPool].sort((a, b) => b.chgPct - a.chgPct);
-    const strong = sortedRv[0];
-    const weak = sortedRv[sortedRv.length - 1];
+    const strong = sortedRv[seed % 2];
+    const weak = sortedRv[sortedRv.length - 1 - (Math.floor(seed / 2) % 2)];
     const spreadPct = strong.chgPct - weak.chgPct;
-    if (spreadPct >= 1.5 && strong.symbol !== weak.symbol) {
+    if (spreadPct >= 1.2 && strong.symbol !== weak.symbol) {
       candidates.push({
         detector: "relative_strength_pair_delta",
         archetype: "ranking",
@@ -314,7 +315,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
         primaryTicker: strong.ticker,
         priority: 87,
         text: P(
-          `主流币今天弹得极不均匀，24h 强弱直接拉开 ${spreadPct.toFixed(1)} 个点，钱明显在挑没包袱的走`,
+          `主流币今天弹得极不均匀，${strong.ticker} 跟 ${weak.ticker} 的 24h 强弱直接拉开 ${spreadPct.toFixed(1)} 个点，钱明显在挑没包袱的走`,
           `领跑的 ${strong.ticker} 报 ${fmtPrice(strong.mark)}（24h ${fmtSigned(strong.chgPct, 1)}，费率 ${fmtSigned(strong.fundPct, 4)}）；垫底的 ${weak.ticker} 报 ${fmtPrice(weak.mark)}（24h ${fmtSigned(weak.chgPct, 1)}，多头账户却还挤着 ${weak.longPct?.toFixed(1) ?? "--"}%）`,
           `大盘 $BTC 方向磨叽的时候，多 ${strong.ticker} 空 ${weak.ticker} 的价差比裸赌单边划算——只要 ${strong.ticker} 回踩不破 ${fmtPrice(strong.low)}，强弱分化大概率继续走`
         ),
@@ -353,7 +354,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
 
   // A8. Official Binance Announcement / Structural Catalyst Alpha
   if (announcements.length >= 1 && bnb && btc) {
-    const ann = announcements[0];
+    const ann = announcements[seed % Math.min(2, announcements.length)];
     candidates.push({
       detector: "binance_official_event_alpha",
       archetype: "macro",
@@ -370,7 +371,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
 
   // A9. World Macro & Crypto Breaking Headline Pro-Desk Take
   if (headlines.length >= 1 && btc) {
-    const h = pick(headlines.slice(0, Math.min(4, headlines.length)), seed);
+    const h = pick(headlines.slice(0, Math.min(6, headlines.length)), seed);
     const sp = macro.sp500;
     const gold = macro.gold;
     const macroRef = sp
@@ -390,15 +391,65 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     });
   }
 
+  // A10. Perp vs Spot Basis Dislocation Radar (Rotates across top 5 basis spreads!)
+  const basisList = [...perps]
+    .filter((x) => x.basisPct !== null && x.volM >= 20 && Math.abs(x.basisPct) >= 0.35 && !BSTOCK_BASES.has(x.base))
+    .sort((a, b) => Math.abs(b.basisPct) - Math.abs(a.basisPct));
+  if (basisList.length >= 2) {
+    const b1 = basisList[seed % Math.min(4, basisList.length)];
+    const b2 = basisList[(seed + 1) % Math.min(4, basisList.length)];
+    const isDiscount = b1.basisPct < 0;
+    candidates.push({
+      detector: "perp_spot_basis_arbitrage",
+      archetype: "trade_tape",
+      category: "期现基差劈叉·贴水升水套利",
+      primaryTicker: b1.ticker,
+      priority: Math.abs(b1.basisPct) >= 1.0 ? 91 : 84,
+      text: P(
+        `币安期现基差榜刷出明显错价：${b1.ticker} 永续报 ${fmtPrice(b1.mark)}、现货报 ${fmtPrice(b1.spot)}，期现${isDiscount ? "贴水" : "升水"}直接拉开到 ${fmtSigned(b1.basisPct)}`,
+        `同期 24h 合约换手 ${fmtUsdM(b1.volM)}、资金费率 ${fmtSigned(b1.fundPct, 4)}；排在旁边的 ${b2.ticker} 基差也挂在 ${fmtSigned(b2.basisPct)}（24h ${fmtSigned(b2.chgPct, 1)}），合约盘和现货盘明显各玩各的`,
+        `${isDiscount ? "深贴水说明合约空头砸得比现货狠，往往卡着逼空反抽赔率" : "高升水说明杠杆多头抢跑太急，现货不接棒随时回撤"}——开关盯紧 ${b1.ticker} 基差收敛前别逆着现货盘硬扛，低点锚定 ${fmtPrice(b1.low)}`
+      ),
+    });
+  }
+
+  // A11. Rotating High-Velocity Altcoin Momentum & Breakout Watch (Rotates #1-#8 active movers!)
+  const hotAlts = [...perps]
+    .filter((x) => !["BTC", "ETH", "SOL", "BNB"].includes(x.base) && !BSTOCK_BASES.has(x.base) && x.volM >= 35 && Math.abs(x.chgPct) >= 7)
+    .sort((a, b) => b.volM - a.volM);
+  if (hotAlts.length >= 2) {
+    const a1 = hotAlts[seed % Math.min(8, hotAlts.length)];
+    const isUp = a1.chgPct >= 0;
+    const posCheck = isUp && a1.offHighPct <= -4
+      ? `日内冲到 ${fmtPrice(a1.high)} 后已经吐回 ${Math.abs(a1.offHighPct).toFixed(1)}%，第一波追高盘正被挂在山坡上，现在去接力盈亏比很差`
+      : isUp
+        ? `现价贴在日内高点 ${fmtPrice(a1.high)} 下方 ${Math.abs(a1.offHighPct).toFixed(1)}% 附近强横盘，资金费率 ${fmtSigned(a1.fundPct, 4)}，多头还没明显松口`
+        : `从日内低点 ${fmtPrice(a1.low)} 反抽了 +${a1.offLowPct.toFixed(1)}%，但资金费率 ${fmtSigned(a1.fundPct, 4)}，真承接还是死猫跳得看放量二次回踩`;
+    candidates.push({
+      detector: "altcoin_momentum_rotation",
+      archetype: "trade_tape",
+      category: "活跃异动轮动·山寨量价结构",
+      primaryTicker: a1.ticker,
+      priority: 88,
+      text: P(
+        `活跃换手榜里今天动静不小的还有 ${a1.ticker} ：24h ${fmtSigned(a1.chgPct, 1)} 报 ${fmtPrice(a1.mark)}，币安合约直接干出 ${fmtUsdM(a1.volM)} 成交额`,
+        posCheck,
+        `山寨高波动票开关只认两条线：放量站稳 ${fmtPrice(a1.high)} 才看第二段加速，跌破 ${fmtPrice(a1.low)} 直接放弃幻想`
+      ),
+    });
+  }
+
   // =========================================================================
   // CORE 12 LIVE BINANCE + DEFILLAMA DETECTORS (KZG Tone v3.1 refined)
   // =========================================================================
 
-  // 1. Extreme Negative Funding / Basis Dislocation
-  const negSorted = [...perps].filter((x) => x.volM >= 18 && x.fundPct <= -0.08).sort((a, b) => a.fundPct - b.fundPct);
+  // 1. Extreme Negative Funding / Basis Dislocation (Rotates across top 4 negative-funding pairs!)
+  const negSorted = [...perps].filter((x) => x.volM >= 18 && x.fundPct <= -0.06).sort((a, b) => a.fundPct - b.fundPct);
   if (negSorted.length >= 2) {
-    const a = negSorted[0];
-    const b = negSorted[1];
+    const idxA = seed % Math.min(4, negSorted.length);
+    const idxB = (idxA + 1) % Math.min(4, negSorted.length);
+    const a = negSorted[idxA];
+    const b = negSorted[idxB];
     const basisNote = a.basisPct !== null && Math.abs(a.basisPct) >= 0.5
       ? `，期现基差拉开到 ${a.basisPct.toFixed(2)}%`
       : `，24h 合约放量 ${fmtUsdM(a.volM)}`;
@@ -407,7 +458,7 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
       archetype: "trade_tape",
       category: "极端负费率·防逼空插针",
       primaryTicker: a.ticker,
-      priority: Math.abs(a.fundPct) >= 0.25 ? 95 : 84,
+      priority: Math.abs(a.fundPct) >= 0.25 ? 95 : 85,
       text: P(
         `币安合约资金费率榜刷出极端负值，${a.ticker} 直接跌穿 ${a.fundPct.toFixed(3)}%（现价 ${fmtPrice(a.mark)}，24h ${fmtSigned(a.chgPct, 1)}）${basisNote}`,
         `紧跟着的 ${b.ticker} 同样打到 ${b.fundPct.toFixed(3)}%（24h ${fmtSigned(b.chgPct, 1)}，成交 ${fmtUsdM(b.volM)}），空头正贴着高额费率排队往里挤`,
@@ -465,12 +516,14 @@ export function generateCandidates(data, state = {}, voiceMemory = {}) {
     });
   }
 
-  // 3. Crowded Positive Funding Warning vs Healthy Low-Funding Breakout
-  const gainers = [...perps].filter((x) => x.volM >= 25 && x.chgPct >= 8 && !BSTOCK_BASES.has(x.base)).sort((a, b) => b.chgPct - a.chgPct);
-  const crowdedPos = [...perps].filter((x) => x.volM >= 20 && x.fundPct >= 0.025).sort((a, b) => b.fundPct - a.fundPct);
-  const cleanGainer = gainers.find((g) => g.fundPct <= 0.01 && g.symbol !== crowdedPos[0]?.symbol);
-  if (cleanGainer && crowdedPos[0]) {
-    const c = crowdedPos[0];
+  // 3. Crowded Positive Funding Warning vs Healthy Low-Funding Breakout (Rotates top gainers & crowded pos!)
+  const gainers = [...perps].filter((x) => x.volM >= 22 && x.chgPct >= 6 && !BSTOCK_BASES.has(x.base)).sort((a, b) => b.chgPct - a.chgPct);
+  const crowdedPos = [...perps].filter((x) => x.volM >= 18 && x.fundPct >= 0.02).sort((a, b) => b.fundPct - a.fundPct);
+  const cleanGainers = gainers.filter((g) => g.fundPct <= 0.012);
+  const cleanGainer = cleanGainers[seed % Math.max(1, Math.min(4, cleanGainers.length))];
+  const cPick = crowdedPos.find((x) => x.symbol !== cleanGainer?.symbol) || crowdedPos[0];
+  if (cleanGainer && cPick && cleanGainer.symbol !== cPick.symbol) {
+    const c = cPick;
     candidates.push({
       detector: "crowded_pos_funding_vs_spot",
       archetype: "ranking",

@@ -5,6 +5,7 @@
   "private": true,
   "description": "7x24 Autonomous Binance Square Publishing & 6h Analytics Engine for @KZG6886",
   "scripts": {
+    "cruise": "node src/cruise_runner.mjs",
     "publish-cycle": "node src/auto_publish_cycle.mjs",
     "publish-dry": "node src/auto_publish_cycle.mjs --dry-run",
     "report-6h": "node src/report_6h.mjs"

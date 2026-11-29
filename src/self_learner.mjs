@@ -34,6 +34,8 @@ const DETECTOR_THEMES = {
   session_liquidity_clock_delta: ["macro_equities", "intraday_reversal"],
   relative_strength_pair_delta: ["intraday_reversal", "funding_squeeze"],
   intraday_reversal_delta_tape: ["intraday_reversal", "etf_capital_flow"],
+  perp_spot_basis_arbitrage: ["funding_squeeze", "intraday_reversal"],
+  altcoin_momentum_rotation: ["intraday_reversal", "funding_squeeze"],
   neg_funding_basis: ["funding_squeeze"],
   ls_crowding_radar: ["funding_squeeze"],
   crowded_pos_funding_vs_spot: ["funding_squeeze", "intraday_reversal"],

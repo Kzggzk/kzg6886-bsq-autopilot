@@ -11,7 +11,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: kzg6886-bsq-autopilot
+  group: kzg6886-bsq-report
   cancel-in-progress: false
 
 jobs:
