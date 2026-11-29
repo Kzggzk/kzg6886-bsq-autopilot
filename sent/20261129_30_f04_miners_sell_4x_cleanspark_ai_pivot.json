@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_f04_miners_sell_4x_cleanspark_ai_pivot",
+  "detector": "ag_newsroom_f04_miners_sell_4x_cleanspark_ai_pivot",
+  "archetype": "macro",
+  "category": "矿工四倍抛售·AI机房烧钱",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "比特币算力刚现2021年来首次同比负增长（-8%），Hashprice砸穿地板，北美大矿企干脆放弃囤币：Riot前九月仅挖4,697枚 $BTC ，反手卖掉20,264枚达产量4.3倍，MARA九月底后也甩了13,597枚\n​\n翻完CleanSpark 11月24日年报才明白底账多紧：全年净亏9.87亿，虽签下佐治亚州20年66亿AI机房大单，却先背上22.76亿、7.875%高息债，首座机房拖到2027年11月才收租，管理层直接明牌超卖库存币补窟窿\n​\n矿工成了不看价的持续供给源，算力收缩与库存抛压背离明显：饼子 $BTC 报 60,589，链上已实现价格锚在53,200，开关盯57,000防守，跌破就直面成本地板测试",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 99,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "15个活跃币波动>=10%",
+      "15个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393575046977292,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393575046977292?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T19:00:58.064Z",
+  "published_bj": "2026-11-30 03:00:58 BJ"
+}
