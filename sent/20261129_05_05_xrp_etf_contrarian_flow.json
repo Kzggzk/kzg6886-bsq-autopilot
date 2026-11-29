@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_05_xrp_etf_contrarian_flow",
+  "detector": "ag_05_xrp_etf_contrarian_flow",
+  "archetype": "ranking",
+  "category": "资金分化·XRP逆势正流入vs盘口背离",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "周五币圈 ETF 几乎全军覆没——BTC 和 ETH 合计流出 4.58 亿美元、没有一只大饼基金净流入，偏偏现货 $XRP ETF 逆势吸金 +540 万美元，11 月 25 日和 27 日连着两天正流入\n​\n但看币安盘口很有意思：$XRP 现价 0.9317（24h -1.55%），1h 主动买卖比压在 0.85，散户多头账户却占到 74.9%，机构渠道在悄悄买、二级市场短线资金在往外倒\n​\n这种渠道和盘口各说各话的标的急不得，1 美元整数关口上面套牢盘厚。开关看 0.931 支撑能不能缩量横住：稳住再回 0.95 上方才算 ETF 买盘接管，破位先当弱势震荡处理",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 82,
+    "regime": "hot",
+    "drivers": [
+      "14个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$XRP"
+  ],
+  "publish_result": {
+    "id": 393402883155062,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393402883155062?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T07:20:26.038Z",
+  "published_bj": "2026-11-29 15:20:26 BJ"
+}
