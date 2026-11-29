@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29T20:07:20.975Z",
-  "mature_sample_count": 116,
-  "baseline_median_views": 2350,
+  "updated_at": "2026-11-29T20:39:31.025Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 2348,
   "pending_6h": 6,
   "theme_multipliers": {
-    "macro_equities": 1.26,
+    "macro_equities": 1.27,
     "options_deribit": 0.65,
     "fng_sentiment": 1.28,
-    "etf_capital_flow": 0.82,
+    "etf_capital_flow": 0.68,
     "funding_squeeze": 0.93,
     "intraday_reversal": 1.32
   },
@@ -17,16 +17,16 @@
     "macro_equities"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": 1,
+    "switch_callback_verdict": 0,
     "world_macro_crypto_divergence": 8,
     "deribit_options_pain_delta": -3,
     "fng_extreme_positioning_delta": 1,
     "oi_funding_snapshot_delta": 2,
-    "binance_official_event_alpha": 1,
-    "world_headline_desk_take": 1,
+    "binance_official_event_alpha": 0,
+    "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": 4,
     "relative_strength_pair_delta": 2,
-    "intraday_reversal_delta_tape": 1,
+    "intraday_reversal_delta_tape": 0,
     "perp_spot_basis_arbitrage": 2,
     "altcoin_momentum_rotation": 2,
     "neg_funding_basis": -3,
@@ -37,9 +37,9 @@
     "eth_btc_leverage_density": 2,
     "taker_flow_imbalance": 2,
     "oversold_capitulation_watch": 2,
-    "defillama_protocol_rev": -3,
-    "defillama_stablecoin_flow": -3,
-    "defillama_chain_tvl_rotation": -3,
+    "defillama_protocol_rev": -4,
+    "defillama_stablecoin_flow": -4,
+    "defillama_chain_tvl_rotation": -4,
     "cross_asset_macro_tape": 4
   },
   "recent_winners": [
@@ -51,7 +51,7 @@
     },
     {
       "id": "393007875675447",
-      "views": 13337,
+      "views": 13338,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },

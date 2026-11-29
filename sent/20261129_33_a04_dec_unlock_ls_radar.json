@@ -1,0 +1,49 @@
+{
+  "source": "antigravity_newsroom_a04_dec_unlock_ls_radar",
+  "detector": "ag_newsroom_a04_dec_unlock_ls_radar",
+  "archetype": "ranking",
+  "category": "12月解锁潮·多空拥挤度雷达",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261129/9527679a493542188862e274988c6988.png"
+  ],
+  "published_text": "扫一眼未来7天悬崖解锁榜，DefiLlama统计全网释放1.87亿美元，拿币安永续多空比一对照，盘口提前定价的劈叉大到离谱\n​\n明晚11月30日 $EIGEN 解锁3,682万枚（占流通3.59%、归投资人与贡献者，上月解锁跑输大盘8%），多头已洗到47.3%；FF（3.61%）和 $ZRO 空头账户更冲破66%；反观 $ENA 12月2日仅给基金会释放4,063万枚（0.38%，VC月解10月已停），只是USDe 49.1亿离75亿回购阈值还差一截\n​\n看图很直白：空头超66%的 $ZRO 别追尾单防逼空，车重反倒在多头超66%那排，开关盯 $EIGEN 0.1038 与 $ENA 0.10承接",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "13个活跃币波动>=10%",
+      "14个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [
+    "$EIGEN",
+    "$ZRO",
+    "$ENA"
+  ],
+  "publish_result": {
+    "id": 393599294489632,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393599294489632?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T20:39:37.884Z",
+  "published_bj": "2026-11-30 04:39:37 BJ"
+}
