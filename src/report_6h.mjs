@@ -156,7 +156,7 @@ if (w6.length) {
 }
 
 md.push("## 4. RSI 自我学习与前沿 Token 原创率审计");
-md.push(`- 🔥 **24h 前沿大模型原创率**：**${frontierPct}%**（🧠 Antigravity ${ag24.count} 条 + 🤖 云端大模型 ${llm24.count} 条 vs ⚡ 模板雷达 ${auto24.count} 条）｜当前 \`queue/\` 余量：**${queueLeft} 条**（预计续航 **~${(queueLeft * 0.26).toFixed(1)}h**）｜云端大模型兜底：${queueHealth?.llm_api_configured ? `✅ 已武装 (\`${queueHealth.llm_provider}\`)` : "未配置（依赖 Antigravity 补弹或回退实时雷达）"}。`);
+md.push(`- 🔥 **24h 前沿大模型原创率**：**${frontierPct}%**（🧠 Antigravity ${ag24.count} 条 + 🤖 云端大模型 ${llm24.count} 条 vs ⚡ 模板雷达 ${auto24.count} 条）｜当前 \`queue/\` 余量：**${queueLeft} 条**（预计续航 **~${(queueLeft * 0.45).toFixed(1)}h**）｜云端大模型兜底：${queueHealth?.llm_api_configured ? `✅ 已武装 (\`${queueHealth.llm_provider}\`)` : "未配置（依赖 Antigravity 补弹或回退实时雷达）"}。`);
 if (s24.pending > 0) {
   md.push(`- ⚠️ **风控告警**：24h 内出现 ${s24.pending} 条 \`PENDING\`，安全刹车已自动拉长发帖间隔。`);
 } else {
