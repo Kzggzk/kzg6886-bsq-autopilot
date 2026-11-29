@@ -226,7 +226,8 @@ async function hydrateLivePlaceholders(text, liveData) {
     const [token, kind, sym] = m;
     let val = null;
     if (kind === "FNG") {
-      val = liveData.fng?.value != null ? String(liveData.fng.value) : null;
+      const fv = liveData.fng?.today ?? liveData.fng?.value;
+      val = fv != null ? String(fv) : null;
     } else if (kind === "HEAT") {
       val = liveData.heat?.score != null ? String(liveData.heat.score) : null;
     } else if (sym) {

@@ -16,7 +16,7 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
-import { fetchLiveProfilePosts, lintItem, jaccardSimilarity } from "./gatekeeper.mjs";
+import { fetchLiveProfilePosts, lintItem, trigramJaccard } from "./gatekeeper.mjs";
 import { fetchAllLiveData } from "./market_data.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -95,8 +95,10 @@ async function dryHydrate(text, liveData) {
   for (const m of matches) {
     const [token, kind, sym] = m;
     let val = null;
-    if (kind === "FNG") val = liveData.fng?.value != null ? String(liveData.fng.value) : null;
-    else if (kind === "HEAT") val = liveData.heat?.score != null ? String(liveData.heat.score) : null;
+    if (kind === "FNG") {
+      const fv = liveData.fng?.today ?? liveData.fng?.value;
+      val = fv != null ? String(fv) : null;
+    } else if (kind === "HEAT") val = liveData.heat?.score != null ? String(liveData.heat.score) : null;
     else if (sym) {
       const a = findLiveAsset(sym, liveData);
       if (a) {
@@ -211,20 +213,20 @@ for (const p of ordered) {
   const lint = lintItem({
     text: hydratedText,
     archetype: p.archetype || "macro",
-    images: p.chartSpec ? ["chart.png"] : [],
+    images: [],
   });
   if (!lint.ok) errs.push(...lint.errors);
 
   let maxLiveJac = 0;
   for (const lp of recentLive) {
-    const j = jaccardSimilarity(hydratedText, lp.body);
+    const j = trigramJaccard(hydratedText, lp.body);
     if (j > maxLiveJac) maxLiveJac = j;
   }
   if (maxLiveJac >= 0.30) errs.push(`live_dup(jac=${maxLiveJac.toFixed(3)})`);
 
   let maxSelfJac = 0;
   for (const at of acceptedTexts) {
-    const j = jaccardSimilarity(hydratedText, at);
+    const j = trigramJaccard(hydratedText, at);
     if (j > maxSelfJac) maxSelfJac = j;
   }
   if (maxSelfJac >= 0.28) errs.push(`queue_dup(jac=${maxSelfJac.toFixed(3)})`);
