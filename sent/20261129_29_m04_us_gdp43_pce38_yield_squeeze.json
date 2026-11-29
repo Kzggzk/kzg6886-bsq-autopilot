@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_m04_us_gdp43_pce38_yield_squeeze",
+  "detector": "ag_newsroom_m04_us_gdp43_pce38_yield_squeeze",
+  "archetype": "macro",
+  "category": "美债定价·4.3%增速叠3.8%通胀",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "周三那套美国数据放完假盘面还在反刍：三季度GDP上修到4.3%创三年新高，10月PCE冲上3.8%、核心3.3%。周五美债全线顶起，10年期4.94%、2年期4.72%、30年期5.33%，房贷卡在7.21%\n​\n最别扭的是财政和货币直接顶牛：美债总量破40万亿，2026财年净利息1.1万亿吃掉近19%联邦收入，存量均息3.57%还在往5%重定价。财长贝森特11月22日罕见警告别紧缩过头，可期货已把明年1月续加写进定价\n​\n无风险收益逼近5%，美债和无息资产彻底劈叉。饼子 $BTC 报 60,321，$PAXG 报 3,657，周一盯10Y开关：破5.00%防再杀估值，退回4.85%下才给 $BTC 腾反弹空间",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "16个活跃币波动>=10%",
+      "15个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$PAXG"
+  ],
+  "publish_result": {
+    "id": 393566952326173,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393566952326173?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T18:28:01.824Z",
+  "published_bj": "2026-11-30 02:28:01 BJ"
+}
