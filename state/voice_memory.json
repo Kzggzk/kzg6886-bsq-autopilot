@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-29T10:01:52.524Z",
+  "updated_at": "2026-11-29T10:25:34.535Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 2772,
+  "baseline_median_views": 2748,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.11,
+    "macro_equities": 1.12,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.46,
-    "etf_capital_flow": 1.44,
-    "funding_squeeze": 0.9,
-    "intraday_reversal": 1.25
+    "fng_sentiment": 1.48,
+    "etf_capital_flow": 1.46,
+    "funding_squeeze": 0.88,
+    "intraday_reversal": 1.26
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -31,7 +31,7 @@
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": 1,
     "neg_funding_basis": -5,
-    "ls_crowding_radar": -1,
+    "ls_crowding_radar": -2,
     "crowded_pos_funding_vs_spot": 1,
     "volume_dominance_bstocks": 2,
     "whale_quiet_volume": 1,
@@ -58,7 +58,7 @@
     },
     {
       "id": "393007875675447",
-      "views": 13236,
+      "views": 13241,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },

@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_12_base_tvl_flips_solana",
+  "detector": "ag_12_base_tvl_flips_solana",
+  "archetype": "ranking",
+  "category": "公链洗牌·Base TVL 46亿反超Solana",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "公链真实资金座次刚换位了：DefiLlama 实时 TVL 显示，Base 以 46.01 亿美元正式反超 Solana（45.72 亿），排到以太坊（361.7 亿）之后的全链第二，后面紧跟着 Tron（42.8 亿）和 BSC（42.3 亿）\n​\n注意四家第二梯队全挤在 42–46 亿之间，差距不到 9%，而 Hyperliquid L1 也已经闷声攒到 22.3 亿、把 Arbitrum（11.9 亿）甩开将近一倍\n​\n存量熊市里 TVL 不会说谎：哪条链能在大盘跌 25% 后留住真钱，下轮反弹弹性就在哪。$SOL 守不住链上增量的话，短期相对 $BNB 和 $ETH 的溢价很难自己回来",
+  "ev": {
+    "score": 96,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$SOL",
+    "$BNB",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393448387314187,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393448387314187?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T10:25:35.306Z",
+  "published_bj": "2026-11-29 18:25:35 BJ"
+}
