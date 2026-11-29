@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 7,
+  "posts_since_last_chart": 8,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -16,7 +16,8 @@
     "ag_05_xrp_etf_contrarian_flow": "2026-11-29T07:20:26.039Z",
     "ag_06_stablecoin_usdc_flip_usde": "2026-11-29T07:53:11.621Z",
     "ag_07_us_pmi_stagflation_trap": "2026-11-29T08:26:05.228Z",
-    "ag_08_nvda_retail_crowding_hearing": "2026-11-29T08:49:57.683Z"
+    "ag_08_nvda_retail_crowding_hearing": "2026-11-29T08:49:57.683Z",
+    "ag_09_zec_volume_beats_sol": "2026-11-29T09:13:57.380Z"
   },
   "tickers": {
     "$HYPE": "2026-11-28T04:51:57.208Z",
@@ -34,9 +35,11 @@
     "$PAXG": "2026-11-29T05:50:02.718Z",
     "$XRP": "2026-11-29T07:20:26.039Z",
     "$USDT": "2026-11-29T07:53:11.621Z",
-    "$USDC": "2026-11-29T07:53:11.621Z"
+    "$USDC": "2026-11-29T07:53:11.621Z",
+    "$ZEC": "2026-11-29T09:13:57.380Z",
+    "$SOL": "2026-11-29T09:13:57.380Z"
   },
-  "variant_cursor": 18,
+  "variant_cursor": 19,
   "last_6h_report_slot": "2026-11-29_H12",
   "last_switch": {
     "symbol": "BTCUSDT",

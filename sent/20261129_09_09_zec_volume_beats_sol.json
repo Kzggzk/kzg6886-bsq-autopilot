@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_editorial_09_zec_volume_beats_sol",
+  "detector": "ag_09_zec_volume_beats_sol",
+  "archetype": "trade_tape",
+  "category": "盘口异动·ZEC成交8.33亿反超SOL",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "全网盯着大饼以太发呆，币安合约 24h 成交榜第三名竟然悄悄换成了 $ZEC ：单日干出 8.33 亿美元换手，直接把 $SOL（6.98 亿）压到后面\n​\n结构也很干净：$ZEC 现价 722.2（24h -2.62%，日内 710–746），合约 OI 顶到 3.71 亿美元，但多头账户只有 52.7%、资金费率 +0.0029%，完全没有散户一边倒扎堆的毛病，说明全是高换手真博弈资金在里面打\n​\n这种 8 亿成交额、多空几乎五五开的盘子最容易出大波段。开关划在日内两头：放量站回 746 看主升延续，失守 710 下面多杀多空间一样不小",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$ZEC",
+    "$SOL"
+  ],
+  "publish_result": {
+    "id": 393430783007216,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393430783007216?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T09:13:57.379Z",
+  "published_bj": "2026-11-29 17:13:57 BJ"
+}
