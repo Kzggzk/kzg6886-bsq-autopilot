@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-29T13:38:46.062Z",
+  "updated_at": "2026-11-29T14:03:15.322Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 2744,
+  "baseline_median_views": 2697,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.11,
+    "macro_equities": 1.14,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.34,
-    "etf_capital_flow": 1,
-    "funding_squeeze": 0.88,
-    "intraday_reversal": 1.17
+    "fng_sentiment": 1.27,
+    "etf_capital_flow": 1.02,
+    "funding_squeeze": 0.87,
+    "intraday_reversal": 1.19
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -18,9 +18,9 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": 1,
-    "world_macro_crypto_divergence": 3,
+    "world_macro_crypto_divergence": 4,
     "deribit_options_pain_delta": -3,
-    "fng_extreme_positioning_delta": 2,
+    "fng_extreme_positioning_delta": 1,
     "oi_funding_snapshot_delta": 0,
     "binance_official_event_alpha": 1,
     "world_headline_desk_take": 1,
@@ -51,7 +51,7 @@
     },
     {
       "id": "393007875675447",
-      "views": 13295,
+      "views": 13299,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },

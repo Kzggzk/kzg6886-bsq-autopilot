@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_m02_mstr_msci_nov30_rebalance",
+  "detector": "ag_newsroom_m02_mstr_msci_nov30_rebalance",
+  "archetype": "macro",
+  "category": "财库大考·MSCI剔除MSTR生效夜",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "明晚美股收盘（周二早5点BJ），MSCI把Strategy $MSTR 和日本Metaplanet踢出指数生效。摩根大通测算单这一刀对应28亿美元被动卖盘，同行指数若跟进最高撬动88亿，股价一月已先摔43.8%到81.62\n​\n账本拆开挺扎心：手握85.1万枚饼子（均价75,446）却跌到0.7倍mNAV七折卖股，发股飞轮卡死——上周募1.77亿，1.47亿拿去护STRC优先股，只掏2,960万买457枚。反观 $COIN 收107.04、预测市场年化破2亿，币股彻底分化\n​\n被动盘砍股票，不碰账上现货。开关划死明晚尾盘：$MSTR 扛住80且 $BTC 稳在 59,686（+1.0%）算利空落地，砸穿75防纳指100复审外溢",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 97,
+    "regime": "hot",
+    "drivers": [
+      "16个活跃币波动>=10%",
+      "14个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息4条"
+    ]
+  },
+  "tickers": [
+    "$MSTR",
+    "$COIN",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393501884409533,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393501884409533?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T14:03:16.109Z",
+  "published_bj": "2026-11-29 22:03:16 BJ"
+}
