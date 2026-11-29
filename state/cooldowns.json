@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 1,
+  "posts_since_last_chart": 2,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -20,7 +20,8 @@
     "ag_09_zec_volume_beats_sol": "2026-11-29T09:13:57.380Z",
     "ag_10_sol_78pct_long_trap": "2026-11-29T09:37:45.443Z",
     "ag_11_protocol_rev_polymarket_hype": "2026-11-29T10:01:58.427Z",
-    "ag_12_base_tvl_flips_solana": "2026-11-29T10:25:35.306Z"
+    "ag_12_base_tvl_flips_solana": "2026-11-29T10:25:35.306Z",
+    "ag_13_bulla_falling_knife_trap": "2026-11-29T10:49:20.917Z"
   },
   "tickers": {
     "$HYPE": "2026-11-29T10:01:58.427Z",
@@ -29,12 +30,12 @@
     "$CFG": "2026-11-29T05:35:13.139Z",
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
-    "$BULLA": "2026-11-28T07:22:55.314Z",
+    "$BULLA": "2026-11-29T10:49:20.917Z",
     "$BTC": "2026-11-29T08:26:05.228Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
     "$NVDA": "2026-11-29T08:49:57.683Z",
     "$EVAA": "2026-11-29T03:12:59.861Z",
-    "$MMT": "2026-11-29T05:35:13.139Z",
+    "$MMT": "2026-11-29T10:49:20.917Z",
     "$PAXG": "2026-11-29T05:50:02.718Z",
     "$XRP": "2026-11-29T07:20:26.039Z",
     "$USDT": "2026-11-29T07:53:11.621Z",
@@ -43,7 +44,7 @@
     "$SOL": "2026-11-29T10:25:35.306Z",
     "$BNB": "2026-11-29T10:25:35.306Z"
   },
-  "variant_cursor": 22,
+  "variant_cursor": 23,
   "last_6h_report_slot": "2026-11-29_H18",
   "last_switch": {
     "symbol": "BTCUSDT",
