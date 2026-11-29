@@ -17,15 +17,17 @@
 └────────────────────────────────────────────────┼─────────────────────────────┘
                                                  ▼
 ┌────────────────────────────────────────────────────────────────────────────┐
-│ TIER 2 · GitHub Public Cloud 5.2h 连续接力巡航（关电脑 365 天 0 停机，$0/月）     │
+│ TIER 2 · GitHub Public Cloud 5.2h 自我接力巡航（关电脑 365 天 0 停机，$0/月）    │
 │                                                                            │
-│  1. 每 14–21 分钟自动唤醒（热度自适应 60–90 帖/天，0 PENDING）                    │
-│  2. git pull 拉取最新 queue/*.json（优先发 Antigravity 前沿原创）               │
+│  1. 每 23–34 分钟自动唤醒（40–60 帖/天安全档，触发 PENDING 自动刹车 32m）       │
+│  2. git pull 拉取最新 queue/*.json（第 1 优先级：🧠 Antigravity 前沿原创）     │
 │  3. 毫秒级实时水合 {{PRICE:BTC}} / {{CHG:BTC}} / {{OI:BTC}} / {{FUND:BTC}}    │
 │     / {{LS:BTC}} / {{FNG}} + thesisGuard 价格区间防过期校验                     │
-│  4. 自动渲染定制黑金彭博 PNG 图（chartSpec）→ 币安广场 OpenAPI 实发               │
-│  5. 若 queue/ 耗尽，无缝回退至 24 检测器云端实时雷达（永不断更）                   │
-│  6. 实时回写 Issue #2（带 🧠 Antigravity 原创 / ⚡ 云端雷达 徽章）& 每6h Issue #1  │
+│  4. 若 queue/ 耗尽且配了 GEMINI/ANTHROPIC/OPENAI/OPENROUTER Key：            │
+│     自动切换第 2 优先级 🤖 云端 3-Pass 前沿大模型写作（src/llm_newsroom.mjs）   │
+│  5. 仅当无队列且无 Key（且 STRICT_LLM_ONLY != true）时回退 24 检测器云端雷达    │
+│  6. 每班 5.2h 结束前自动检查 queued 班次并自发接力（actions: write），0 秒无缝  │
+│  7. 实时回写 Issue #2（带引擎徽章+低水位预警）& 每6h Issue #1（含原创率审计）   │
 └────────────────────────────────────────────────────────────────────────────┘
 ```
 
