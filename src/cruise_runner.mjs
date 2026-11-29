@@ -171,4 +171,29 @@ while (Date.now() < DEADLINE_MS - 90 * 1000 && publishedCount < MAX_POSTS) {
   await sleepMs(Math.round(sleepMin * 60000));
 }
 
+function ensureNextShiftQueued() {
+  if (DRY_RUN || !process.env.GH_TOKEN || !process.env.GITHUB_ACTIONS) return;
+  if (process.env.HALT_POSTING === "true" || fs.existsSync(path.join(ROOT, "HALT"))) return;
+  try {
+    const queued = execFileSync(
+      "gh",
+      ["run", "list", "--workflow", "autopublish.yml", "--status", "queued", "--limit", "5", "--json", "databaseId", "--jq", "length"],
+      { cwd: ROOT, encoding: "utf8", env: process.env }
+    ).trim();
+    if (Number(queued || 0) > 0) {
+      console.log(`[CRUISE_RELAY] ${bjNow()} | Next shift already queued (${queued}) -> clean handoff.`);
+      return;
+    }
+    const res = runShell("gh", ["workflow", "run", "autopublish.yml", "-f", `cruise_minutes=${CRUISE_MINUTES}`]);
+    if (res.status === 0) {
+      console.log(`[CRUISE_RELAY] ${bjNow()} | Self-dispatched next ${CRUISE_MINUTES}m shift cleanly.`);
+    } else {
+      console.log(`[CRUISE_RELAY] ${bjNow()} | Self-dispatch skipped/blocked (cron relay remains active).`);
+    }
+  } catch (err) {
+    console.log(`[CRUISE_RELAY] ${bjNow()} | Self-dispatch check skipped (${err.message}); cron relay remains active.`);
+  }
+}
+
 console.log(`[CRUISE_DONE] ${bjNow()} | iterations=${iteration} | published=${publishedCount} | elapsed=${((Date.now() - START_MS) / 60000).toFixed(1)}m`);
+ensureNextShiftQueued();

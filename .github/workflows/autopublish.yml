@@ -23,6 +23,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: kzg6886-bsq-cruise
