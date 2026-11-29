@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_19_shib_283b_outflow_divergence",
+  "detector": "ag_19_shib_283b_outflow_divergence",
+  "archetype": "trade_tape",
+  "category": "链上祛魅·2830亿SHIB提币却仍收跌",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "CryptoQuant 刚报出单日超 2,830 亿枚 SHIB 从中心化交易所提走，按老剧本这该算大户吸筹利好，结果价格照样收红转绿微跌，跟昨天全网 50 个主流币 44 个收跌的大环境一模一样\n​\n顺手瞄一眼隔壁高流动性 Meme 龙头 $1000PEPE ：现价 0.00334（24h -3.6%，成交 1.76 亿美元），资金费率已经压成 -0.0599%，说明市场对纯情绪盘的定价极其冷淡\n​\n弱市里别迷信“交易所大额提币 = 马上起飞”，大概率只是冷钱包归集或做市商换仓。Meme 板块的真正开关永远只有一条：饼子 $BTC 自己站稳 6 万且成交额放大，大盘没水，提再多币也拉不动",
+  "ev": {
+    "score": 97,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393489825907689,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393489825907689?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T13:14:12.133Z",
+  "published_bj": "2026-11-29 21:14:12 BJ"
+}
