@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_08_nvda_retail_crowding_hearing",
+  "detector": "ag_08_nvda_retail_crowding_hearing",
+  "archetype": "macro",
+  "category": "跨市场·NVDA散户88%多头撞上听证会",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "下周一 12 月 1 日众议院闭门谈话、周三 12 月 3 日参议院听证会就在眼前，但币安永续上的 $NVDA 散户已经提前把方向押死了\n​\n实时数据摆这儿：$NVDA 永续现报 149.27（24h 成交 2.64 亿、OI 高达 3.47 亿美元），多头账户占比挤到离谱的 88.7%，可 1h 主动买卖比只有 0.61、资金费率 0.0000%——散户在挂限价单抄底，大单在用市价往外砸\n​\n上周五美股大反弹时芯片里 Sandisk 涨 13.5%、$NVDA 只涨 0.8%，说明华尔街大钱在等下周听证会落地。开关不变：作证无新料折价收敛，有新料 146.33 下方根本兜不住，88.7% 多头拥挤区我先躲开",
+  "ev": {
+    "score": 97,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息2条"
+    ]
+  },
+  "tickers": [
+    "$NVDA"
+  ],
+  "publish_result": {
+    "id": 393424885986251,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393424885986251?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T08:49:57.682Z",
+  "published_bj": "2026-11-29 16:49:57 BJ"
+}
