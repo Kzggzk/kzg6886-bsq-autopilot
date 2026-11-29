@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_m03_boj_ueda_yen160_carry_trap",
+  "detector": "ag_newsroom_m03_boj_ueda_yen160_carry_trap",
+  "archetype": "macro",
+  "category": "亚洲周一·植田讲话撞上160红线",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "亚洲周一第一颗雷明早9:05落地：日央行行长植田和男发声，美元兑日元顶在159.52，离160干预红线只差半步。日本利率已加到1.25%，12月18日再加至1.50%定价八成，落地就是37年头一回年内三连加\n​\n这事有意思了，10年日债爬到2.66%，日元却趴160门口跟债息彻底劈叉。账本拉平就懂：美联储同步加息把美日利差锁死在262.5bp，东京通胀偏软，套息资金两边干瞪眼，波动越压越扁越易出插针\n​\n高贝塔最怕日元半夜突袭，饼子 $BTC 报 59,881，$SOL 报 71.94（+1.9%）。明早盯开关：植田放鹰带汇率跌破158防套息平仓砸穿 $SOL 67支撑，口风偏软稳159.5上抛压暂缓",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 97,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "14个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息4条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$SOL"
+  ],
+  "publish_result": {
+    "id": 393534185079034,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393534185079034?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T16:14:42.006Z",
+  "published_bj": "2026-11-30 00:14:42 BJ"
+}
