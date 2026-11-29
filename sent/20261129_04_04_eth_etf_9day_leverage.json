@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_04_eth_etf_9day_leverage",
+  "detector": "ag_04_eth_etf_9day_leverage",
+  "archetype": "trade_tape",
+  "category": "以太体检·9连流出遇上40亿高OI",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "以太这边比大饼更憋屈：美国现货 $ETH ETF 周五再出 6,927 万美元，直接走出 9 连流出，贝莱德 ETHA 一家占 83%（5,727 万），全市场总净值缩到 87 亿美元\n​\n可翻一眼币安合约盘口，资金杠杆压根没服软：$ETH 现价 1,645 美元，合约 OI 却顶在 40 亿美元（相当于 $BTC 59.15 亿体量的 68%），多头账户占 73.0%、费率还是正的 +0.0084%\n​\nETF 连续失血遇上这么重的单位市值杠杆，一有风吹草动以太永远跌得比饼子脆。开关划死在日内区间 1,633–1,661：没看到费率转负洗干净之前，左侧接飞刀盈亏比不划算",
+  "ev": {
+    "score": 99,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 83,
+    "regime": "hot",
+    "drivers": [
+      "15个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$ETH",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393396848798724,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393396848798724?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T06:55:52.652Z",
+  "published_bj": "2026-11-29 14:55:52 BJ"
+}
