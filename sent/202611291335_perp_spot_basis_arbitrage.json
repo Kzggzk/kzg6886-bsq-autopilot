@@ -1,0 +1,42 @@
+{
+  "source": "auto_perp_spot_basis_arbitrage",
+  "detector": "perp_spot_basis_arbitrage",
+  "archetype": "trade_tape",
+  "category": "期现基差劈叉·贴水升水套利",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安期现基差榜刷出明显错价：$MMT 永续报 0.1317、现货报 0.1338，期现贴水直接拉开到 -1.59%\n​\n同期 24h 合约换手 1.23 亿美元、资金费率 -0.7066%；排在旁边的 $CFG 基差也挂在 -1.42%（24h -7.4%），合约盘和现货盘明显各玩各的\n​\n深贴水说明合约空头砸得比现货狠，往往卡着逼空反抽赔率——开关盯紧 $MMT 基差收敛前别逆着现货盘硬扛，低点锚定 0.1225",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 3,
+  "market_heat": {
+    "score": 84,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11"
+    ]
+  },
+  "tickers": [
+    "$MMT",
+    "$CFG"
+  ],
+  "publish_result": {
+    "id": 393377026156959,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393377026156959?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T05:35:13.138Z",
+  "published_bj": "2026-11-29 13:35:13 BJ"
+}
