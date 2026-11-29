@@ -1,0 +1,47 @@
+{
+  "source": "antigravity_newsroom_m01_dec_week1_macro_calendar",
+  "detector": "ag_newsroom_m01_dec_week1_macro_calendar",
+  "archetype": "macro",
+  "category": "宏观日程·静默期碰上五连数据闸",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261129/b6c4d1205aec4240b991e765c307908a.png"
+  ],
+  "published_text": "刚过完下周日历，美联储11月28日进静默期、闭麦到12月10日。期货把12月9日加息25bp打到95.8%以上，主席沃什淡化前瞻指引，理事沃勒早前还把50bp摆上桌\n​\n官员全闭嘴，下周全靠五连硬数据拍板：周二23点ISM制造业和JOLTS，周三21:15小非农ADP，周四23点ISM服务业，周五21:30压轴11月非农，预期9万、前值16.5万，失业率看4.1%\n​\n美股商品黑五先弹了，加密还在原地劈叉：饼子 $BTC 报 59,876（+1.0%），全网OI 59.43亿美元，$ETH 守 1,656 磨底。先不赌方向，开关盯周五非农：低于7万卸掉50bp尾险看 $BTC 摸61,500，超13万防58,500砸穿",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "15个活跃币波动>=10%",
+      "17个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息4条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393518098692173,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393518098692173?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T15:09:14.678Z",
+  "published_bj": "2026-11-29 23:09:14 BJ"
+}

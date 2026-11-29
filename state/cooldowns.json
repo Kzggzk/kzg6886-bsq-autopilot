@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 6,
+  "posts_since_last_chart": 0,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -30,17 +30,18 @@
     "ag_19_shib_283b_outflow_divergence": "2026-11-29T13:14:12.134Z",
     "ag_20_adoption_rate_latvia_vs_retail": "2026-11-29T13:38:46.740Z",
     "ag_newsroom_m02_mstr_msci_nov30_rebalance": "2026-11-29T14:03:16.110Z",
-    "ag_newsroom_f02_bitmine_5pct_eth_treasury_staking": "2026-11-29T14:36:03.570Z"
+    "ag_newsroom_f02_bitmine_5pct_eth_treasury_staking": "2026-11-29T14:36:03.570Z",
+    "ag_newsroom_m01_dec_week1_macro_calendar": "2026-11-29T15:09:14.679Z"
   },
   "tickers": {
     "$HYPE": "2026-11-29T10:01:58.427Z",
     "$TRX": "2026-11-28T04:51:57.208Z",
-    "$ETH": "2026-11-29T14:36:03.570Z",
+    "$ETH": "2026-11-29T15:09:14.679Z",
     "$CFG": "2026-11-29T05:35:13.139Z",
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-29T10:49:20.917Z",
-    "$BTC": "2026-11-29T14:36:03.570Z",
+    "$BTC": "2026-11-29T15:09:14.679Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
     "$NVDA": "2026-11-29T12:02:06.692Z",
     "$EVAA": "2026-11-29T03:12:59.861Z",
@@ -57,7 +58,7 @@
     "$MSTR": "2026-11-29T14:03:16.110Z",
     "$COIN": "2026-11-29T14:03:16.110Z"
   },
-  "variant_cursor": 32,
+  "variant_cursor": 33,
   "last_6h_report_slot": "2026-11-29_H18",
   "last_switch": {
     "symbol": "BTCUSDT",
