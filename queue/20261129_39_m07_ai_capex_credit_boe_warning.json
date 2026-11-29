@@ -1,0 +1,20 @@
+{
+  "source": "antigravity_newsroom_m07_ai_capex_credit_boe_warning",
+  "detector": "ag_newsroom_m07_ai_capex_credit_boe_warning",
+  "archetype": "macro",
+  "category": "信用警报·AI烧钱换挡与英央行点名",
+  "primaryTicker": "$BTC",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "科技股周五弹得挺凶，可11月25–26日两条机构警报没几个人细看：三季度超大云厂AI资本开支冲到2,090亿美元，关键变化在钱源——以前靠自有现金流硬扛，现在越发转向发债和私募信贷\n​\n紧接着26日英央行金融稳定报告点名泼冷水：AI融资正把公募债、私募信贷和科技股死死捆在一起，一处裂纹就跨市场传导，连AI智能体失控都列进系统风险。美债10Y顶4.94%，科技发债等于和主权债抢同一池子钱\n​\n难怪科技一去杠杆币圈就失血，股票反弹和信用收紧彻底劈叉。$BTC 报 {{PRICE:BTC}}，$ETH 报 {{PRICE:ETH}}（OI {{OI:ETH}}），$SOL 偏弱。下周盯高收益利差开关：利差收窄看 $ETH 站回1,720，走阔我先不接刀",
+  "thesisGuard": {
+    "symbol": "ETH",
+    "minPrice": 1400,
+    "maxPrice": 1950
+  },
+  "sources": [
+    "https://techinsights.com/behind-the-headlines/2026-11-25",
+    "https://www.resultsense.com/news/2026-11-27-boe-fsr-ai-financing-frontier-agents/",
+    "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+    "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/global-economics-intelligence"
+  ]
+}

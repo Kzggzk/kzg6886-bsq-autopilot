@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_f06_fidelity_flnk_etf_vs_link_outflows",
+  "detector": "ag_newsroom_f06_fidelity_flnk_etf_vs_link_outflows",
+  "archetype": "macro",
+  "category": "富达报FLNK·LINK资金现实",
+  "primaryTicker": "$LINK",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "富达11月25日向SEC递交现货Chainlink ETF（拟代码FLNK、登纳斯达克）S-1申请，抢着把山寨货架从大饼以太索拉纳往预言机铺开，成为全美第三家盯上 $LINK 现货基金的大机构\n​\n把现存两只美国现货LINK基金账本拉平对比，现实比公告冷得多：灰度GLNK约1.12亿、Bitwise CLNK约4,200万，合计1.54–1.59亿、较9月高点缩水36%，11月净流出约150万恐走上市首月失血；且富达S-1明写不做质押，买ETF等于白丢质押收益\n​\n货架铺通和真钱进场各说各话：$LINK 报 {{PRICE:LINK}}（{{CHG:LINK}}），开关很干脆——放量站稳9.72阻力带才算重新计价，跌破8.30脉冲失效",
+  "sources": [
+    "https://cryptonews.com/news/fidelity-chainlink-etf-flnk-third-link-fund/",
+    "https://beincrypto.com/fidelity-chainlink-etf-filing-outflows/",
+    "https://mlq.ai/news/fidelity-files-to-launch-a-spot-chainlink-etf-on-nasdaq/"
+  ]
+}

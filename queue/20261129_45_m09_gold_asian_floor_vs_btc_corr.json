@@ -1,0 +1,20 @@
+{
+  "source": "antigravity_newsroom_m09_gold_asian_floor_vs_btc_corr",
+  "detector": "ag_newsroom_m09_gold_asian_floor_vs_btc_corr",
+  "archetype": "macro",
+  "category": "避险劈叉·黄金0.56相关性与东亚抢金",
+  "primaryTicker": "$PAXG",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "黄金11月从4,031上方杀穿3,500创15个月新低，周五抽回3,644现货、期金3,668.5，白银 $XAG 弹至 {{PRICE:XAG}}。谁在接盘？路透拆得很明白：印度买盘重启，中国10月经港净进口刷4月新高，溢价托出了底\n​\n跨市相关性对照更扎眼：饼子与黄金90日相关性刚冲上0.56历史新高，可近一月金价只撤约9%，大饼先摔超23%、周线七连阴，Galaxy把58,525划成生死线——加息周期里大钱先认实物锚\n​\n链上金 $PAXG 报 {{PRICE:PAXG}}，$BTC 报 {{PRICE:BTC}}（{{CHG:BTC}}）。3,750–3,800是金价抛压带，盯共振开关：$PAXG 站稳3,750有望拖起 $BTC ，跌回3,580下防再测58,525",
+  "thesisGuard": {
+    "symbol": "PAXG",
+    "minPrice": 3350,
+    "maxPrice": 3950
+  },
+  "sources": [
+    "https://www.mining.com/web/gold-demand-revives-in-india-china-as-price-slide-sparks-bargain-buying/",
+    "https://www.canadianminingreport.com/blog/gold-prices-rise-above-3-660-despite-fed-rate-hike-fears-is-investor-confidence-returning",
+    "https://pluang.com/en/news-feed/bitcoin-btc-korelasi-tertinggi-dengan-emas-2026",
+    "https://www.ndtvprofit.com/markets/gold-silver-prices-today-live-updates-22k-24k-mumbai-delhi-chennai-bengaluru-hyderabad-12383256"
+  ]
+}

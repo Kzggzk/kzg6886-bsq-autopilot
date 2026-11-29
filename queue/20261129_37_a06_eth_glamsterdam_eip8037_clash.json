@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_a06_eth_glamsterdam_eip8037_clash",
+  "detector": "ag_newsroom_a06_eth_glamsterdam_eip8037_clash",
+  "archetype": "macro",
+  "category": "协议升级·以太坊分叉路线博弈",
+  "primaryTicker": "$ETH",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "以太坊核心开发者把Glamsterdam升级的Hoodi测试网定在12月15日，比原计划拖了七周，围绕EIP-8037的内部分化彻底摆上台面，V神昨天11月28日直接喊停：别急着强推\n​\n吵架焦点很硬核：Glamsterdam主打ePBS和区块级并行提速，可EIP-8037抬高状态存储Gas，测试显示可能让存量9,000万合约里1万到1.5万个因Gas不足瘫痪；Ethlabs力挺原样上线，V神承认抱怨合理且拒绝留中心化后门，主网预期又拉长\n​\n$ETH 报 {{PRICE:ETH}}（{{CHG:ETH}}），OI {{OI:ETH}}、多头 {{LS:ETH}}，期权高波正给变数定价：开关盯12月15日激活，守1,600且放量破1,750前先当震荡",
+  "sources": [
+    "https://pro.edgex.exchange/news/article/ethereum-glamsterdam-hoodi-testnet-dec-15",
+    "https://www.rootdata.com/news/847888",
+    "https://www.kucoin.com/news/flash/ethlabs-supports-ethereum-s-glamsterdam-upgrade-despite-compatibility-concerns"
+  ]
+}

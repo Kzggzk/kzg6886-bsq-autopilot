@@ -1,0 +1,20 @@
+{
+  "source": "antigravity_newsroom_m02_mstr_msci_nov30_rebalance",
+  "detector": "ag_newsroom_m02_mstr_msci_nov30_rebalance",
+  "archetype": "macro",
+  "category": "财库大考·MSCI剔除MSTR生效夜",
+  "primaryTicker": "$MSTR",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "明晚美股收盘（周二早5点BJ），MSCI把Strategy $MSTR 和日本Metaplanet踢出指数生效。摩根大通测算单这一刀对应28亿美元被动卖盘，同行指数若跟进最高撬动88亿，股价一月已先摔43.8%到81.62\n​\n账本拆开挺扎心：手握85.1万枚饼子（均价75,446）却跌到0.7倍mNAV七折卖股，发股飞轮卡死——上周募1.77亿，1.47亿拿去护STRC优先股，只掏2,960万买457枚。反观 $COIN 收107.04、预测市场年化破2亿，币股彻底分化\n​\n被动盘砍股票，不碰账上现货。开关划死明晚尾盘：$MSTR 扛住80且 $BTC 稳在 {{PRICE:BTC}}（{{CHG:BTC}}）算利空落地，砸穿75防纳指100复审外溢",
+  "thesisGuard": {
+    "symbol": "BTC",
+    "minPrice": 52000,
+    "maxPrice": 68000
+  },
+  "sources": [
+    "https://www.kucoin.com/blog/msci-removes-strategy-mstr-index-sell-off-risk",
+    "https://financefeeds.com/msci-to-remove-strategy-and-metaplanet-from-indexes-as-potential-mstr-outflows-reach-8-8-billion/",
+    "https://www.bitkub.com/en/blog/strategy-stock-value-drops-below-its-bitcoin-stash-BPLFM6JAneyQLqeNTXbmjH",
+    "https://investor.coinbase.com/news/news-details/2026/Coinbase-Q3-2026-Earnings-Show-All-time-high-Coinbase-One-Subscribers-and-Prediction-Markets-Surpassing-200-Million-in-Annualized-Revenue/default.aspx"
+  ]
+}

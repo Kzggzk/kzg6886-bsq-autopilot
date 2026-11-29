@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_a08_wlfi_eth_dump_usd1_stress",
+  "detector": "ag_newsroom_a08_wlfi_eth_dump_usd1_stress",
+  "archetype": "trade_tape",
+  "category": "危机拆解·WLFI割肉ETH降清算线",
+  "primaryTicker": "$WLFI",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "World Liberty Financial昨天断臂去杠杆：链上割肉卖出12,121枚 $ETH （均价1,655、较3,244成本实亏1,926万美元），回笼2,000万还Dolomite债，把 $WLFI 抵押清算价砍掉七成至0.00631，抢在12月10日听证会前排雷\n​\n官方坚称没卖治理币、USD1独立托管富达，可盘口早用脚投票劈叉：$WLFI 报 {{PRICE:WLFI}}（{{CHG:WLFI}}），币安合约换手 {{VOL:WLFI}} 却只剩 {{OI:WLFI}} 持仓，近17倍换手全是踩踏，费率压到 {{FUND:WLFI}}（Hyperliquid -0.18%）\n​\n下调清算线只换时间、变不出接盘的人：开关盯0.0155前低承接，深负费率别追空，10日听证前我先不赌反转",
+  "sources": [
+    "https://finance.biggo.com/news/2ecf3a8b-38f5-4dbc-a8de-4e9a226b8acd",
+    "https://news.bitcoin.com/crypto-news/world-liberty-financial-sells-12121-eth-19-million-loss/"
+  ]
+}

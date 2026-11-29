@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_f02_bitmine_5pct_eth_treasury_staking",
+  "detector": "ag_newsroom_f02_bitmine_5pct_eth_treasury_staking",
+  "archetype": "macro",
+  "category": "ETH财库·锁仓逼近5%",
+  "primaryTicker": "$ETH",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "比特币财库股正被MSCI剔除按着摩擦，以太这边却有人周周硬买：Tom Lee坐镇的Bitmine（BMNR）11月23日披露财库总资产111亿，已囤到6,085,564枚 $ETH ，占1.222亿总供应4.98%，离5%红线就差一步\n​\n拆开明细，打法跟纯囤币财库彻底分化：去年6月底起周周加仓、上周又买7,819枚；其中5,227,037枚（86%）锁进自建MAVAN质押，按2.74%年化满仓一年跑出2.45–2.86亿美元现金流，账上还有3.84亿现金垫底\n​\n价格腿和锁仓腿劈成两半：$ETH 报 {{PRICE:ETH}}（{{CHG:ETH}}），开关盯1,600支撑与对 $BTC 汇率止跌，站稳前我先不凭信仰接刀",
+  "sources": [
+    "https://www.securities.io/bitmine-nears-5-eth-supply-goal-with-11-1-billion-treasury/",
+    "https://www.strategicethreserve.xyz/"
+  ]
+}

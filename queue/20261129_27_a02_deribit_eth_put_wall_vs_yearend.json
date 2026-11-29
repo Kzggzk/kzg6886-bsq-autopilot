@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_a02_deribit_eth_put_wall_vs_yearend",
+  "detector": "ag_newsroom_a02_deribit_eth_put_wall_vs_yearend",
+  "archetype": "trade_tape",
+  "category": "以太期权·短空长多劈叉",
+  "primaryTicker": "$ETH",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "Deribit以太期权盘口更焦躁：$ETH 的DVOL飙到66.5，比 $BTC 的54.7高出近12个点，全所165万枚ETH持仓正上演极端短空长多劈叉\n​\n12月4日周度Put/Call冲上1.39，单1,600看跌就压了39,176枚ETH，紧贴现价 {{PRICE:ETH}} 筑起Gamma墙，1,500 Put隐波高达81.1%；反观年末12月25日（72万枚、痛点2,200），3,200上还悬着64,592枚深套老多单，新钱把明年1月29日Put/Call顶到1.66\n​\n别拿年末2,200痛点当护身符，我先不赌反弹，开关死盯1,600：跌穿触发做市商砸盘，守稳并放量收复1,800才解除警报",
+  "sources": [
+    "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option",
+    "https://castlelabs.io/research/bitcoin-options"
+  ]
+}

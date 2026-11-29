@@ -1,0 +1,122 @@
+{
+  "source": "antigravity_newsroom_f08_stablecoin_20b_eth_exodus_sky_pyusd",
+  "detector": "ag_newsroom_f08_stablecoin_20b_eth_exodus_sky_pyusd",
+  "archetype": "ranking",
+  "category": "稳定币大撤退·以太坊占九成",
+  "primaryTicker": "$ETH",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "拉了一遍美元稳定币水库，11月正走出2022年5月来最陡单月抽血：DefiLlama总市值滑到2,826.7亿美元，30天净减154.8亿、年内蒸发207亿，比5月3,129亿峰值撤走300亿活水\n​\n拆公链更刺眼：约90%撤离全砸在 $ETH 主网（1,272亿），$TRX 链稳在926亿仅微降1.3%，双链彻底分化；中腰部集体挨刀，韩国Upbit和Bithumb刚给Sky USDS挂警示，PayPal的PYUSD缩24.8%、USDG掉16.4%、DAI单周再抽8.3亿\n​\n火药库回流传统银行，开关盯总盘守2,800亿且 $USDT 止住净赎回，重新蓄水前 $ETH （{{PRICE:ETH}}）对 $TRX （{{PRICE:TRX}}）难改弱势",
+  "chartSpec": {
+    "type": "stablecoin_flow",
+    "title": "美元稳定币年内蒸发 $207 亿：2022 年来最陡单月失血",
+    "subtitle": "DefiLlama 实时 30 日涨跌幅 (%) · 约 90% 撤离集中在以太坊，Sky/PYUSD 领跌 · 2026-11-29 BJ",
+    "kpis": [
+      {
+        "label": "美元稳定币总盘子",
+        "value": "$282.67B",
+        "sub": "较5月峰值少$30B · 30日净出-$15.48B",
+        "accent": "red"
+      },
+      {
+        "label": "公链失血大劈叉",
+        "value": "ETH 占 ~90%",
+        "sub": "以太坊 $127.2B 承压 · Tron 仅微降 1.3%",
+        "accent": "gold"
+      },
+      {
+        "label": "中腰部赎回重灾区",
+        "value": "USDS -52.0%",
+        "sub": "PYUSD -24.8% · DAI 7日单周 -$0.83B",
+        "accent": "red"
+      }
+    ],
+    "rows": [
+      {
+        "symbol": "OUSD",
+        "label": "OUSD (Open)",
+        "pct": 14.2,
+        "net30": "+$0.13B",
+        "mcap": "$1.01B",
+        "net7": "7日 +$0.03B"
+      },
+      {
+        "symbol": "rwaUSDi",
+        "label": "rwaUSDi (RWA)",
+        "pct": 8.4,
+        "net30": "+$0.04B",
+        "mcap": "$0.53B",
+        "net7": "7日 -$0.05B"
+      },
+      {
+        "symbol": "USDD",
+        "label": "USDD (Tron)",
+        "pct": 1.5,
+        "net30": "+$0.02B",
+        "mcap": "$1.49B",
+        "net7": "7日 +$0.04B"
+      },
+      {
+        "symbol": "USDC",
+        "label": "USDC (Circle)",
+        "pct": -2.7,
+        "net30": "-$1.96B",
+        "mcap": "$69.52B",
+        "net7": "7日 +$0.79B"
+      },
+      {
+        "symbol": "USDT",
+        "label": "USDT (Tether)",
+        "pct": -3.8,
+        "net30": "-$6.82B",
+        "mcap": "$173.52B",
+        "net7": "7日 -$1.15B"
+      },
+      {
+        "symbol": "USDf",
+        "label": "USDf (Falcon)",
+        "pct": -10,
+        "net30": "-$0.17B",
+        "mcap": "$1.55B",
+        "net7": "7日 +$0.00B"
+      },
+      {
+        "symbol": "USDG",
+        "label": "USDG (Global)",
+        "pct": -16.4,
+        "net30": "-$0.50B",
+        "mcap": "$2.57B",
+        "net7": "7日 -$0.03B"
+      },
+      {
+        "symbol": "DAI",
+        "label": "DAI (Maker)",
+        "pct": -22.1,
+        "net30": "-$1.06B",
+        "mcap": "$3.71B",
+        "net7": "7日 -$0.83B"
+      },
+      {
+        "symbol": "PYUSD",
+        "label": "PYUSD (PayPal)",
+        "pct": -24.8,
+        "net30": "-$0.75B",
+        "mcap": "$2.29B",
+        "net7": "7日 -$0.04B"
+      },
+      {
+        "symbol": "USDS",
+        "label": "USDS (Sky)",
+        "pct": -52,
+        "net30": "-$3.39B",
+        "mcap": "$3.12B",
+        "net7": "7日 +$0.01B"
+      }
+    ],
+    "footer": "数据源：DefiLlama Stablecoins 实时追踪 + CryptoBriefing 统计 (2026-11-29 BJ)"
+  },
+  "sources": [
+    "https://cryptobriefing.com/us-dollar-stablecoin-supply-falls-2026/",
+    "https://cryptobriefing.com/upbit-bithumb-flag-sky-usds-caution/",
+    "https://stablecoins.llama.fi/stablecoins?includePrices=true"
+  ]
+}

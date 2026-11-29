@@ -1,0 +1,106 @@
+{
+  "source": "antigravity_newsroom_m06_global_cb_quad_hike_december",
+  "detector": "ag_newsroom_m06_global_cb_quad_hike_december",
+  "archetype": "macro",
+  "category": "央行围城·欧美英日12月集体转鹰",
+  "primaryTicker": "$BTC",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "盯盘别只盯着美联储一家，12月真正要命的是美欧英日四家央行凑一块抽水：9日美联储九成半定价加25bp，17日欧英同日议息，18日日央行八成概率加到1.50%，加央行和印尼前脚刚加完\n​\n周二18点先验欧洲温度计：欧元区11月CPI预期4.0%、核心2.6%，欧央行纪要与西姆库斯全把12月加息当基准；英央行11月加到4.00%后又预警明年破5%，发达国长端债息全钉高位\n​\n拉平近30天跨资产对比很直白：美元走强、饼子 $BTC 摔超23%、$ETH 跌近27%，现报 {{PRICE:BTC}}（{{CHG:BTC}}）与 {{PRICE:ETH}}。周二欧元区CPI是头道开关：破4.0%防 $PAXG 与加密共振跌破支撑，低于3.8%才给欧盘松绑",
+  "chartSpec": {
+    "type": "macro_delta",
+    "title": "G4 央行12月紧缩围城：近30日全球资产重估对比",
+    "subtitle": "欧美英日集体偏鹰 · 近1月跨资产涨跌幅分化 · 2026-11-29 BJ",
+    "kpis": [
+      {
+        "label": "12月四大议息日",
+        "value": "12/9·17·18",
+        "sub": "美联储95.8% · 日央行80% · 欧英偏鹰",
+        "accent": "red"
+      },
+      {
+        "label": "欧洲通胀警报",
+        "value": "欧4.0% / 英5.0%",
+        "sub": "周二欧元区CPI预期4% · 英央行看明年5%",
+        "accent": "gold"
+      },
+      {
+        "label": "发达国10Y债息",
+        "value": "美4.94% / 英5.1%",
+        "sub": "日债2.66% · 全球流动性水位收紧",
+        "accent": "blue"
+      }
+    ],
+    "rows": [
+      {
+        "label": "美元指数 DXY",
+        "pct": 1.96,
+        "price": "104.04",
+        "note": "近30日走强压制风险资产",
+        "group": "macro"
+      },
+      {
+        "label": "美元/日元",
+        "pct": 1.26,
+        "price": "159.52",
+        "note": "贴近160红线等植田表态",
+        "group": "macro"
+      },
+      {
+        "label": "欧元/美元",
+        "pct": -2.1,
+        "price": "1.0939",
+        "note": "周二18点欧元区CPI定调",
+        "group": "macro"
+      },
+      {
+        "label": "标普500",
+        "pct": -5.77,
+        "price": "7,297",
+        "note": "高利率估值锚压顶",
+        "group": "macro"
+      },
+      {
+        "label": "COMEX 黄金",
+        "pct": -9,
+        "price": "$3,669",
+        "note": "实际利率抬升压制金价",
+        "group": "macro"
+      },
+      {
+        "label": "纳斯达克综合",
+        "pct": -9.12,
+        "price": "24,130",
+        "note": "AI信用重估叠加加息",
+        "group": "macro"
+      },
+      {
+        "label": "$BNB 平台锚",
+        "pct": -21.02,
+        "price": "$551",
+        "note": "主流币近1月相对抗跌",
+        "group": "crypto"
+      },
+      {
+        "label": "$BTC 饼子",
+        "pct": -23.67,
+        "price": "$59,359",
+        "note": "11月ETF流出57.8亿",
+        "group": "crypto"
+      },
+      {
+        "label": "$ETH 以太",
+        "pct": -26.88,
+        "price": "$1,644",
+        "note": "对全球紧缩弹性最大",
+        "group": "crypto"
+      }
+    ],
+    "footer": "注：柱状图为近30日涨跌幅 · 来源：Yahoo Finance / CME / ECB / BoE · 2026-11-29 BJ"
+  },
+  "sources": [
+    "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings",
+    "https://research.danskebank.com/link/WeeklyFocus271126/$file/Weekly%20Focus_271126.pdf",
+    "https://www.theguardian.com/business/2026/nov/25/uk-food-inflation-sharp-rise-next-year-mounting-cost-pressures-bank-of-england",
+    "https://spolton.mortgage/bank-of-england-rate-rise-what-it-means-for-your-mortgage/"
+  ]
+}

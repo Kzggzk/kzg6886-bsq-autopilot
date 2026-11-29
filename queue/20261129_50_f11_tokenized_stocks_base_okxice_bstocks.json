@@ -1,0 +1,15 @@
+{
+  "source": "antigravity_newsroom_f11_tokenized_stocks_base_okxice_bstocks",
+  "detector": "ag_newsroom_f11_tokenized_stocks_base_okxice_bstocks",
+  "archetype": "ranking",
+  "category": "美股上链混战·周末定价大考",
+  "primaryTicker": "$BNB",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "本周美股上链打成三巨头肉搏：Coinbase在Base链的250只代币股30日DEX成交冲到44亿（市占34%）；币安25日把含贝莱德ETF代币IBITB等5只bStocks纳进全仓保证金；纽交所母公司ICE联手OKX的美国盘OKXICE也正式开市\n​\n偏偏Anthropic（813亿IPO）首个周末实测泼了盆冷水：虽刷出24亿IPO前永续成交，休市期链上代币和合约只提前反映周一开盘约一半涨跌幅、跨所劈叉0.6%，死穴就在周末没法实时申赎\n​\n代币美股已成抢保证金池的真战场，给 $BNB 与 $ETH 生态沉淀留存：$BNB 报 {{PRICE:BNB}}、$ETH 报 {{PRICE:ETH}}，开关盯540支撑与bStocks放量",
+  "sources": [
+    "https://cryptobriefing.com/coinbase-tokenized-stocks-base-dex-volume/",
+    "https://primexbt.com/news/binance-lists-blackrock-bitcoin-etf-token-ibitb-and-accepts-it-as-collateral/",
+    "https://www.crowdfundinsider.com/2026/11/325045-okxice-records-early-trading-in-tokenized-stocks-as-securitize-ceo-notes-real-volume-on-regulated-u-s-venue/",
+    "https://cryptobriefing.com/anthropic-shares-first-weekend-24-7-trading/"
+  ]
+}

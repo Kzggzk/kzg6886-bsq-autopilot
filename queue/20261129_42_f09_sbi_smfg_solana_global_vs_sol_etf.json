@@ -1,0 +1,15 @@
+{
+  "source": "antigravity_newsroom_f09_sbi_smfg_solana_global_vs_sol_etf",
+  "detector": "ag_newsroom_f09_sbi_smfg_solana_global_vs_sol_etf",
+  "archetype": "macro",
+  "category": "日本大行上链·SOL资金劈叉",
+  "primaryTicker": "$SOL",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "日本金融巨头干脆扔掉联盟链、直接搬上公链：11月25日SBI控股联手三井住友SMFG与Solana基金会，把跑了七年Corda的合资公司更名SBI Solana Global投入运营，两家母体合计管着超2.3万亿美元资产、坐拥8,000万客户\n​\n三方公报直接押四条硬管道：AI代理微支付稳定币结算、债基代币化、商品确权与链上资管。可华尔街资金腿各说各话——即便中旬短暂止住六周连出，11月美股现货 $SOL ETF仍净流出5,775万，27日再出90万\n​\n大行搭台、二级盘还没认账：$SOL 报 {{PRICE:SOL}}（{{CHG:SOL}}）贴在四个月低位晃悠，开关盯放量站稳75–78.5阻力且ETF连续回流，破65止损",
+  "sources": [
+    "https://genfinity.io/2026/11/25/sbi-solana-global-begins-operations-japan-onchain-finance/",
+    "https://www.smfg.co.jp/news_e/pdf/e20261125_01.pdf",
+    "https://www.tradingnews.com/news/solana-climbs-3-1-to-71-18-as-sbi-solana-global-goes-live-78-50-usd-back-in-reach",
+    "https://farside.co.uk/sol/"
+  ]
+}

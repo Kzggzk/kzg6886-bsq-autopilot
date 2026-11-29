@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_a11_bnb_new_l1_and_tradfi_stack",
+  "detector": "ag_newsroom_a11_bnb_new_l1_and_tradfi_stack",
+  "archetype": "macro",
+  "category": "生态扩张·BNB新L1白皮书与港股永续",
+  "primaryTicker": "$BNB",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "恐贪 {{FNG}} 冰点行情里，$BNB 稳守 {{PRICE:BNB}}（{{CHG:BNB}}）抗跌得像块铁板，跟主流跌超两成彻底分化——背后是生态连甩明牌：11月26日BNB Chain发第二条L1轻白皮书，币安同期拉宽美港股衍生品货架\n​\n新L1直奔高频做市与AI Agent，瞄准200ms出块、20ms预确认和10万TPS，2027年Q1开测——最让持币人踏实的是不发新币，$BNB 仍是唯一Gas与质押资产；平台端23日上Anthropic期权，27日再推小米和港股永续留存场内资金\n​\n10万TPS还在Devnet，别拿路线图追高，眼下托底靠零稀释加资金留存：OI {{OI:BNB}}、费率 {{FUND:BNB}}，开关盯535防守与575突破",
+  "sources": [
+    "https://cryptobriefing.com/bnb-chain-new-l1-litepaper/",
+    "https://www.binance.com/en/square/post/392325393735292"
+  ]
+}

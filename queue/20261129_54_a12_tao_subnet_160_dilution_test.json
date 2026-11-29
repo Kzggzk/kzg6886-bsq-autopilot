@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_a12_tao_subnet_160_dilution_test",
+  "detector": "ag_newsroom_a12_tao_subnet_160_dilution_test",
+  "archetype": "trade_tape",
+  "category": "AI赛道·Bittensor扩容与排放稀释博弈",
+  "primaryTicker": "$TAO",
+  "expires_at": "2026-11-30T18:03:58.719Z",
+  "text": "去中心化AI龙头Bittensor 11月下旬甩出大改：Opentensor基金会将子网上限从128扩至160（扩容25%），排放门槛中点从第32名放宽到第48名，可 $TAO 不涨反跌至 {{PRICE:TAO}}（{{CHG:TAO}}），较月初237已撤超两成\n​\nRao治理频道已吵翻天，不少节点喊回滚到136席，逻辑分化很直白：去年12月减半把 $TAO 日产出锁死3,600枚，如今扩至160席让33–48名更好分排放，虽拉新团队进场，却易摊薄头部创收子网收益、拖慢弱子网出清\n​\n币安 $TAO OI {{OI:TAO}}、多头 {{LS:TAO}}、费率 {{FUND:TAO}}，买盘比仅0.82：开关盯172支撑与新子网销毁，破172先不赌抄底，放量站回195再认账",
+  "sources": [
+    "https://stakao.com/blog/bittensor-160-subnet-cap-emission-gate",
+    "https://www.tao.media/bittensor-opens-32-new-subnet-slots-and-widens-emission-gate-to-rank-48/",
+    "https://coinmarketcap.com/cmc-ai/bittensor/latest-updates/"
+  ]
+}
