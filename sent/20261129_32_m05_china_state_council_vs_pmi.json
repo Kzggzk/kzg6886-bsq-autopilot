@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_m05_china_state_council_vs_pmi",
+  "detector": "ag_newsroom_m05_china_state_council_vs_pmi",
+  "archetype": "macro",
+  "category": "东亚流动·稳市宣言遇上PMI大考",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "周五东亚盘情绪一把点着：国常会明确强化中央汇金等长期资金稳市，上证涨3.7%、沪深300涨4.2%、科创50飙15.1%，恒科拉超6%创两年最强单日，同日10月工业利润同比跳涨20.1%\n​\n别急着喊全面放水，明早9:30官方11月制造业PMI交卷，前值49.3、机构预期分化拉到48.7至49.4。央行三季度报告已淡化显性降准降息措辞，人民币稳在6.654，这波偏托股市信心，真外溢得看基本面验货\n​\n亚盘回暖先看主流承接：$BNB 报 558.62（+1.4%）近一月最抗跌，饼子 $BTC 守 60,428。明早盯开关：PMI站回49.5叠A股续强看 $BNB 试565，掉破49防冲高回吐",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "14个活跃币波动>=10%",
+      "14个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息3条"
+    ]
+  },
+  "tickers": [
+    "$BNB",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393591203518388,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393591203518388?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T20:06:42.542Z",
+  "published_bj": "2026-11-30 04:06:42 BJ"
+}
