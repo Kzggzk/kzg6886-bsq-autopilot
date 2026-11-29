@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 2,
+  "posts_since_last_chart": 3,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -43,7 +43,8 @@
     "ag_newsroom_m05_china_state_council_vs_pmi": "2026-11-29T20:06:42.543Z",
     "ag_newsroom_a04_dec_unlock_ls_radar": "2026-11-29T20:39:37.884Z",
     "ag_newsroom_f05_q3_13f_wealth_channel_handover": "2026-11-29T21:12:47.547Z",
-    "ag_newsroom_a05_sui_bluefin_shutdown_unlock": "2026-11-29T21:45:42.528Z"
+    "ag_newsroom_a05_sui_bluefin_shutdown_unlock": "2026-11-29T21:45:42.528Z",
+    "ag_newsroom_f06_fidelity_flnk_etf_vs_link_outflows": "2026-11-29T22:18:32.567Z"
   },
   "tickers": {
     "$HYPE": "2026-11-29T19:34:07.155Z",
@@ -72,10 +73,11 @@
     "$EIGEN": "2026-11-29T20:39:37.884Z",
     "$ZRO": "2026-11-29T20:39:37.884Z",
     "$ENA": "2026-11-29T20:39:37.884Z",
-    "$SUI": "2026-11-29T21:45:42.528Z"
+    "$SUI": "2026-11-29T21:45:42.528Z",
+    "$LINK": "2026-11-29T22:18:32.567Z"
   },
-  "variant_cursor": 45,
-  "last_6h_report_slot": "2026-11-30_H00",
+  "variant_cursor": 46,
+  "last_6h_report_slot": "2026-11-30_H06",
   "last_switch": {
     "symbol": "BTCUSDT",
     "ticker": "$BTC",
