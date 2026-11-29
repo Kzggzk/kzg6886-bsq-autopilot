@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_editorial_10_sol_78pct_long_trap",
+  "detector": "ag_10_sol_78pct_long_trap",
+  "archetype": "trade_tape",
+  "category": "拥挤预警·SOL多头78.6%配负费率",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "主流币里车最重的不是大饼，是 $SOL ：现价 70.43 美元（24h -1.39%），币安合约里高达 78.6% 的账户站在多头侧，OI 压着 5.5 亿美元\n​\n更微妙的是资金费率反而是负的 -0.0026%，说明按账户数散户几乎全在 70 整数关口抄底做多，按资金量主力空头在上面盖着帽，典型的“人多车重、大钱偏空”结构\n​\n70 美元这条心理线底下全是密集多单止损，真砸一下插针会非常狠。开关很明白：不放量收回 71.51 之上我绝不提前站队，跌破 70.02 先看止损盘宣泄完再说",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息3条"
+    ]
+  },
+  "tickers": [
+    "$SOL"
+  ],
+  "publish_result": {
+    "id": 393436632413030,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393436632413030?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T09:37:45.442Z",
+  "published_bj": "2026-11-29 17:37:45 BJ"
+}
