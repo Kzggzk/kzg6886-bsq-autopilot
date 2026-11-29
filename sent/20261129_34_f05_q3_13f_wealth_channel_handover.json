@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_f05_q3_13f_wealth_channel_handover",
+  "detector": "ag_newsroom_f05_q3_13f_wealth_channel_handover",
+  "archetype": "macro",
+  "category": "13F持仓新高·华尔街换血",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "恐惧贪婪指数掉到 11 极度恐慌，可Galaxy刚扒出的Q3 13F底牌显示华尔街筹码已经大换血：申报机构持有现货 $BTC ETP冲到356,491枚（297.8亿）创新高，单季净增49,229枚，把前三季流出全买回来了\n​\n接盘的是谁？富国银行暴增近一倍至30,553枚（25.5亿），史上首次挤掉Jane Street和千禧年登顶第一；财富投顾连买9季占比飙到40.5%，阿布扎比主权亮出10.9亿，而吃基差的对冲基金从50.6%砍剩19.0%\n​\n快钱撤退、慢钱沉淀，机构结构明显分化，但13F滞后挡不住短线插针：饼子 $BTC 报 59,970，开关盯64,500（20日线）收复，站回前拿 $ETH 对照强弱，我先不赌底",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "11个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪11",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393607444183723,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393607444183723?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-29T21:12:47.546Z",
+  "published_bj": "2026-11-30 05:12:47 BJ"
+}
