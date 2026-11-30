@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_m08_thanksgiving_monday_vix_trap",
+  "detector": "ag_newsroom_m08_thanksgiving_monday_vix_trap",
+  "archetype": "macro",
+  "category": "华尔街盘口·VIX急坠与感恩节周一魔咒",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "恐慌指数VIX从11月20日35.89砸到周五23.81，单周跌33.7%，看着像雨过天晴。可拉长一月我总觉得还是虚：23.81仍比月初17.52高36%，标普7,297压在50日线下，纳指24,129月线照亏5.1%\n​\n更要防感恩节周一魔咒：IG统计1976至2025年整50年，标普节后周一仅19次收涨、胜率38%，薄流动性反弹到机构归位最易露馅。加密资金腿更冷，11月美现货ETF净出57.8亿，周三美股大涨当天照出4.53亿\n​\n价格腿和资金腿劈叉，饼子 $BTC 报 60,164（+1.6%），多头挤在 75.8%，$ETH 缩量。周一盯开关：VIX破26防带 $BTC 测58,500，压回21下且ETF止血才认企稳",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "13个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪19",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393663991729656,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393663991729656?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T01:02:53.103Z",
+  "published_bj": "2026-11-30 09:02:53 BJ"
+}
