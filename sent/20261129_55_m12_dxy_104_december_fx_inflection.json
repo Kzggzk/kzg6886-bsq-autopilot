@@ -1,0 +1,46 @@
+{
+  "source": "antigravity_newsroom_m12_dxy_104_december_fx_inflection",
+  "detector": "ag_newsroom_m12_dxy_104_december_fx_inflection",
+  "archetype": "macro",
+  "category": "汇市拐点·美元五连阳撞上104阻力",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "美元指数DXY周五收104.04，周线五连阳顶进年内高位区，把欧元摁回1.0939。偏偏此刻技术位和季节性同时喊刹车：12月美联储加息25bp已定价超95.8%，利好打太满最易走买预期卖事实\n​\n汇率账本拉平对比，欧元占DXY权重57.6%，周二欧元区4.0%通胀若坐实欧央行12月加息，叠12月历来美元偏弱，104上方追多盈亏比已很差。StoneX周末刚提示DXY撞上大周期趋势阻力，利差预期一收窄闸门就松\n​\n风险资产都在等总闸松手，饼子 $BTC 报 59,529（+1.2%），$ETH 磨底，$PAXG 报 3,646。开关盯DXY：跌破103.2确认假突破看 $BTC 与 $PAXG 修复，非农爆表顶穿104.5继续磨",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "18个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+1.7%",
+      "VIX 23.3",
+      "恐贪19",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH",
+    "$PAXG"
+  ],
+  "publish_result": {
+    "id": 393775055453623,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393775055453623?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T08:34:48.244Z",
+  "published_bj": "2026-11-30 16:34:48 BJ"
+}
