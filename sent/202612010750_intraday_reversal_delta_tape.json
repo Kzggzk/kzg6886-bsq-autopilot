@@ -1,0 +1,43 @@
+{
+  "source": "auto_intraday_reversal_delta_tape",
+  "detector": "intraday_reversal_delta_tape",
+  "archetype": "trade_tape",
+  "category": "日内反转体检·价格腿vs资金腿",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "$HYPE 从日内低点 63.53 拉回来 +7.0%，现价 67.95（24h +4.0%），离日内高点 68.11 还差 0.2%\n​\n这次难得两条腿对上了：1h 主动买卖比顶到 1.10，资金费率还压在 +0.0050%，底下是真的有人在接\n​\n开关很简单：放量站稳 68.11 第二条腿才算齐，回踩破了 63.53 这波反抽直接作废",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 2,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "25个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+6.29%",
+      "VIX 22.0",
+      "恐贪19",
+      "突发消息9条"
+    ]
+  },
+  "tickers": [
+    "$HYPE"
+  ],
+  "publish_result": {
+    "id": 394000079315173,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394000079315173?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T23:50:25.737Z",
+  "published_bj": "2026-12-01 07:50:25 BJ"
+}

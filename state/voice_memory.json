@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-11-30T23:17:07.846Z",
+  "updated_at": "2026-11-30T23:50:23.014Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 1408,
+  "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
-    "options_deribit": 1.12,
+    "options_deribit": 1.6,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.13,
+    "etf_capital_flow": 1.6,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "macro_equities",
-    "etf_capital_flow",
-    "options_deribit"
+    "options_deribit",
+    "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -2,
-    "world_macro_crypto_divergence": 3,
-    "deribit_options_pain_delta": -2,
-    "fng_extreme_positioning_delta": 1,
+    "switch_callback_verdict": 2,
+    "world_macro_crypto_divergence": 12,
+    "deribit_options_pain_delta": 2,
+    "fng_extreme_positioning_delta": 5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 5,
-    "world_headline_desk_take": -3,
+    "binance_official_event_alpha": 8,
+    "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": 2,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": -2,
-    "perp_spot_basis_arbitrage": -7,
+    "intraday_reversal_delta_tape": 2,
+    "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": -10,
-    "neg_funding_basis": -2,
+    "neg_funding_basis": 5,
     "ls_crowding_radar": 5,
-    "crowded_pos_funding_vs_spot": -1,
+    "crowded_pos_funding_vs_spot": 5,
     "volume_dominance_bstocks": 8,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 12,
-    "defillama_stablecoin_flow": 2,
-    "defillama_chain_tvl_rotation": 2,
+    "defillama_protocol_rev": 14,
+    "defillama_stablecoin_flow": 8,
+    "defillama_chain_tvl_rotation": 8,
     "cross_asset_macro_tape": 8
   },
   "recent_winners": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "393030558640883",
-      "views": 8699,
+      "views": 8704,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     }
