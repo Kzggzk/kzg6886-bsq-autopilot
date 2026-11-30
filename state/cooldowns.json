@@ -1,7 +1,7 @@
 {
-  "posts_since_last_chart": 3,
+  "posts_since_last_chart": 0,
   "detectors": {
-    "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
+    "defillama_protocol_rev": "2026-11-30T11:53:46.859Z",
     "neg_funding_basis": "2026-11-30T10:47:40.858Z",
     "crowded_pos_funding_vs_spot": "2026-11-28T07:22:55.314Z",
     "world_macro_crypto_divergence": "2026-11-30T10:15:05.014Z",
@@ -67,9 +67,9 @@
     "binance_official_event_alpha": "2026-11-30T09:07:49.853Z"
   },
   "tickers": {
-    "$HYPE": "2026-11-29T19:34:07.155Z",
-    "$TRX": "2026-11-30T02:09:01.907Z",
-    "$ETH": "2026-11-30T11:20:30.312Z",
+    "$HYPE": "2026-11-30T11:53:46.859Z",
+    "$TRX": "2026-11-30T11:53:46.859Z",
+    "$ETH": "2026-11-30T11:53:46.859Z",
     "$CFG": "2026-11-29T05:35:13.139Z",
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
@@ -104,7 +104,7 @@
     "$SKHYNIX": "2026-11-30T09:41:30.934Z",
     "$YB": "2026-11-30T10:47:40.858Z"
   },
-  "variant_cursor": 70,
+  "variant_cursor": 71,
   "last_6h_report_slot": "2026-11-30_H18",
   "last_switch": {
     "symbol": "BTCUSDT",
