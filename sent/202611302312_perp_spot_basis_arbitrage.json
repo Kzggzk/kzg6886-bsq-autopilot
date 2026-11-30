@@ -1,0 +1,43 @@
+{
+  "source": "auto_perp_spot_basis_arbitrage",
+  "detector": "perp_spot_basis_arbitrage",
+  "archetype": "trade_tape",
+  "category": "期现基差劈叉·贴水升水套利",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安期现基差榜刷出明显错价：$VANA 永续报 0.7174、现货报 0.7740，期现贴水直接拉开到 -7.31%\n​\n同期 24h 合约换手 9000 万美元、资金费率 -2.0000%；排在旁边的 $BLUR 基差也挂在 -0.54%（24h -24.7%），合约盘和现货盘明显各玩各的\n​\n深贴水说明合约空头砸得比现货狠，往往卡着逼空反抽赔率——开关盯紧 $VANA 基差收敛前别逆着现货盘硬扛，低点锚定 0.5270",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -4,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "18个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+5.96%",
+      "VIX 23.2",
+      "恐贪19",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [
+    "$VANA",
+    "$BLUR"
+  ],
+  "publish_result": {
+    "id": 393872822838733,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393872822838733?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T15:12:37.250Z",
+  "published_bj": "2026-11-30 23:12:37 BJ"
+}
