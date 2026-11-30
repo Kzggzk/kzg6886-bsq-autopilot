@@ -1,0 +1,43 @@
+{
+  "source": "auto_binance_official_event_alpha",
+  "detector": "binance_official_event_alpha",
+  "archetype": "macro",
+  "category": "币安官方异动·流动性事件解读",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安官方 刚刚发了条新公告（Latest Binance News）：“From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK b”\n​\n盘口暂时还没过度定价：$BNB 现报 552.55（24h +1.2%，费率 +0.0041%），$BTC 报 59,365（+1.1%）\n​\n这类平台动作真正值钱的是资金流向变化——接下来 1 到 4 小时盯紧相关板块和 $BNB 的成交量跟 OI 能不能放大，没放量就先按情绪噪音处理",
+  "ev": {
+    "score": 98,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": 2,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "19个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+1.7%",
+      "VIX 23.3",
+      "恐贪19",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$BNB",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 393783172076894,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393783172076894?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T09:07:49.852Z",
+  "published_bj": "2026-11-30 17:07:49 BJ"
+}
