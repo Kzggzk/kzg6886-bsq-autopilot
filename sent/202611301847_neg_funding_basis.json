@@ -1,0 +1,44 @@
+{
+  "source": "auto_neg_funding_basis",
+  "detector": "neg_funding_basis",
+  "archetype": "trade_tape",
+  "category": "极端负费率·防逼空插针",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安合约资金费率榜刷出极端负值，$YB 直接跌穿 -0.258%（现价 0.0735，24h +24.4%），24h 合约放量 2600 万美元\n​\n紧跟着的 $ACE 同样打到 -0.129%（24h -6.8%，成交 2300 万美元），空头正贴着高额费率排队往里挤\n​\n深负费率盘口在结算前最容易拉出暴力逼空针，想做空别硬扛费率——开关放在费率收敛或放量跌破日内低点 0.0589，这之前我宁可旁观",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -4,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.6%",
+      "21个活跃币波动>=10%",
+      "6个极端费率",
+      "标普+1.7%",
+      "VIX 23.5",
+      "恐贪19",
+      "突发消息8条"
+    ]
+  },
+  "tickers": [
+    "$YB",
+    "$ACE"
+  ],
+  "publish_result": {
+    "id": 393807711233337,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393807711233337?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T10:47:40.857Z",
+  "published_bj": "2026-11-30 18:47:40 BJ"
+}
