@@ -1,0 +1,42 @@
+{
+  "source": "auto_crowded_pos_funding_vs_spot",
+  "detector": "crowded_pos_funding_vs_spot",
+  "archetype": "ranking",
+  "category": "涨幅榜解剖·费率体检",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆\n​\n$VANA 24h 涨 18.9% 至 0.6425（合约成交 1.21 亿美元），资金费率却压在 -0.5362%，追高情绪克制\n​\n反观 $FIGHT 资金费率飙到 +0.3399%（24h +164.6%，成交 11.67 亿美元），高正费率下多头太挤，我宁可看 $VANA 回踩强弱也不去接高费率接力棒",
+  "ev": {
+    "score": 99,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": -3,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "18个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+6.49%",
+      "VIX 22.4",
+      "恐贪19",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [
+    "$VANA",
+    "$FIGHT"
+  ],
+  "publish_result": {
+    "id": 393913556737224,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393913556737224?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T17:58:22.060Z",
+  "published_bj": "2026-12-01 01:58:22 BJ"
+}
