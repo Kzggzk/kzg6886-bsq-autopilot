@@ -1,0 +1,48 @@
+{
+  "source": "auto_ls_crowding_radar",
+  "detector": "ls_crowding_radar",
+  "archetype": "ranking",
+  "category": "多空背离雷达·拥挤度对比",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261130/4120c4a8a79b4cb493193cfce07045cf.png"
+  ],
+  "published_text": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大\n​\n最挤的多头在 $NVDA ：高达 83.4% 账户站在多头侧（OI 2.99 亿美元），资金费率却只有 +0.0000%，典型车重难拉\n​\n另一头 $SKHYNIX 仍有 79.7% 账户押空（24h +9.5%），这俩放一起看开关很清晰：$SKHYNIX 防逼空延续，$NVDA 先看 147.02 下方承接够不够硬",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -3,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "20个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+1.7%",
+      "VIX 23.7",
+      "恐贪19",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [
+    "$NVDA",
+    "$SKHYNIX"
+  ],
+  "publish_result": {
+    "id": 393791450410161,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393791450410161?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T09:41:30.933Z",
+  "published_bj": "2026-11-30 17:41:30 BJ"
+}
