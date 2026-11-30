@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 1,
+  "posts_since_last_chart": 2,
   "detectors": {
     "defillama_protocol_rev": "2026-11-28T04:51:57.208Z",
     "neg_funding_basis": "2026-11-28T08:02:30.692Z",
@@ -52,7 +52,8 @@
     "ag_newsroom_m08_thanksgiving_monday_vix_trap": "2026-11-30T01:02:53.104Z",
     "ag_newsroom_f09_sbi_smfg_solana_global_vs_sol_etf": "2026-11-30T01:35:38.187Z",
     "ag_newsroom_f08_stablecoin_20b_eth_exodus_sky_pyusd": "2026-11-30T02:09:01.907Z",
-    "ag_newsroom_a09_xmr_kucoin_delist_funding_arb": "2026-11-30T02:42:10.959Z"
+    "ag_newsroom_a09_xmr_kucoin_delist_funding_arb": "2026-11-30T02:42:10.959Z",
+    "ag_newsroom_m09_gold_asian_floor_vs_btc_corr": "2026-11-30T03:15:35.306Z"
   },
   "tickers": {
     "$HYPE": "2026-11-29T19:34:07.155Z",
@@ -62,12 +63,12 @@
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-29T10:49:20.917Z",
-    "$BTC": "2026-11-30T01:02:53.104Z",
+    "$BTC": "2026-11-30T03:15:35.306Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
     "$NVDA": "2026-11-29T12:02:06.692Z",
     "$EVAA": "2026-11-29T03:12:59.861Z",
     "$MMT": "2026-11-29T10:49:20.917Z",
-    "$PAXG": "2026-11-29T23:24:33.926Z",
+    "$PAXG": "2026-11-30T03:15:35.306Z",
     "$XRP": "2026-11-29T07:20:26.039Z",
     "$USDT": "2026-11-30T02:09:01.907Z",
     "$USDC": "2026-11-29T07:53:11.621Z",
@@ -83,9 +84,10 @@
     "$ENA": "2026-11-29T20:39:37.884Z",
     "$SUI": "2026-11-29T21:45:42.528Z",
     "$LINK": "2026-11-29T22:18:32.567Z",
-    "$XMR": "2026-11-30T02:42:10.959Z"
+    "$XMR": "2026-11-30T02:42:10.959Z",
+    "$XAG": "2026-11-30T03:15:35.306Z"
   },
-  "variant_cursor": 54,
+  "variant_cursor": 55,
   "last_6h_report_slot": "2026-11-30_H06",
   "last_switch": {
     "symbol": "BTCUSDT",
