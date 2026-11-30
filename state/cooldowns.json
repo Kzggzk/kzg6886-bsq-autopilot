@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 10,
+  "posts_since_last_chart": 11,
   "detectors": {
     "defillama_protocol_rev": "2026-11-30T11:53:46.859Z",
     "neg_funding_basis": "2026-11-30T10:47:40.858Z",
@@ -75,7 +75,8 @@
     "switch_callback_verdict": "2026-11-30T18:31:31.884Z",
     "relative_strength_pair_delta": "2026-11-30T18:55:08.478Z",
     "session_liquidity_clock_delta": "2026-11-30T19:43:21.616Z",
-    "whale_quiet_volume": "2026-11-30T20:07:41.931Z"
+    "whale_quiet_volume": "2026-11-30T20:07:41.931Z",
+    "taker_flow_imbalance": "2026-11-30T21:37:43.090Z"
   },
   "tickers": {
     "$HYPE": "2026-11-30T18:55:08.478Z",
@@ -95,8 +96,8 @@
     "$USDT": "2026-11-30T16:18:10.567Z",
     "$USDC": "2026-11-30T16:18:10.567Z",
     "$ZEC": "2026-11-29T17:55:01.641Z",
-    "$SOL": "2026-11-30T12:58:59.345Z",
-    "$BNB": "2026-11-30T09:07:49.853Z",
+    "$SOL": "2026-11-30T21:37:43.090Z",
+    "$BNB": "2026-11-30T21:37:43.090Z",
     "$ACE": "2026-11-30T10:47:40.858Z",
     "$WLFI": "2026-11-30T00:30:21.623Z",
     "$MSTR": "2026-11-29T14:03:16.110Z",
@@ -121,7 +122,7 @@
     "$FIGHT": "2026-11-30T20:07:41.931Z",
     "$BTW": "2026-11-30T19:19:35.507Z"
   },
-  "variant_cursor": 89,
+  "variant_cursor": 90,
   "last_6h_report_slot": "2026-12-01_H00",
   "last_switch": {
     "symbol": "BTCUSDT",
