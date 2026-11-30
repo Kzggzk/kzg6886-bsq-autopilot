@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-30T18:31:29.069Z",
+  "updated_at": "2026-11-30T18:55:06.276Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 1889,
+  "baseline_median_views": 1875,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.53,
-    "options_deribit": 0.83,
-    "fng_sentiment": 0.88,
-    "etf_capital_flow": 0.84,
-    "funding_squeeze": 0.81,
+    "macro_equities": 1.54,
+    "options_deribit": 0.84,
+    "fng_sentiment": 0.82,
+    "etf_capital_flow": 0.85,
+    "funding_squeeze": 0.77,
     "intraday_reversal": 0.82
   },
   "top_human_themes": [
@@ -16,13 +16,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": -2,
-    "world_macro_crypto_divergence": 0,
+    "world_macro_crypto_divergence": 1,
     "deribit_options_pain_delta": -3,
-    "fng_extreme_positioning_delta": -1,
+    "fng_extreme_positioning_delta": -2,
     "oi_funding_snapshot_delta": -9,
     "binance_official_event_alpha": 3,
     "world_headline_desk_take": 3,
-    "session_liquidity_clock_delta": 2,
+    "session_liquidity_clock_delta": 3,
     "relative_strength_pair_delta": -3,
     "intraday_reversal_delta_tape": -2,
     "perp_spot_basis_arbitrage": -7,
@@ -30,7 +30,7 @@
     "neg_funding_basis": -4,
     "ls_crowding_radar": 3,
     "crowded_pos_funding_vs_spot": -3,
-    "volume_dominance_bstocks": 7,
+    "volume_dominance_bstocks": 8,
     "whale_quiet_volume": -3,
     "eth_btc_leverage_density": -3,
     "taker_flow_imbalance": -3,
@@ -38,7 +38,7 @@
     "defillama_protocol_rev": 8,
     "defillama_stablecoin_flow": -2,
     "defillama_chain_tvl_rotation": -2,
-    "cross_asset_macro_tape": 7
+    "cross_asset_macro_tape": 8
   },
   "recent_winners": [
     {
@@ -67,7 +67,7 @@
     },
     {
       "id": "391969203952265",
-      "views": 9812,
+      "views": 9814,
       "likes": 8,
       "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
     }
