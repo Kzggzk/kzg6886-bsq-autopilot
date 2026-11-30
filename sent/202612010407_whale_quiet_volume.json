@@ -1,0 +1,43 @@
+{
+  "source": "auto_whale_quiet_volume",
+  "detector": "whale_quiet_volume",
+  "archetype": "trade_tape",
+  "category": "巨鲸换手·高成交山寨异动",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "全网都在盯饼子，币安山寨合约里换手最猛的暗流其实在 $FIGHT ：24h 成交冲到 11.52 亿美元，实时 OI 顶到 4700 万美元\n​\n现价卡在 0.0226（24h +126.1%），日内高低 0.00920–0.0255，多头账户占 28.6%，资金费率 +0.3122%\n​\n亿级换手区从来不是散户能托起来的，开关就看 0.0255 放量破位还是 0.00920 失守，没出区间前先不动手",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -3,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.5%",
+      "18个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+6.3%",
+      "VIX 22.0",
+      "恐贪19",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [
+    "$FIGHT"
+  ],
+  "publish_result": {
+    "id": 393945341200151,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393945341200151?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T20:07:41.930Z",
+  "published_bj": "2026-12-01 04:07:41 BJ"
+}
