@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-11-30T06:40:21.326Z",
-  "mature_sample_count": 115,
-  "baseline_median_views": 1953,
-  "pending_6h": 1,
+  "updated_at": "2026-11-30T07:13:19.736Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 1916,
+  "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.49,
-    "options_deribit": 0.66,
-    "fng_sentiment": 0.94,
+    "macro_equities": 1.5,
+    "options_deribit": 0.65,
+    "fng_sentiment": 0.93,
     "etf_capital_flow": 0.83,
-    "funding_squeeze": 0.83,
-    "intraday_reversal": 1.17
+    "funding_squeeze": 0.85,
+    "intraday_reversal": 1.14
   },
   "top_human_themes": [
     "macro_equities",
@@ -17,13 +17,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": 0,
-    "world_macro_crypto_divergence": 12,
-    "deribit_options_pain_delta": -4,
+    "world_macro_crypto_divergence": 11,
+    "deribit_options_pain_delta": -3,
     "fng_extreme_positioning_delta": -2,
     "oi_funding_snapshot_delta": 0,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
-    "session_liquidity_clock_delta": 5,
+    "session_liquidity_clock_delta": 4,
     "relative_strength_pair_delta": 0,
     "intraday_reversal_delta_tape": 0,
     "perp_spot_basis_arbitrage": 0,
@@ -68,7 +68,7 @@
     },
     {
       "id": "391969203952265",
-      "views": 9811,
+      "views": 9812,
       "likes": 8,
       "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
     }

@@ -1,63 +1,63 @@
 {
-  "ts": "2026-11-30T06:40:20.893Z",
+  "ts": "2026-11-30T07:13:19.733Z",
   "fng": 19,
   "deribitBtcPc": 0.81,
   "majors": {
     "BTCUSDT": {
-      "mark": 60087.91680435,
-      "oiUsdM": 6039.261001200233,
-      "fundPct": 0.00598,
-      "longPct": 73.78,
-      "takerRatio": 0.7139,
-      "volM": 11539.242745270001
+      "mark": 60034.8,
+      "oiUsdM": 6030.840259752001,
+      "fundPct": 0.005532,
+      "longPct": 73.72999999999999,
+      "takerRatio": 0.9846,
+      "volM": 11572.451354879999
     },
     "ETHUSDT": {
-      "mark": 1672.55,
-      "oiUsdM": 4053.54582862185,
-      "fundPct": 0.0073620000000000005,
-      "longPct": 71.1,
-      "takerRatio": 1.0196,
-      "volM": 7537.58150605
+      "mark": 1672.69,
+      "oiUsdM": 4054.78434179568,
+      "fundPct": 0.007993,
+      "longPct": 71.05,
+      "takerRatio": 0.953,
+      "volM": 7526.45635229
     },
     "SOLUSDT": {
-      "mark": 71.99,
-      "oiUsdM": 544.2420056126,
-      "fundPct": 0.007593,
-      "longPct": 78.7,
-      "takerRatio": 0.9007,
-      "volM": 1286.0234808771
+      "mark": 72.07,
+      "oiUsdM": 547.0299992821999,
+      "fundPct": 0.009694000000000001,
+      "longPct": 78.62,
+      "takerRatio": 0.8744,
+      "volM": 1279.3516961434
     },
     "BNBUSDT": {
-      "mark": 557.00478895,
-      "oiUsdM": 281.8769021579437,
-      "fundPct": 0.008618,
-      "longPct": 72.63,
-      "takerRatio": 0.9446,
-      "volM": 261.000234051
+      "mark": 556.72152329,
+      "oiUsdM": 282.0662611335116,
+      "fundPct": 0.007981,
+      "longPct": 72.72,
+      "takerRatio": 0.9958,
+      "volM": 261.995772634
     },
     "XRPUSDT": {
-      "mark": 0.94650366,
-      "oiUsdM": 249.7424602139336,
-      "fundPct": 0.007089,
-      "longPct": 74.44,
-      "takerRatio": 0.8282,
-      "volM": 547.8415244
+      "mark": 0.9476,
+      "oiUsdM": 250.61510688868,
+      "fundPct": 0.006541,
+      "longPct": 74.42,
+      "takerRatio": 0.9809,
+      "volM": 547.3615308991
     },
     "HYPEUSDT": {
-      "mark": 67.116,
-      "oiUsdM": 291.36001197324,
+      "mark": 67.39702222,
+      "oiUsdM": 291.09786739267923,
       "fundPct": 0.005,
-      "longPct": 62.580000000000005,
-      "takerRatio": 0.8341,
-      "volM": 731.6620037812099
+      "longPct": 62.56,
+      "takerRatio": 1.0166,
+      "volM": 735.87455589189
     },
     "PAXGUSDT": {
-      "mark": 3645.23,
-      "oiUsdM": 78.01973983565999,
-      "fundPct": 0.001239,
-      "longPct": 71.39,
-      "takerRatio": 0.9773,
-      "volM": 42.4764883986
+      "mark": 3650.41,
+      "oiUsdM": 78.21417016453,
+      "fundPct": 0.000571,
+      "longPct": 71.12,
+      "takerRatio": 1.0058,
+      "volM": 42.7454894117
     }
   }
 }
