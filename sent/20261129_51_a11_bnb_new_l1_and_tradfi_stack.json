@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_a11_bnb_new_l1_and_tradfi_stack",
+  "detector": "ag_newsroom_a11_bnb_new_l1_and_tradfi_stack",
+  "archetype": "macro",
+  "category": "生态扩张·BNB新L1白皮书与港股永续",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "恐贪 19 冰点行情里，$BNB 稳守 557.00（+0.7%）抗跌得像块铁板，跟主流跌超两成彻底分化——背后是生态连甩明牌：11月26日BNB Chain发第二条L1轻白皮书，币安同期拉宽美港股衍生品货架\n​\n新L1直奔高频做市与AI Agent，瞄准200ms出块、20ms预确认和10万TPS，2027年Q1开测——最让持币人踏实的是不发新币，$BNB 仍是唯一Gas与质押资产；平台端23日上Anthropic期权，27日再推小米和港股永续留存场内资金\n​\n10万TPS还在Devnet，别拿路线图追高，眼下托底靠零稀释加资金留存：OI 2.82亿美元、费率 +0.0086%，开关盯535防守与575突破",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_mid(+7)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "16个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+1.7%",
+      "VIX 23.8",
+      "恐贪19",
+      "突发消息7条"
+    ]
+  },
+  "tickers": [
+    "$BNB"
+  ],
+  "publish_result": {
+    "id": 393746932483054,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393746932483054?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T06:40:22.296Z",
+  "published_bj": "2026-11-30 14:40:22 BJ"
+}
