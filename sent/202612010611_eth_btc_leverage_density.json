@@ -1,0 +1,43 @@
+{
+  "source": "auto_eth_btc_leverage_density",
+  "detector": "eth_btc_leverage_density",
+  "archetype": "trade_tape",
+  "category": "主流杠杆差·BTC与ETH关键位",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安实时持仓有个很刺眼的比例：$BTC 合约 OI 63.05 亿美元，$ETH 合约 OI 却干到 40.73 亿美元，接近饼子体量的 65%\n​\n单位市值杠杆重这么多，以太一遇波动就容易放大插针：现价 $ETH 报 1,651（日内 1,617–1,692），多头 73.6%、费率 +0.0098%\n​\n饼子 $BTC 守好 57,831–60,632 当锚，事件窗口期用 BTC 扛趋势、拿 ETH 盯插针回补，两边的盈亏比完全不是一回事",
+  "ev": {
+    "score": 94,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 99,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "23个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+6.29%",
+      "VIX 22.0",
+      "恐贪19",
+      "突发消息8条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 393975670630333,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393975670630333?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-11-30T22:11:06.572Z",
+  "published_bj": "2026-12-01 06:11:06 BJ"
+}
