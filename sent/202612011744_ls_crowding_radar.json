@@ -1,0 +1,48 @@
+{
+  "source": "auto_ls_crowding_radar",
+  "detector": "ls_crowding_radar",
+  "archetype": "ranking",
+  "category": "多空背离雷达·拥挤度对比",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261201/3fb25922d6fe45d4989d8c62e1510b50.png"
+  ],
+  "published_text": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大\n​\n最挤的多头在 $NVDA ：高达 82.3% 账户站在多头侧（OI 2.80 亿美元），资金费率却只有 +0.0000%，典型车重难拉\n​\n另一头 $EVAA 仍有 74.1% 账户押空（24h +46.1%），这俩放一起看开关很清晰：$EVAA 防逼空延续，$NVDA 先看 146.40 下方承接够不够硬",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "data_chart(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 5,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动5.9%",
+      "19个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+6.29%",
+      "VIX 21.2",
+      "恐贪12",
+      "突发消息7条"
+    ]
+  },
+  "tickers": [
+    "$NVDA",
+    "$EVAA"
+  ],
+  "publish_result": {
+    "id": 394146218290097,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394146218290097?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T09:45:04.168Z",
+  "published_bj": "2026-12-01 17:45:04 BJ"
+}
