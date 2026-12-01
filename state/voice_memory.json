@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T10:19:16.585Z",
+  "updated_at": "2026-12-01T10:43:38.140Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
-    "fng_sentiment": 0.81,
+    "fng_sentiment": 0.88,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
@@ -20,9 +20,9 @@
     "switch_callback_verdict": 2,
     "world_macro_crypto_divergence": 12,
     "deribit_options_pain_delta": 2,
-    "fng_extreme_positioning_delta": 6,
+    "fng_extreme_positioning_delta": 7,
     "oi_funding_snapshot_delta": -3,
-    "binance_official_event_alpha": 5,
+    "binance_official_event_alpha": 6,
     "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
@@ -30,7 +30,7 @@
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": 5,
-    "ls_crowding_radar": 5,
+    "ls_crowding_radar": 2,
     "crowded_pos_funding_vs_spot": 5,
     "volume_dominance_bstocks": 8,
     "whale_quiet_volume": -5,
@@ -57,7 +57,7 @@
     },
     {
       "id": "393030558640883",
-      "views": 8772,
+      "views": 8775,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     },
