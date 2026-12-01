@@ -1,0 +1,43 @@
+{
+  "source": "auto_volume_dominance_bstocks",
+  "detector": "volume_dominance_bstocks",
+  "archetype": "ranking",
+  "category": "成交榜结构·美股大宗合约分流",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安合约 24h 成交前十里，美股和大宗标的直接抢走 5 个席位，合计干出 143.02 亿美元 换手\n​\n打头的 SOXL 成交 49.28 亿美元（24h +9.3%）、SKHYNIX 成交 30.37 亿美元（+4.5%），把大部分山寨流动性直接抽干\n​\n同期 $BTC 报 61,162（+2.6%）、$SOL 报 73.88，场内钱被 TradFi 吸走的时候，山寨假突破率翻倍，先看 $SOXL 情绪拐点",
+  "ev": {
+    "score": 91,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)"
+    ]
+  },
+  "learned_boost": 8,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "26个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+6.29%",
+      "VIX 20.7",
+      "恐贪12",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$SOL",
+    "$SOXL"
+  ],
+  "publish_result": {
+    "id": 394195806871372,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394195806871372?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T13:06:50.762Z",
+  "published_bj": "2026-12-01 21:06:50 BJ"
+}
