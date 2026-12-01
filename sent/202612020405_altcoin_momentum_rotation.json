@@ -1,0 +1,42 @@
+{
+  "source": "auto_altcoin_momentum_rotation",
+  "detector": "altcoin_momentum_rotation",
+  "archetype": "trade_tape",
+  "category": "活跃异动轮动·山寨量价结构",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "活跃换手榜里今天动静不小的还有 $ZEC ：24h +12.8% 报 864.89，币安合约直接干出 18.39 亿美元 成交额\n​\n现价贴在日内高点 883.51 下方 2.1% 附近强横盘，资金费率 +0.0002%，多头还没明显松口\n​\n山寨高波动票开关只认两条线：放量站稳 883.51 才看第二段加速，跌破 760.76 直接放弃幻想",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -10,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "26个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+2.38%",
+      "恐贪12",
+      "突发消息8条"
+    ]
+  },
+  "tickers": [
+    "$ZEC"
+  ],
+  "publish_result": {
+    "id": 394298749501674,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394298749501674?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T20:05:43.250Z",
+  "published_bj": "2026-12-02 04:05:43 BJ"
+}
