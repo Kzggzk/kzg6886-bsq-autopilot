@@ -1,0 +1,42 @@
+{
+  "source": "auto_altcoin_momentum_rotation",
+  "detector": "altcoin_momentum_rotation",
+  "archetype": "trade_tape",
+  "category": "活跃异动轮动·山寨量价结构",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "活跃换手榜里今天动静不小的还有 $BTW ：24h +33.9% 报 2.371，币安合约直接干出 4.23 亿美元 成交额\n​\n日内冲到 2.489 后已经吐回 4.7%，第一波追高盘正被挂在山坡上，现在去接力盈亏比很差\n​\n山寨高波动票开关只认两条线：放量站稳 2.489 才看第二段加速，跌破 1.636 直接放弃幻想",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -10,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "18个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$BTW"
+  ],
+  "publish_result": {
+    "id": 394315025017151,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394315025017151?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T21:11:56.761Z",
+  "published_bj": "2026-12-02 05:11:56 BJ"
+}

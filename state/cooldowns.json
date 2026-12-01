@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 9,
+  "posts_since_last_chart": 10,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -71,7 +71,7 @@
     "cross_asset_macro_tape": "2026-12-01T14:39:32.276Z",
     "deribit_options_pain_delta": "2026-12-01T16:18:18.873Z",
     "defillama_stablecoin_flow": "2026-12-01T16:51:00.229Z",
-    "altcoin_momentum_rotation": "2026-12-01T20:05:43.250Z",
+    "altcoin_momentum_rotation": "2026-12-01T21:11:56.762Z",
     "switch_callback_verdict": "2026-11-30T18:31:31.884Z",
     "relative_strength_pair_delta": "2026-12-01T19:32:30.373Z",
     "session_liquidity_clock_delta": "2026-11-30T23:17:11.268Z",
@@ -123,13 +123,13 @@
     "$BLUR": "2026-11-30T15:12:37.251Z",
     "$EUL": "2026-12-01T15:45:34.975Z",
     "$FIGHT": "2026-12-01T10:19:17.386Z",
-    "$BTW": "2026-11-30T19:19:35.507Z",
+    "$BTW": "2026-12-01T21:11:56.762Z",
     "$IDOL": "2026-12-01T00:23:56.193Z",
     "$QTUM": "2026-12-01T10:53:43.409Z",
     "$USELESS": "2026-12-01T18:06:40.116Z",
     "$KORU": "2026-12-01T20:38:23.100Z"
   },
-  "variant_cursor": 118,
+  "variant_cursor": 119,
   "last_6h_report_slot": "2026-12-02_H00",
   "last_switch": {
     "symbol": "BTCUSDT",

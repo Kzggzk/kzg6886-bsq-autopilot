@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T20:38:20.491Z",
+  "updated_at": "2026-12-01T21:11:54.244Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -25,7 +25,7 @@
     "intraday_reversal_delta_tape": 4,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
-    "neg_funding_basis": 5,
+    "neg_funding_basis": -5,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": -10,
     "volume_dominance_bstocks": -2,
@@ -59,7 +59,7 @@
     },
     {
       "id": "394091281232398",
-      "views": 5157,
+      "views": 5161,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
