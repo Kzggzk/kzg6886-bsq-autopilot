@@ -1,0 +1,41 @@
+{
+  "source": "auto_oversold_capitulation_watch",
+  "detector": "oversold_capitulation_watch",
+  "archetype": "trade_tape",
+  "category": "跌幅榜体检·超跌还是接飞刀",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安高成交跌幅榜前排砸出了 $IDOL ：24h 重挫 -15.2% 报 0.0202，合约放量 4900 万美元\n​\n麻烦的是资金费率还悬在 +0.0050%，说明左侧抄底盘压根没洗透，跌势还没走干净\n​\n日内低点卡在 0.0200，高波动回撤票最忌半山腰盲目补仓——等 15 分钟级别放量收针且费率拐头再看赔率",
+  "ev": {
+    "score": 86,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 99,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.8%",
+      "20个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+6.29%",
+      "VIX 22.0",
+      "恐贪12",
+      "突发消息9条"
+    ]
+  },
+  "tickers": [
+    "$IDOL"
+  ],
+  "publish_result": {
+    "id": 394008314172019,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394008314172019?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T00:23:56.192Z",
+  "published_bj": "2026-12-01 08:23:56 BJ"
+}

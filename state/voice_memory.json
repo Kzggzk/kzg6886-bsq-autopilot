@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:50:23.014Z",
+  "updated_at": "2026-12-01T00:23:53.409Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
@@ -24,7 +24,7 @@
     "oi_funding_snapshot_delta": -10,
     "binance_official_event_alpha": 8,
     "world_headline_desk_take": 0,
-    "session_liquidity_clock_delta": 2,
+    "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 1,
@@ -45,7 +45,7 @@
   "recent_winners": [
     {
       "id": "393007875675447",
-      "views": 13407,
+      "views": 13408,
       "likes": 0,
       "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $NVDA ：高达 88.7% 账户站在多"
     },
@@ -56,22 +56,22 @@
       "snippet": "我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜，大盘净流出 160.1 亿美元背后，藏着极其刺眼的分化"
     },
     {
-      "id": "391040233332602",
-      "views": 10813,
-      "likes": 4,
-      "snippet": "周五暴跌成那样，我还寻思加息预期能打掉呢，结果FedWatch周五收盘后，12月加息25个基点居然还有88.6%，不加息"
-    },
-    {
       "id": "391969203952265",
-      "views": 9814,
+      "views": 9815,
       "likes": 8,
       "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
     },
     {
       "id": "393030558640883",
-      "views": 8704,
+      "views": 8708,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
+    },
+    {
+      "id": "391627355254962",
+      "views": 8080,
+      "likes": 3,
+      "snippet": "扫一眼币安合约实时多空人数比，盘口拥挤度直接拉开冰火两重天 ​ 最挤的多头在 $SOL ：高达 79.7% 账户站在多头"
     }
   ]
 }
