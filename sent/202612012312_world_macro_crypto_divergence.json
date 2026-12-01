@@ -1,0 +1,47 @@
+{
+  "source": "auto_world_macro_crypto_divergence",
+  "detector": "world_macro_crypto_divergence",
+  "archetype": "macro",
+  "category": "全球宏观Delta·美股vs加密背离",
+  "has_image": true,
+  "image_urls": [
+    "https://public.bnbstatic.com/image/pgc/20261201/8ef8ce9dbbe242c4bf0bbe12f6efa6b7.png"
+  ],
+  "published_text": "外盘和加密今天走得贴身，标普500 报 7,375（+1.91%）、纳指 +2.18%，$BTC 报 60,785（+3.09%）\n​\n外围 VIX 20.1、美债10Y 5.00%、美元DXY 104.51 没给出单边破位信号，同期 $ETH 报 1,699（+3.87%），强弱全写在盘面里\n​\n开关很直白：$BTC 补涨站回 61,479 才算跟队成功，收盘跌破 57,831 那就是真掉队，顺手拿 $ETH（1,699）对照强弱就行",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "data_chart(+12)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 12,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "19个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+1.91%",
+      "VIX 20.1",
+      "恐贪12",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 394226681546372,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394226681546372?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T15:12:28.592Z",
+  "published_bj": "2026-12-01 23:12:28 BJ"
+}
