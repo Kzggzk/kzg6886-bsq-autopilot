@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:17:50.219Z",
+  "updated_at": "2026-12-01T22:51:31.116Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
@@ -25,13 +25,13 @@
     "intraday_reversal_delta_tape": 4,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
-    "neg_funding_basis": -5,
-    "ls_crowding_radar": 5,
+    "neg_funding_basis": -4,
+    "ls_crowding_radar": 4,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": -2,
+    "volume_dominance_bstocks": -1,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -5,
-    "taker_flow_imbalance": -5,
+    "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": -5,
     "defillama_protocol_rev": 2,
     "defillama_stablecoin_flow": -10,
@@ -52,14 +52,8 @@
       "snippet": "以太这边比大饼更憋屈：美国现货 $ETH ETF 周五再出 6,927 万美元，直接走出 9 连流出，贝莱德 ETHA "
     },
     {
-      "id": "393342073886220",
-      "views": 5539,
-      "likes": 2,
-      "snippet": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大 ​ 最挤的多头在 $NVDA ：高达 88.8% 账户站在多头侧"
-    },
-    {
       "id": "394091281232398",
-      "views": 5171,
+      "views": 5173,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
@@ -68,6 +62,12 @@
       "views": 5081,
       "likes": 2,
       "snippet": "World Liberty Financial昨天断臂去杠杆：链上割肉卖出12,121枚 $ETH （均价1,655、较"
+    },
+    {
+      "id": "393424885986251",
+      "views": 4394,
+      "likes": 4,
+      "snippet": "下周一 12 月 1 日众议院闭门谈话、周三 12 月 3 日参议院听证会就在眼前，但币安永续上的 $NVDA 散户已经"
     }
   ]
 }

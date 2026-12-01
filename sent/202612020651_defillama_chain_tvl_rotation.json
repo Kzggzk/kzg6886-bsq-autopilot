@@ -1,0 +1,41 @@
+{
+  "source": "auto_defillama_chain_tvl_rotation",
+  "detector": "defillama_chain_tvl_rotation",
+  "archetype": "ranking",
+  "category": "公链TVL座次·资金滞留榜",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "除以太坊外，全链真正还锁着大钱的公链梯队其实越来越集中\n​\nDefiLlama 实时 TVL 前排分别是 Solana（$4.73B）、Base（$4.68B）和 BSC（$4.24B），存量钱正在向高流动生态抱团\n​\n缩量博弈期空气链的反弹基本都是用来卖的，中线主战场还是盯着 $SOL 、$BNB 和 $ETH 这几个真金白银沉淀最厚的池子",
+  "ev": {
+    "score": 91,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$SOL",
+    "$BNB",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 394339507797577,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394339507797577?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T22:51:34.012Z",
+  "published_bj": "2026-12-02 06:51:34 BJ"
+}
