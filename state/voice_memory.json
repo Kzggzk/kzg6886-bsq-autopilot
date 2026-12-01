@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:50:59.131Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-01T16:51:51.584Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
@@ -35,7 +35,7 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 5,
+    "defillama_protocol_rev": -1,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
     "cross_asset_macro_tape": 0
@@ -46,12 +46,6 @@
       "views": 8777,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
-    },
-    {
-      "id": "393012498773619",
-      "views": 6931,
-      "likes": 3,
-      "snippet": "刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然 ​ Te"
     },
     {
       "id": "393436632413030",
@@ -70,6 +64,12 @@
       "views": 5538,
       "likes": 2,
       "snippet": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大 ​ 最挤的多头在 $NVDA ：高达 88.8% 账户站在多头侧"
+    },
+    {
+      "id": "394091281232398",
+      "views": 5086,
+      "likes": 3,
+      "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     }
   ]
 }
