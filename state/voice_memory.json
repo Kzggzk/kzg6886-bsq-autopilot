@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T09:44:57.299Z",
+  "updated_at": "2026-12-01T10:09:09.643Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
-    "fng_sentiment": 0.65,
+    "fng_sentiment": 0.76,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
@@ -20,9 +20,9 @@
     "switch_callback_verdict": 2,
     "world_macro_crypto_divergence": 12,
     "deribit_options_pain_delta": 2,
-    "fng_extreme_positioning_delta": 5,
+    "fng_extreme_positioning_delta": 6,
     "oi_funding_snapshot_delta": -3,
-    "binance_official_event_alpha": 8,
+    "binance_official_event_alpha": 5,
     "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
@@ -57,13 +57,13 @@
     },
     {
       "id": "393030558640883",
-      "views": 8768,
+      "views": 8770,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     },
     {
       "id": "393012498773619",
-      "views": 6929,
+      "views": 6930,
       "likes": 3,
       "snippet": "刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然 ​ Te"
     },
