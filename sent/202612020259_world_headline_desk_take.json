@@ -1,0 +1,42 @@
+{
+  "source": "auto_world_headline_desk_take",
+  "detector": "world_headline_desk_take",
+  "archetype": "macro",
+  "category": "全球头条交易台·预期差解读",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "华尔街刚甩出一条新盘面：“Stocks making the biggest moves midday: Bloom Energy, Marvell ”（CNBC · 刚刚）\n​\n落到盘面上看定价才算数：标普500 报 7,401（+2.27%）、黄金 +2.80%，饼子 $BTC 现报 60,722（24h +4.2%），恐惧贪婪指数还在 12 泡着\n​\n落地那一下的恐慌或兴奋从来不是方向——利好推不动 61,479 就是弱，利空砸不穿 57,831 才是真承接，出结果前先不猜",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -6,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "27个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+2.27%",
+      "恐贪12",
+      "突发消息11条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394282546965422,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394282546965422?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T18:59:47.544Z",
+  "published_bj": "2026-12-02 02:59:47 BJ"
+}
