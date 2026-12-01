@@ -1,0 +1,42 @@
+{
+  "source": "auto_taker_flow_imbalance",
+  "detector": "taker_flow_imbalance",
+  "archetype": "trade_tape",
+  "category": "主动买卖比·主力市价流向",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安主流 1 小时合约主动买卖比（Taker Buy/Sell）刚拉出一轮分化，市价资金正在挑边站\n​\n主动吃单最硬的是 $SOL ，买卖比抬到 1.38（现价 73.20，24h +3.0%）\n​\n主动砸盘最重的是 $HYPE ，买卖比压到 0.65（现价 68.32），顺着主动资金配对强弱就行，逆着市价流硬扛没必要",
+  "ev": {
+    "score": 99,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 98,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动4.6%",
+      "18个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$SOL",
+    "$HYPE"
+  ],
+  "publish_result": {
+    "id": 394323165258490,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394323165258490?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T21:45:04.122Z",
+  "published_bj": "2026-12-02 05:45:04 BJ"
+}
