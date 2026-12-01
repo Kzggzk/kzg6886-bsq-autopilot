@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:24:41.100Z",
+  "updated_at": "2026-12-01T23:57:38.040Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
@@ -33,9 +33,9 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 2,
+    "defillama_protocol_rev": 3,
     "defillama_stablecoin_flow": -10,
-    "defillama_chain_tvl_rotation": -5,
+    "defillama_chain_tvl_rotation": -10,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
@@ -53,7 +53,7 @@
     },
     {
       "id": "394091281232398",
-      "views": 5180,
+      "views": 5194,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
