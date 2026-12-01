@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01T18:59:44.938Z",
-  "mature_sample_count": 118,
+  "updated_at": "2026-12-01T19:32:28.093Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 2,
   "theme_multipliers": {
-    "macro_equities": 1.6,
+    "macro_equities": 1.25,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
@@ -16,13 +16,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": 12,
+    "world_macro_crypto_divergence": 9,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": 5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 4,
-    "world_headline_desk_take": -6,
-    "session_liquidity_clock_delta": -6,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": -9,
+    "session_liquidity_clock_delta": -9,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": 4,
     "perp_spot_basis_arbitrage": -10,
@@ -30,15 +30,15 @@
     "neg_funding_basis": 5,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": 11,
+    "volume_dominance_bstocks": 7,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 0,
+    "defillama_protocol_rev": 1,
     "defillama_stablecoin_flow": -10,
     "defillama_chain_tvl_rotation": -5,
-    "cross_asset_macro_tape": 0
+    "cross_asset_macro_tape": -4
   },
   "recent_winners": [
     {
@@ -61,7 +61,7 @@
     },
     {
       "id": "394091281232398",
-      "views": 5134,
+      "views": 5141,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },

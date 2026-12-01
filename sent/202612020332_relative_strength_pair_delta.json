@@ -1,0 +1,43 @@
+{
+  "source": "auto_relative_strength_pair_delta",
+  "detector": "relative_strength_pair_delta",
+  "archetype": "ranking",
+  "category": "强弱配对Delta·多强空弱价差",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "主流币今天弹得极不均匀，$HYPE 跟 $XRP 的 24h 强弱直接拉开 3.6 个点，钱明显在挑没包袱的走\n​\n领跑的 $HYPE 报 68.91（24h +6.8%，费率 +0.0050%）；垫底的 $XRP 报 0.9579（24h +3.2%，多头账户却还挤着 73.8%）\n​\n大盘 $BTC 方向磨叽的时候，多 $HYPE 空 $XRP 的价差比裸赌单边划算——只要 $HYPE 回踩不破 63.75，强弱分化大概率继续走",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "27个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+2.29%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [
+    "$HYPE",
+    "$XRP",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394290586676559,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394290586676559?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T19:32:30.373Z",
+  "published_bj": "2026-12-02 03:32:30 BJ"
+}
