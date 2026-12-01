@@ -1,0 +1,42 @@
+{
+  "source": "auto_switch_callback_verdict",
+  "detector": "switch_callback_verdict",
+  "archetype": "trade_tape",
+  "category": "开关复盘·前帖兑现追踪",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "前面留的开关还在磨：$BTC 在 57,831–61,479 里来回晃，现价 59,567（较当时 -2.21%）\n​\n但把资金那条腿翻出来看，1h 主动买卖比 0.73、资金费率 +0.0024%、多头账户 70.7%，多空还在搁这各说各话\n​\n新开关重新划死：放量站稳 61,479 才算第二条腿齐，收盘再破 59,234 下面直接重新计价，没给答案前我先不赌方向",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 87,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394347661378504,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394347661378504?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T23:24:44.631Z",
+  "published_bj": "2026-12-02 07:24:44 BJ"
+}
