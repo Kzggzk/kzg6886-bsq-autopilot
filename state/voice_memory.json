@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:15:59.054Z",
+  "updated_at": "2026-12-01T03:26:10.614Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -21,7 +21,7 @@
     "world_macro_crypto_divergence": 12,
     "deribit_options_pain_delta": 2,
     "fng_extreme_positioning_delta": 5,
-    "oi_funding_snapshot_delta": -4,
+    "oi_funding_snapshot_delta": -3,
     "binance_official_event_alpha": 8,
     "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": -6,
@@ -57,7 +57,7 @@
     },
     {
       "id": "393030558640883",
-      "views": 8725,
+      "views": 8729,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     },
@@ -69,7 +69,7 @@
     },
     {
       "id": "393436632413030",
-      "views": 6104,
+      "views": 6105,
       "likes": 4,
       "snippet": "主流币里车最重的不是大饼，是 $SOL ：现价 70.43 美元（24h -1.39%），币安合约里高达 78.6% 的"
     }
