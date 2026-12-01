@@ -1,11 +1,11 @@
 {
-  "posts_since_last_chart": 2,
+  "posts_since_last_chart": 3,
   "detectors": {
     "defillama_protocol_rev": "2026-11-30T11:53:46.859Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
     "crowded_pos_funding_vs_spot": "2026-11-30T17:58:22.061Z",
     "world_macro_crypto_divergence": "2026-11-30T14:05:54.040Z",
-    "fng_extreme_positioning_delta": "2026-11-30T11:20:30.312Z",
+    "fng_extreme_positioning_delta": "2026-12-01T11:27:36.639Z",
     "ls_crowding_radar": "2026-12-01T09:45:04.169Z",
     "oi_funding_snapshot_delta": "2026-12-01T01:51:27.228Z",
     "perp_spot_basis_arbitrage": "2026-11-30T15:12:37.251Z",
@@ -84,12 +84,12 @@
   "tickers": {
     "$HYPE": "2026-11-30T23:50:25.737Z",
     "$TRX": "2026-11-30T11:53:46.859Z",
-    "$ETH": "2026-12-01T01:51:27.228Z",
+    "$ETH": "2026-12-01T11:27:36.639Z",
     "$CFG": "2026-11-29T05:35:13.139Z",
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-29T10:49:20.917Z",
-    "$BTC": "2026-12-01T09:10:47.232Z",
+    "$BTC": "2026-12-01T11:27:36.639Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
     "$NVDA": "2026-12-01T09:45:04.169Z",
     "$EVAA": "2026-12-01T09:45:04.169Z",
@@ -127,16 +127,16 @@
     "$IDOL": "2026-12-01T00:23:56.193Z",
     "$QTUM": "2026-12-01T10:53:43.409Z"
   },
-  "variant_cursor": 102,
+  "variant_cursor": 103,
   "last_6h_report_slot": "2026-12-01_H18",
   "last_switch": {
     "symbol": "BTCUSDT",
     "ticker": "$BTC",
-    "refPrice": 59452.9,
-    "levelHigh": 60631.5,
+    "refPrice": 61305.44091304,
+    "levelHigh": 61479,
     "levelLow": 57831,
-    "ts": "2026-12-01T00:56:48.388Z",
-    "postId": 394016392299934
+    "ts": "2026-12-01T11:27:36.639Z",
+    "postId": 394171418800419
   },
   "last_low_water_alert_at": "2026-12-01T06:45:27.023Z"
 }
