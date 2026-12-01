@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T06:45:22.510Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-01T07:09:20.968Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
@@ -51,7 +51,7 @@
     },
     {
       "id": "391969203952265",
-      "views": 9816,
+      "views": 9817,
       "likes": 8,
       "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
     },
@@ -63,7 +63,7 @@
     },
     {
       "id": "393012498773619",
-      "views": 6924,
+      "views": 6929,
       "likes": 3,
       "snippet": "刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然 ​ Te"
     },
