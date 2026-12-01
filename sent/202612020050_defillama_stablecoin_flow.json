@@ -1,0 +1,44 @@
+{
+  "source": "auto_defillama_stablecoin_flow",
+  "detector": "defillama_stablecoin_flow",
+  "archetype": "ranking",
+  "category": "链上真钱·稳定币流向榜",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜：市值超 5 亿的盘子合计 272.4B，近 30 日净流出 13.89B，背后藏着极其刺眼的分化\n​\nUSDS 30 日直接缩水 40.0%（现 3.84B），另一头 OUSD 逆势扩张 +17.6% 至 1.05B\n​\n开关很硬：$USDT（7日 -1.53B）和 $USDC 一天不从净流出切回净增发，饼子 $BTC 的反弹第二条腿就还是空话",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "ranking_or_div(+11)",
+      "catalyst_switch(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -5,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "29个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+2.32%",
+      "恐贪12",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [
+    "$USDT",
+    "$USDC",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394250895707913,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394250895707913?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T16:51:00.229Z",
+  "published_bj": "2026-12-02 00:51:00 BJ"
+}
