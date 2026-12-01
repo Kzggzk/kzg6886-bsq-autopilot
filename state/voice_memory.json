@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T06:09:14.861Z",
+  "updated_at": "2026-12-01T06:34:19.567Z",
   "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
@@ -57,7 +57,7 @@
     },
     {
       "id": "393030558640883",
-      "views": 8746,
+      "views": 8748,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     },
