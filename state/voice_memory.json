@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T21:45:00.873Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-01T21:45:49.896Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
@@ -16,7 +16,7 @@
     "switch_callback_verdict": -5,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
-    "fng_extreme_positioning_delta": 5,
+    "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
     "binance_official_event_alpha": -3,
     "world_headline_desk_take": -10,
