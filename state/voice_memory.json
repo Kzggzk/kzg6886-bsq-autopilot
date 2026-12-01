@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-01T02:25:01.478Z",
+  "updated_at": "2026-12-01T02:35:14.516Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
@@ -51,7 +51,7 @@
     },
     {
       "id": "391969203952265",
-      "views": 9815,
+      "views": 9816,
       "likes": 8,
       "snippet": "周一那条帖子留的开关今天给答案了，比特币周一冲到64500美元没站住，收盘吐回61190，现在59207美元，6万美元这"
     },
