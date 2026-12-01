@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 0,
+  "posts_since_last_chart": 1,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -8,7 +8,7 @@
     "fng_extreme_positioning_delta": "2026-12-01T11:27:36.639Z",
     "ls_crowding_radar": "2026-12-01T09:45:04.169Z",
     "oi_funding_snapshot_delta": "2026-12-01T01:51:27.228Z",
-    "perp_spot_basis_arbitrage": "2026-11-30T15:12:37.251Z",
+    "perp_spot_basis_arbitrage": "2026-12-01T15:45:34.975Z",
     "ag_01_us_bank_failure_fdic": "2026-11-29T05:50:02.718Z",
     "ag_02_btc_etf_record_578b": "2026-11-29T06:04:49.735Z",
     "ag_03_kraken_12028_btc_whale": "2026-11-29T06:31:26.789Z",
@@ -102,7 +102,7 @@
     "$SOL": "2026-12-01T13:06:50.763Z",
     "$BNB": "2026-12-01T09:10:47.232Z",
     "$ACE": "2026-12-01T10:53:43.409Z",
-    "$WLFI": "2026-11-30T00:30:21.623Z",
+    "$WLFI": "2026-12-01T15:45:34.975Z",
     "$MSTR": "2026-11-29T14:03:16.110Z",
     "$COIN": "2026-11-29T14:03:16.110Z",
     "$EIGEN": "2026-11-29T20:39:37.884Z",
@@ -121,13 +121,13 @@
     "$SOXL": "2026-12-01T13:06:50.763Z",
     "$VANA": "2026-11-30T17:58:22.061Z",
     "$BLUR": "2026-11-30T15:12:37.251Z",
-    "$EUL": "2026-11-30T17:24:51.893Z",
+    "$EUL": "2026-12-01T15:45:34.975Z",
     "$FIGHT": "2026-12-01T10:19:17.386Z",
     "$BTW": "2026-11-30T19:19:35.507Z",
     "$IDOL": "2026-12-01T00:23:56.193Z",
     "$QTUM": "2026-12-01T10:53:43.409Z"
   },
-  "variant_cursor": 109,
+  "variant_cursor": 110,
   "last_6h_report_slot": "2026-12-01_H18",
   "last_switch": {
     "symbol": "BTCUSDT",

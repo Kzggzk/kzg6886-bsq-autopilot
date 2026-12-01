@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T15:12:19.748Z",
+  "updated_at": "2026-12-01T15:45:34.186Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.02,
+    "fng_sentiment": 1.07,
     "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
@@ -25,7 +25,7 @@
     "world_headline_desk_take": -6,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": -1,
+    "intraday_reversal_delta_tape": 1,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": 5,
@@ -39,7 +39,7 @@
     "defillama_protocol_rev": 5,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
-    "cross_asset_macro_tape": 8
+    "cross_asset_macro_tape": 0
   },
   "recent_winners": [
     {
@@ -68,7 +68,7 @@
     },
     {
       "id": "393396848798724",
-      "views": 5868,
+      "views": 5869,
       "likes": 7,
       "snippet": "以太这边比大饼更憋屈：美国现货 $ETH ETF 周五再出 6,927 万美元，直接走出 9 连流出，贝莱德 ETHA "
     }

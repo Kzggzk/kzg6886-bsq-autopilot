@@ -1,0 +1,44 @@
+{
+  "source": "auto_perp_spot_basis_arbitrage",
+  "detector": "perp_spot_basis_arbitrage",
+  "archetype": "trade_tape",
+  "category": "期现基差劈叉·贴水升水套利",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "币安期现基差榜刷出明显错价：$EUL 永续报 1.103、现货报 1.128，期现贴水直接拉开到 -2.18%\n​\n同期 24h 合约换手 3.15 亿美元、资金费率 -0.2744%；排在旁边的 $WLFI 基差也挂在 -0.64%（24h +26.1%），合约盘和现货盘明显各玩各的\n​\n深贴水说明合约空头砸得比现货狠，往往卡着逼空反抽赔率——开关盯紧 $EUL 基差收敛前别逆着现货盘硬扛，低点锚定 0.9233",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 1,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "28个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.21%",
+      "VIX 20.4",
+      "恐贪12",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [
+    "$EUL",
+    "$WLFI"
+  ],
+  "publish_result": {
+    "id": 394234818060257,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394234818060257?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T15:45:34.975Z",
+  "published_bj": "2026-12-01 23:45:34 BJ"
+}
