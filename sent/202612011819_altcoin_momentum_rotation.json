@@ -1,0 +1,43 @@
+{
+  "source": "auto_altcoin_momentum_rotation",
+  "detector": "altcoin_momentum_rotation",
+  "archetype": "trade_tape",
+  "category": "活跃异动轮动·山寨量价结构",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "活跃换手榜里今天动静不小的还有 $FIGHT ：24h -10.6% 报 0.0133，币安合约直接干出 7.98 亿美元 成交额\n​\n从日内低点 0.0128 反抽了 +3.6%，但资金费率 +0.0930%，真承接还是死猫跳得看放量二次回踩\n​\n山寨高波动票开关只认两条线：放量站稳 0.0255 才看第二段加速，跌破 0.0128 直接放弃幻想",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -10,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动5.9%",
+      "22个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+6.29%",
+      "VIX 21.2",
+      "恐贪12",
+      "突发消息7条"
+    ]
+  },
+  "tickers": [
+    "$FIGHT"
+  ],
+  "publish_result": {
+    "id": 394154628241144,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394154628241144?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T10:19:17.385Z",
+  "published_bj": "2026-12-01 18:19:17 BJ"
+}
