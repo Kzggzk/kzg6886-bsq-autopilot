@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-01T12:46:39.019Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-01T12:56:44.498Z",
+  "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.39,
-    "etf_capital_flow": 0.65,
+    "fng_sentiment": 1.45,
+    "etf_capital_flow": 0.89,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -17,13 +17,13 @@
     "fng_sentiment"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -5,
+    "switch_callback_verdict": -3,
     "world_macro_crypto_divergence": 12,
     "deribit_options_pain_delta": 2,
-    "fng_extreme_positioning_delta": 5,
+    "fng_extreme_positioning_delta": 6,
     "oi_funding_snapshot_delta": -3,
-    "binance_official_event_alpha": 2,
-    "world_headline_desk_take": -6,
+    "binance_official_event_alpha": 3,
+    "world_headline_desk_take": -5,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": -10,
@@ -37,9 +37,9 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 5,
-    "defillama_stablecoin_flow": -5,
-    "defillama_chain_tvl_rotation": -5,
+    "defillama_protocol_rev": 2,
+    "defillama_stablecoin_flow": -2,
+    "defillama_chain_tvl_rotation": -2,
     "cross_asset_macro_tape": 8
   },
   "recent_winners": [
@@ -57,7 +57,7 @@
     },
     {
       "id": "393012498773619",
-      "views": 6930,
+      "views": 6931,
       "likes": 3,
       "snippet": "刚刷了 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事后，能持续印钞的现金牛一目了然 ​ Te"
     },
