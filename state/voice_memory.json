@@ -1,37 +1,36 @@
 {
-  "updated_at": "2026-12-01T15:45:34.186Z",
+  "updated_at": "2026-12-01T16:18:17.797Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
-    "options_deribit": 1.6,
-    "fng_sentiment": 1.07,
+    "options_deribit": 0.65,
+    "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "macro_equities",
-    "options_deribit"
+    "macro_equities"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": 12,
-    "deribit_options_pain_delta": 2,
-    "fng_extreme_positioning_delta": 8,
+    "world_macro_crypto_divergence": 8,
+    "deribit_options_pain_delta": -5,
+    "fng_extreme_positioning_delta": 5,
     "oi_funding_snapshot_delta": -3,
     "binance_official_event_alpha": 3,
     "world_headline_desk_take": -6,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": 1,
+    "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": 5,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": 5,
-    "volume_dominance_bstocks": 8,
+    "volume_dominance_bstocks": 9,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
@@ -50,7 +49,7 @@
     },
     {
       "id": "393030558640883",
-      "views": 8775,
+      "views": 8777,
       "likes": 4,
       "snippet": "70亿美元期权交割完了，饼子还是没站回6万。周五先冲62125美元，半小时砸到58719美元；现在59717美元，24小"
     },
