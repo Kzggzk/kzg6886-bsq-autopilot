@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 3,
+  "posts_since_last_chart": 4,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -68,7 +68,7 @@
     "world_headline_desk_take": "2026-12-01T06:45:27.024Z",
     "volume_dominance_bstocks": "2026-12-01T13:06:50.763Z",
     "intraday_reversal_delta_tape": "2026-12-01T13:41:25.282Z",
-    "cross_asset_macro_tape": "2026-11-30T14:39:29.972Z",
+    "cross_asset_macro_tape": "2026-12-01T14:39:32.276Z",
     "deribit_options_pain_delta": "2026-11-30T15:45:16.309Z",
     "defillama_stablecoin_flow": "2026-11-30T16:18:10.567Z",
     "altcoin_momentum_rotation": "2026-12-01T10:19:17.386Z",
@@ -89,12 +89,12 @@
     "$HAEDAL": "2026-11-28T05:53:21.865Z",
     "$PORTAL": "2026-11-28T07:22:55.314Z",
     "$BULLA": "2026-11-29T10:49:20.917Z",
-    "$BTC": "2026-12-01T14:15:51.814Z",
+    "$BTC": "2026-12-01T14:39:32.276Z",
     "$TLM": "2026-11-28T08:02:30.692Z",
-    "$NVDA": "2026-12-01T09:45:04.169Z",
+    "$NVDA": "2026-12-01T14:39:32.276Z",
     "$EVAA": "2026-12-01T09:45:04.169Z",
     "$MMT": "2026-11-29T10:49:20.917Z",
-    "$PAXG": "2026-11-30T14:39:29.972Z",
+    "$PAXG": "2026-12-01T14:39:32.276Z",
     "$XRP": "2026-11-30T04:21:43.368Z",
     "$USDT": "2026-11-30T16:18:10.567Z",
     "$USDC": "2026-11-30T16:18:10.567Z",
@@ -127,7 +127,7 @@
     "$IDOL": "2026-12-01T00:23:56.193Z",
     "$QTUM": "2026-12-01T10:53:43.409Z"
   },
-  "variant_cursor": 107,
+  "variant_cursor": 108,
   "last_6h_report_slot": "2026-12-01_H18",
   "last_switch": {
     "symbol": "BTCUSDT",

@@ -1,0 +1,45 @@
+{
+  "source": "auto_cross_asset_macro_tape",
+  "detector": "cross_asset_macro_tape",
+  "archetype": "macro",
+  "category": "跨资产风向·黄金vs芯片vs大饼",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "同一时刻拉平三条全球资金温度计，资金往哪边走一眼看穿\n​\n风险端 $NVDA 报 156.79（24h +5.6%，币安合约成交 18.84 亿美元），避险端黄金 $PAXG 稳在 3,623（+0.43%）\n​\n夹在中间的饼子 $BTC 现报 60,279（+1.7%）——芯片和黄金都不弱、大饼却还在磨，开关放 61,479 补涨确认与 57,831 破位失效",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_3(+12)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": 8,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "18个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+1.75%",
+      "VIX 21.0",
+      "恐贪12",
+      "突发消息15条"
+    ]
+  },
+  "tickers": [
+    "$NVDA",
+    "$PAXG",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394218586819983,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394218586819983?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T14:39:32.275Z",
+  "published_bj": "2026-12-01 22:39:32 BJ"
+}
