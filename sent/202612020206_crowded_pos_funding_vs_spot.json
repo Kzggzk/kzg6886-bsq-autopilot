@@ -1,0 +1,42 @@
+{
+  "source": "auto_crowded_pos_funding_vs_spot",
+  "detector": "crowded_pos_funding_vs_spot",
+  "archetype": "ranking",
+  "category": "涨幅榜解剖·费率体检",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆\n​\n$USELESS 24h 涨 23.1% 至 0.0967（合约成交 5500 万美元），资金费率却压在 +0.0050%，追高情绪克制\n​\n反观 $BULLA 资金费率飙到 +0.2327%（24h +7.4%，成交 2500 万美元），高正费率下多头太挤，我宁可看 $USELESS 回踩强弱也不去接高费率接力棒",
+  "ev": {
+    "score": 99,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "ranking_or_div(+11)",
+      "trade_prompt(+10)"
+    ]
+  },
+  "learned_boost": 5,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "22个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+2.27%",
+      "恐贪12",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [
+    "$USELESS",
+    "$BULLA"
+  ],
+  "publish_result": {
+    "id": 394269491209864,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394269491209864?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T18:06:40.115Z",
+  "published_bj": "2026-12-02 02:06:40 BJ"
+}
