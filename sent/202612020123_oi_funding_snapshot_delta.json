@@ -1,0 +1,43 @@
+{
+  "source": "auto_oi_funding_snapshot_delta",
+  "detector": "oi_funding_snapshot_delta",
+  "archetype": "trade_tape",
+  "category": "盘口二阶Delta·实时OI变化量",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "比 32 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 -0.17% 报 60,650，合约 OI 净减 10.1M 美元（-0.16%）\n​\n价格在晃但 OI 明显在撤，说明是平仓驱动不是增量资金进场，减仓拉出来的反弹持续性一向一般；同期 $ETH 变动 +0.00%（OI -2.5M）\n​\n开关看 57,831 和 61,479：哪边放量破就认哪边，中间晃悠先当噪音看",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -3,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动6.3%",
+      "20个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+2.13%",
+      "恐贪12",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [
+    "$BTC",
+    "$ETH"
+  ],
+  "publish_result": {
+    "id": 394258966102773,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394258966102773?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-01T17:23:50.505Z",
+  "published_bj": "2026-12-02 01:23:50 BJ"
+}

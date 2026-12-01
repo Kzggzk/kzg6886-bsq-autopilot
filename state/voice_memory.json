@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:51:51.584Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-01T17:23:45.697Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
@@ -16,11 +16,11 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": 10,
-    "deribit_options_pain_delta": -5,
+    "world_macro_crypto_divergence": 11,
+    "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": 5,
     "oi_funding_snapshot_delta": -3,
-    "binance_official_event_alpha": 3,
+    "binance_official_event_alpha": 4,
     "world_headline_desk_take": -6,
     "session_liquidity_clock_delta": -6,
     "relative_strength_pair_delta": -5,
@@ -30,12 +30,12 @@
     "neg_funding_basis": 5,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": 5,
-    "volume_dominance_bstocks": 9,
+    "volume_dominance_bstocks": 10,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": -1,
+    "defillama_protocol_rev": 0,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
     "cross_asset_macro_tape": 0
@@ -67,7 +67,7 @@
     },
     {
       "id": "394091281232398",
-      "views": 5086,
+      "views": 5102,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     }
