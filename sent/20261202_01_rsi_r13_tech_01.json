@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_01",
+  "detector": "ag_newsroom_rsi_r13_tech_01",
+  "archetype": "tech_ai",
+  "category": "china_chips",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "路透12月2日独家称，腾讯、阿里、字节正把部分2027年英伟达预算转向国产。腾讯原定明年至少花300亿元采租英伟达芯片，现拟将多达一半切给华为和燧原，阿里加码平头哥，字节续采华为与寒武纪。\n​\n预算回流不等于产能接得住。台积电收紧内地先进代工、中芯扩产受限，三家明年总资本开支反而可能放缓，阿里已提示或下调20GW机房目标。明年一季报就看总capex指引，盘子同步收缩的话，国产替代只是存量切盘。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "9个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息8条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394454761908818,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394454761908818?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T06:40:32.208Z",
+  "published_bj": "2026-12-02 14:40:32 BJ"
+}

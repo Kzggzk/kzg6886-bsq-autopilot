@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 20,
+  "posts_since_last_chart": 21,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -80,7 +80,8 @@
     "eth_btc_leverage_density": "2026-12-01T22:17:53.818Z",
     "defillama_chain_tvl_rotation": "2026-12-01T22:51:34.012Z",
     "oversold_capitulation_watch": "2026-12-02T00:30:36.969Z",
-    "ag_newsroom_desk2_01": "2026-12-02T05:45:05.985Z"
+    "ag_newsroom_desk2_01": "2026-12-02T05:45:05.985Z",
+    "ag_newsroom_rsi_r13_tech_01": "2026-12-02T06:40:32.209Z"
   },
   "tickers": {
     "$HYPE": "2026-12-02T03:23:45.098Z",
@@ -131,7 +132,7 @@
     "$KORU": "2026-12-01T20:38:23.100Z",
     "$ARIA": "2026-12-02T00:30:36.969Z"
   },
-  "variant_cursor": 129,
+  "variant_cursor": 130,
   "last_6h_report_slot": "2026-12-02_H12",
   "last_switch": {
     "symbol": "BTCUSDT",
