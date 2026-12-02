@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_07",
+  "detector": "ag_newsroom_rsi_r13_tech_07",
+  "archetype": "tech_ai",
+  "category": "robotics",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "商务部与海关总署发公告，路透报道12月29日起把部分足式及轮足机器人、一体化关节与训练控制软件列入两用出口管制，门槛划在无线电或卫星通信、时速20公里以上，或耐受55度至零下30度。\n​\n这是逐单许可制，真正卡产业链的不止整机，更是一体化关节与仿真代码，依赖中国关节的海外具身团队交期和合规成本都要抬升。离生效不到四周，就看细则落地如何界定三项门槛及本月抢出口力度。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.87%",
+      "恐贪12",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394594711246689,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394594711246689?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T16:09:59.526Z",
+  "published_bj": "2026-12-03 00:09:59 BJ"
+}
