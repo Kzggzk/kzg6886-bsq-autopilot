@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T08:52:52.404Z",
+  "updated_at": "2026-12-02T09:26:04.835Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,7 +41,7 @@
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5291,
+      "views": 5292,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
@@ -59,13 +59,13 @@
     },
     {
       "id": "393738881606258",
-      "views": 4043,
+      "views": 4046,
       "likes": 3,
       "snippet": "GTC今天开幕，勋子（黄仁勋）没上台；12月1日闭门问话没新料，折价继续收敛，有新料，AA-只是起步。 开幕地华盛顿罗纳"
     },
     {
       "id": "394212768592148",
-      "views": 3730,
+      "views": 3734,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     }

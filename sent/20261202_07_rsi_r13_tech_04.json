@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_04",
+  "detector": "ag_newsroom_rsi_r13_tech_04",
+  "archetype": "tech_ai",
+  "category": "us_tech_stocks",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "华尔街日报和彭博放风，SpaceX与特斯拉约3.5万亿美元全股票合并提速。特斯拉五天涨近两成至424.46美元，SpaceX反微跌，里昂把特斯拉目标价抬到520美元，却砍了其2027年汽车利润预期9%。\n​\n盘面把账算得很直白：特斯拉拿溢价就摊薄SpaceX权益，可SpaceX前三季481亿美元资本开支仅131亿靠现金流覆盖。12月3日股东大会并无合并表决，后续须过全体流通股超50%门槛，换股比例落地前先当悬案看。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 92,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394495449843579,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394495449843579?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T09:26:05.775Z",
+  "published_bj": "2026-12-02 17:26:05 BJ"
+}
