@@ -1,54 +1,27 @@
-# 🧠 @KZG6886 Antigravity Frontier Newsroom × 7×24 Pure-Cloud Autopilot
+# 🧠 @KZG6886 Human-First Anti-AI Newsroom (v6.0) × 7×24 Cloud Autopilot
 
-## 架构总览（“超级 Antigravity 算力大脑” + “永不断线云端巡航发布机”）
+## 核心原则（基于 364 条 @KZG6886 历史真帖实证校准）
+
+- **真实基线**：中位字数 **176 字**（p25=143, p75=227），**93% 不塞 `$TICKER`**，**92% 不写“开关”**，底色是 **「左达右饼」AI/半导体/美港股 + 全球普适热点 + 行业人物文化**，绝非 24 小时合约做单机器人。
+- **永久枪毙 JS 模板兜底**（`config.json`: `"allow_template_fallback": false`）：永不再发 0-token 的快照/费率/OI/英文 RSS 拼接模板帖。
+- **实证反 AI 味查杀器**（`src/gatekeeper.mjs` -> `computeAiSmellScore()`）：
+  - 回测 359 条历史真帖通过率 **97.8%**（均分 `3.6/100`）；
+  - 回测 12/01–12/02 机器人模板帖查杀率 **100%**（阈值 `max_ai_smell: 26`，编辑部内部要求 `<= 10`）。
+
+## 三层架构
 
 ```
-┌────────────────────────────────────────────────────────────────────────────┐
-│ TIER 1 · Antigravity 前沿多智能体编辑部（重度消耗 Antigravity 额度换极致内容质量）   │
-│                                                                            │
-│  [Desk 1: 宏观/央行/美股/地缘] ──┐                                           │
-│  [Desk 2: ETF/巨鲸/DAT/稳定币] ──┼─▶ [Desk 4: @KZG6886 语气审校 & 事实核验官]   │
-│  [Desk 3: 期权/解锁/公链/盘口] ──┘              │                             │
-│                                                ▼                             │
-│                        node src/ingest_editorial_batch.mjs                   │
-│                  （交错排班 · 48h去重 · 实时占位符干跑 · 配图校验）                │
-│                                                │                             │
-│                                     git push origin main                     │
-└────────────────────────────────────────────────┼─────────────────────────────┘
-                                                 ▼
-┌────────────────────────────────────────────────────────────────────────────┐
-│ TIER 2 · GitHub Public Cloud 5.2h 自我接力巡航（关电脑 365 天 0 停机，$0/月）    │
-│                                                                            │
-│  1. 每 23–34 分钟自动唤醒（40–60 帖/天安全档，触发 PENDING 自动刹车 32m）       │
-│  2. git pull 拉取最新 queue/*.json（第 1 优先级：🧠 Antigravity 前沿原创）     │
-│  3. 毫秒级实时水合 {{PRICE:BTC}} / {{CHG:BTC}} / {{OI:BTC}} / {{FUND:BTC}}    │
-│     / {{LS:BTC}} / {{FNG}} + thesisGuard 价格区间防过期校验                     │
-│  4. 若 queue/ 耗尽且配了 GEMINI/ANTHROPIC/OPENAI/OPENROUTER Key：            │
-│     自动切换第 2 优先级 🤖 云端 3-Pass 前沿大模型写作（src/llm_newsroom.mjs）   │
-│  5. 仅当无队列且无 Key（且 STRICT_LLM_ONLY != true）时回退 24 检测器云端雷达    │
-│  6. 每班 5.2h 结束前自动检查 queued 班次并自发接力（actions: write），0 秒无缝  │
-│  7. 实时回写 Issue #2（带引擎徽章+低水位预警）& 每6h Issue #1（含原创率审计）   │
-└────────────────────────────────────────────────────────────────────────────┘
+Tier 1 · Antigravity 4-Agent 反 AI 真人编辑部（kzg6886-antigravity-newsroom）
+  ├─ Desk 1：“左达” AI / 算力 / 半导体 / 美港股大厂（0 做单信号）
+  ├─ Desk 2：全球普适大热点 / 政经 / 宏观 / 商业社会（跳出币圈自嗨）
+  ├─ Desk 3：币圈人物与行业文化 / 真人闲聊“右饼”（仅极少量自然盘面观感）
+  └─ Desk 4：反 AI 毒舌行刑官（aiSmell <= 10、跨组去重、字数节奏打散）
+        │
+        ▼  node src/ingest_editorial_batch.mjs --append --hours 42 ...
+           git push origin main
+Tier 2 · GitHub Public Cloud 5.2h 自我接力巡航（40–60 帖/天安全档，0 秒断档）
+  ├─ 优先发 queue/*.json（毫秒级水合 {{PRICE:BTC}} 等实时占位符）
+  ├─ 若 queue/ 发空且配了 GEMINI / ANTHROPIC / OPENROUTER / OPENAI Key：
+  │   自动切换 src/llm_newsroom.mjs（3-Pass 真人样板 + 反 AI 味重写）
+  └─ 若 queue/ 发空且未配 Key：严格停发模板（allow_template_fallback: false）并在 Issue #2 发低水位补弹预警
 ```
-
-## 动态实时价格占位符（写 12–24 小时弹药永不过期）
-
-在 Antigravity 写入 `queue/*.json` 时，只要引用可能会漂移的实时币价/资金面数字，直接使用占位符，`src/auto_publish_cycle.mjs` 会在**真正发布的毫秒**拉取币安最新数据替换：
-
-- `{{PRICE:BTC}}` → 实时标记价（如 `59,465`、`70.43`、`0.0474`）
-- `{{CHG:BTC}}` → 24h 涨跌幅（如 `-0.7%`、`+3.6%`）
-- `{{OI:BTC}}` → 实时合约持仓额（如 `59.20亿美元`）
-- `{{FUND:BTC}}` → 实时资金费率（如 `+0.0049%`）
-- `{{LS:BTC}}` → 1h 多头账户占比（如 `75.3%`）
-- `{{TAKER:BTC}}` → 1h 主动买卖比（如 `0.61`）
-- `{{VOL:BTC}}` → 24h 成交额（如 `8.33亿美元`）
-- `{{FNG}}` → 实时恐贪指数（如 `11`）
-- `{{HEAT}}` → 实时市场热度（如 `84`）
-
-同时支持 `thesisGuard: { "symbol": "BTC", "minPrice": 53000, "maxPrice": 66000 }`：若发帖前行情大变突破有效区间，云端发布机自动丢弃该条过时判断，绝不发“事后诸葛亮”错价帖。
-
-## 日常超级用量操作方式
-
-1. **单次重装填（18–24 小时弹药）**：在 Antigravity 对话中并行起 3 个前沿研究 Desk + 1 个 KZG 语气毒舌审校官，产出 36–60 条零模板深度帖 + 定制黑金图，经 `node src/ingest_editorial_batch.mjs --append --hours 30 ...` 入库并 `git push`。
-2. **持续疯狂消耗额度 + 无人值守**：在 Antigravity 中直接输入 **`/goal`**（过夜/长周期无人值守巡检补弹药 + 复盘阅读量迭代选题）或 **`/teamwork`**（多智能体常驻编辑部协作）。
-3. **关机断网兜底**：哪怕用户关机休假 7 天，GitHub Actions 5.2h 接力巡航会先把 `queue/` 里的 Antigravity 原创弹药按热度发完，再无缝切换到 24 检测器云端实时引擎，全年稳保 60–90 帖/天。
