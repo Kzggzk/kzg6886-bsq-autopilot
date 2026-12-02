@@ -1,0 +1,42 @@
+{
+  "source": "auto_oi_funding_snapshot_delta",
+  "detector": "oi_funding_snapshot_delta",
+  "archetype": "trade_tape",
+  "category": "盘口二阶Delta·实时OI变化量",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "比 10 分钟前那份快照变动最扎眼的是 $HYPE ：价只动了 -0.49% 报 66.56，合约 OI 净减 1.8M 美元（-0.66%）\n​\n价格和持仓一起加速，说明真有资金在切方向，顺着新增筹码走比逆着猜顶底省心；同期 $BTC 变动 -0.08%（OI -6.2M）\n​\n开关看 66.49 和 72.18：哪边放量破就认哪边，中间晃悠先当噪音看",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_2(+10)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -10,
+  "market_heat": {
+    "score": 91,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息4条"
+    ]
+  },
+  "tickers": [
+    "$HYPE",
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394406399876502,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394406399876502?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T03:23:45.097Z",
+  "published_bj": "2026-12-02 11:23:45 BJ"
+}
