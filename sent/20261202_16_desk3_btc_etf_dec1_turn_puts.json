@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk3_btc_etf_dec1_turn_puts",
+  "detector": "ag_newsroom_desk3_btc_etf_dec1_turn_puts",
+  "archetype": "market",
+  "category": "资金流观察",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "11月比特币现货ETF失血严重：20个交易日里18天赎回，整月流掉62亿美元创纪录，光贝莱德IBIT一家占了约52亿，大饼单月挫23.1%，2022年6月以来最差\n​\n恐慌在11月30日顶到头：IBIT看跌期权成交接近看涨的5倍，78.5%权利金押在下跌保护上\n​\n12月1日初步数据冒出6300万美元申购，先给九连赎回（38.6亿）停了血。$BTC 还在 59,859 美元一带横着，IBIT连续两日停卖且价格站回6万，这轮筹码抛压才算卸完",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 91,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息15条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394562130540160,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394562130540160?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T13:57:25.244Z",
+  "published_bj": "2026-12-02 21:57:25 BJ"
+}
