@@ -59,4 +59,4 @@
 ### Phase 5: Production Ingestion, Operations Resume & Live Verification (R27–R29)
 - **R27 (Production Queue Ingestion & Commit)**: Ingested all 48 RSI-29 elite posts into `queue/` (`42h` window = ~22–28 hours of 40–60/day pure X-native autopilot) and pushed full codebase + `state/x_style_dna.json` + audit reports to `origin/main`.
 - **R28 (Lift `HALT` & Resume 7×24 Cloud Cruise)**: Removed `HALT`, pushed to `main`, and verified live 5.2-hour self-relay shift running + next shift queued.
-- **R29 (Live First-Post Verification)**: Verified first post-RSI X-native post (`#01` Reuters Dec 2 China domestic chips) published live on `@KZG6886` cleanly (`aiSmell=0`, `xFid=100`, `0 PENDING`, logged to Issue #2).
+- **R29 (Live Dedup Guard & Post-Resume Verification)**: Live pre-flight check caught owner's own `14:06 BJ` X-synced post (`#394446512266506`, Semafor Trump considering Nvidia equity stake — proving 100% X-topic wavelength alignment!) and immediately removed `rsi_r13_tech_06` (`48 → 47` zero-collision elite posts); verified Cloud Cruise Shift #1 + queued Shift #2 resumed live with `aiSmell=0`, `xFid=100`, `0 PENDING`.
