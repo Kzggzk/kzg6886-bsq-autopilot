@@ -155,6 +155,8 @@ while (Date.now() < DEADLINE_MS - 90 * 1000 && publishedCount < MAX_POSTS) {
     sleepMin = Math.max(1.5, gap - elapsed + 0.7);
   } else if (evt?.event === "skipped_24h_cap") {
     sleepMin = 18;
+  } else if (evt?.event === "skipped_anti_ai_no_template_fallback" || evt?.event === "skipped_strict_llm_only") {
+    sleepMin = 5;
   } else if (evt?.event === "no_candidate_passed") {
     sleepMin = 10;
   } else if (res.status !== 0) {
