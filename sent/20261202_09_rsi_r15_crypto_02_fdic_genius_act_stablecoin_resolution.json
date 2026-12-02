@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_02_fdic_genius_act_stablecoin_resolution",
+  "detector": "ag_newsroom_rsi_r15_crypto_02_fdic_genius_act_stablecoin_resolution",
+  "archetype": "industry",
+  "category": "美国监管",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "FDIC主席Hill 12月1日向众议院交了书面证词，给明年1月生效的GENIUS法案划了红线：合规稳定币须1:1配高流动性储备，且储备存款不向持币人穿透享有存款保险。\n​\n卡壳的是第11(g)条：无保险国民银行发稳定币若出事归FDIC清算，费用谁出没写死。Hill明确绝不动用传统银行存款保险基金兜底，催国会修法；若清算成本改由发行商预缴，银行系稳定币明年落地后的利差会被直接压薄。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息11条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394511768829000,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394511768829000?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T10:32:29.906Z",
+  "published_bj": "2026-12-02 18:32:29 BJ"
+}
