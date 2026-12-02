@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk3_binance_dust_23500_freeze",
+  "detector": "ag_newsroom_desk3_binance_dust_23500_freeze",
+  "archetype": "industry",
+  "category": "行业安全",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "23500个涉案比特币地址，全收到了一笔币安通过律所发来的粉尘转账。他们用OP_RETURN把阿布扎比法庭的全球冻结令直接写进链上，中英韩三语送达，总手续费只花了约1100美元。\n​\n这些钱包里躺着21543枚BTC，法官维持了6周归还期限并批准去新加坡执行，全行业累计冻结追回已到约28.6亿美元，这批币想进合规渠道变现基本焊死了。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+2.65%",
+      "恐贪12",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394586544666405,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394586544666405?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T15:36:45.725Z",
+  "published_bj": "2026-12-02 23:36:45 BJ"
+}
