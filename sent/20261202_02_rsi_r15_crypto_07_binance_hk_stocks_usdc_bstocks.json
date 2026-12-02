@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_07_binance_hk_stocks_usdc_bstocks",
+  "detector": "ag_newsroom_rsi_r15_crypto_07_binance_hk_stocks_usdc_bstocks",
+  "archetype": "industry",
+  "category": "交易所与代币化",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "彭博和币安公告确认，12月1日起向合资格海外用户开放超1000只港股及ETF的USDC直接交易（不含香港居民），免港股券商户、股息发USDC，并上线5美元起投、全天候交易的HK bStocks。\n​\n币安研究院披露的6月美股bStocks账本很直观：145天规模破15亿美元，93%是碎股单，56%在盘外成交，70%来自新兴市场。\n​\n零挂单费补贴刚延到12月31日，明年1月退坡后看成交份额能不能留住才算真验货",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 91,
+    "regime": "hot",
+    "drivers": [
+      "8个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394462970209789,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394462970209789?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T07:13:56.178Z",
+  "published_bj": "2026-12-02 15:13:56 BJ"
+}

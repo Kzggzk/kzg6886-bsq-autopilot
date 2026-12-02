@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T06:40:31.273Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-02T07:13:55.413Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -47,7 +47,7 @@
     },
     {
       "id": "394091281232398",
-      "views": 5282,
+      "views": 5285,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
