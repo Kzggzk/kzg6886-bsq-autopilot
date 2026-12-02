@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk3_hk_legco_bill_dec2",
+  "detector": "ag_newsroom_desk3_hk_legco_bill_dec2",
+  "archetype": "industry",
+  "category": "亚洲监管",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "香港立法会12月2日首读《虚拟资产服务修订草案》，把交易所之外的场外交易、投顾、资管和托管全收进SFC牌照体系，连银行也得登记。\n​\n法案最硬的一刀是没留任何过渡期，没有“当作获发牌”豁免，老机构申请期间也拿不到临时通行证。场外监管套利通道一次性切断，后续就看二读审议会不会补缓冲条款，不松口份额只会向持牌大机构集中。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 88,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.78%",
+      "恐贪12",
+      "突发消息8条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394690413229221,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394690413229221?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T22:39:24.282Z",
+  "published_bj": "2026-12-03 06:39:24 BJ"
+}
