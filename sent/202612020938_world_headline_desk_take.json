@@ -1,0 +1,41 @@
+{
+  "source": "auto_world_headline_desk_take",
+  "detector": "world_headline_desk_take",
+  "archetype": "macro",
+  "category": "全球头条交易台·预期差解读",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "宏观这边刚冒出新变量：“U.S. Senate committee signs off on Trump's SEC picks on way to”（CoinDesk · 3.3h 前）\n​\n落到盘面上看定价才算数：标普500 报 7,404（+2.31%）、黄金 +2.20%，饼子 $BTC 现报 59,748（24h +0.6%），恐惧贪婪指数还在 12 泡着\n​\n落地那一下的恐慌或兴奋从来不是方向——利好推不动 61,479 就是弱，利空砸不穿 59,244 才是真承接，出结果前先不猜",
+  "ev": {
+    "score": 100,
+    "reasons": [
+      "len_knife(+12)",
+      "zwsp(+10)",
+      "tickers_1(+8)",
+      "catalyst_switch(+10)",
+      "trade_prompt(+10)",
+      "kzg_voice(+6)"
+    ]
+  },
+  "learned_boost": -10,
+  "market_heat": {
+    "score": 88,
+    "regime": "hot",
+    "drivers": [
+      "15个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [
+    "$BTC"
+  ],
+  "publish_result": {
+    "id": 394380601775980,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394380601775980?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T01:38:46.722Z",
+  "published_bj": "2026-12-02 09:38:46 BJ"
+}
