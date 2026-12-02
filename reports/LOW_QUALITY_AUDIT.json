@@ -1,0 +1,1729 @@
+{
+  "generated_at": "2026-12-02T05:53:51.779Z",
+  "total_our_live_checked": 128,
+  "total_low_quality": 108,
+  "tier1_under_100_views": 59,
+  "tier2_100_to_300_views": 14,
+  "tier3_high_ai_or_fc_flag": 35,
+  "items": [
+    {
+      "id": "393939359761736",
+      "bj": "12-01 03:43",
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 196,
+      "snip": "北京时间 03:43，正卡在美盘主力换手时段：饼子 $BTC 报 58,171（日内振幅 4.5%）",
+      "url": "https://www.binance.com/zh-CN/square/post/393939359761736"
+    },
+    {
+      "id": "393927509481290",
+      "bj": "12-01 02:55",
+      "views": 23,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 81,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 216,
+      "snip": "主流币今天弹得极不均匀，$HYPE 跟 $BTC 的 24h 强弱直接拉开 1.7 个点，钱明显在挑",
+      "url": "https://www.binance.com/zh-CN/square/post/393927509481290"
+    },
+    {
+      "id": "394282546965422",
+      "bj": "12-02 02:59",
+      "views": 24,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 100,
+      "flags": [
+        "bot_template_opener(+55)",
+        "raw_english_rss_quote(+40)",
+        "em_dash_1(+6)"
+      ],
+      "len": 240,
+      "snip": "华尔街刚甩出一条新盘面：“Stocks making the biggest moves midda",
+      "url": "https://www.binance.com/zh-CN/square/post/394282546965422"
+    },
+    {
+      "id": "394242862140974",
+      "bj": "12-02 00:18",
+      "views": 25,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 0,
+      "flags": [],
+      "len": 228,
+      "snip": "Deribit 上 $BTC 期权总持仓堆到 $22.53B（看涨 202,389 枚、看跌 162",
+      "url": "https://www.binance.com/zh-CN/square/post/394242862140974"
+    },
+    {
+      "id": "394323165258490",
+      "bj": "12-02 05:45",
+      "views": 26,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 63,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_dense(+8)"
+      ],
+      "len": 158,
+      "snip": "币安主流 1 小时合约主动买卖比（Taker Buy/Sell）刚拉出一轮分化，市价资金正在挑边站 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394323165258490"
+    },
+    {
+      "id": "393542431036031",
+      "bj": "11-30 00:48",
+      "views": 26,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 0,
+      "flags": [],
+      "len": 300,
+      "snip": "美盘现货冷得吓人：Coinbase相对离岸 $USDT 的 $BTC 溢价指数已连着80多天趴在负值",
+      "url": "https://www.binance.com/zh-CN/square/post/393542431036031"
+    },
+    {
+      "id": "394331233091555",
+      "bj": "12-02 06:17",
+      "views": 27,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 221,
+      "snip": "币安实时持仓有个很刺眼的比例：$BTC 合约 OI 61.66 亿美元，$ETH 合约 OI 却干到",
+      "url": "https://www.binance.com/zh-CN/square/post/394331233091555"
+    },
+    {
+      "id": "393967464322637",
+      "bj": "12-01 05:37",
+      "views": 28,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 63,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_dense(+8)"
+      ],
+      "len": 158,
+      "snip": "币安主流 1 小时合约主动买卖比（Taker Buy/Sell）刚拉出一轮分化，市价资金正在挑边站 ",
+      "url": "https://www.binance.com/zh-CN/square/post/393967464322637"
+    },
+    {
+      "id": "393591203518388",
+      "bj": "11-30 04:06",
+      "views": 29,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 0,
+      "flags": [],
+      "len": 296,
+      "snip": "周五东亚盘情绪一把点着：国常会明确强化中央汇金等长期资金稳市，上证涨3.7%、沪深300涨4.2%、",
+      "url": "https://www.binance.com/zh-CN/square/post/393591203518388"
+    },
+    {
+      "id": "393888933666903",
+      "bj": "12-01 00:18",
+      "views": 30,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "bot_cliche:我刚拉了(+18)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 205,
+      "snip": "我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜：市值超 5 亿的盘子合计 272.",
+      "url": "https://www.binance.com/zh-CN/square/post/393888933666903"
+    },
+    {
+      "id": "394347661378504",
+      "bj": "12-02 07:24",
+      "views": 35,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 100,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:资金那条腿(+18)",
+        "bot_cliche:先不赌方向(+18)",
+        "4dec_api_vomit(+20)",
+        "switch_overuse(+20)"
+      ],
+      "len": 182,
+      "snip": "前面留的开关还在磨：$BTC 在 57,831–61,479 里来回晃，现价 59,567（较当时 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394347661378504"
+    },
+    {
+      "id": "394258966102773",
+      "bj": "12-02 01:23",
+      "views": 35,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 73,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)"
+      ],
+      "len": 188,
+      "snip": "比 32 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 -0.17% 报 60,650，合约 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394258966102773"
+    },
+    {
+      "id": "394250895707913",
+      "bj": "12-02 00:51",
+      "views": 36,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "bot_cliche:我刚拉了(+18)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 204,
+      "snip": "我刚拉了一遍 DefiLlama 美元稳定币 30 日资金流向榜：市值超 5 亿的盘子合计 272.",
+      "url": "https://www.binance.com/zh-CN/square/post/394250895707913"
+    },
+    {
+      "id": "394218586819983",
+      "bj": "12-01 22:39",
+      "views": 38,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 83,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 180,
+      "snip": "同一时刻拉平三条全球资金温度计，资金往哪边走一眼看穿 ​ 风险端 $NVDA 报 156.79（24",
+      "url": "https://www.binance.com/zh-CN/square/post/394218586819983"
+    },
+    {
+      "id": "393607444183723",
+      "bj": "11-30 05:12",
+      "views": 40,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 18,
+      "flags": [
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 314,
+      "snip": "恐惧贪婪指数掉到 11 极度恐慌，可Galaxy刚扒出的Q3 13F底牌显示华尔街筹码已经大换血：申",
+      "url": "https://www.binance.com/zh-CN/square/post/393607444183723"
+    },
+    {
+      "id": "393991909969925",
+      "bj": "12-01 07:17",
+      "views": 42,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 63,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_dense(+8)"
+      ],
+      "len": 177,
+      "snip": "北京时间 07:17，正卡在美盘尾盘切亚洲盘的低流动性真空期：饼子 $BTC 报 59,660（日内",
+      "url": "https://www.binance.com/zh-CN/square/post/393991909969925"
+    },
+    {
+      "id": "393489825907689",
+      "bj": "11-29 21:14",
+      "views": 42,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 38,
+      "flags": [
+        "bot_cliche:情绪盘(+18)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 296,
+      "snip": "CryptoQuant 刚报出单日超 2,830 亿枚 SHIB 从中心化交易所提走，按老剧本这该算",
+      "url": "https://www.binance.com/zh-CN/square/post/393489825907689"
+    },
+    {
+      "id": "393799700125879",
+      "bj": "11-30 18:15",
+      "views": 43,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 218,
+      "snip": "外盘和加密今天走得贴身，标普500 报 7,297（+1.70%）、纳指 +1.05%，$BTC 报",
+      "url": "https://www.binance.com/zh-CN/square/post/393799700125879"
+    },
+    {
+      "id": "393478146430521",
+      "bj": "11-29 20:26",
+      "views": 43,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 6,
+      "flags": [
+        "em_dash_1(+6)"
+      ],
+      "len": 273,
+      "snip": "宏观这边又冒出一条压制风险资产的暗线：中东冲突升级开始动摇市场原本押注的“原油供应过剩”剧本，WTI",
+      "url": "https://www.binance.com/zh-CN/square/post/393478146430521"
+    },
+    {
+      "id": "393880847111732",
+      "bj": "11-30 23:45",
+      "views": 43,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 0,
+      "flags": [],
+      "len": 230,
+      "snip": "Deribit 上 $BTC 期权总持仓堆到 $20.62B（看涨 191,197 枚、看跌 154",
+      "url": "https://www.binance.com/zh-CN/square/post/393880847111732"
+    },
+    {
+      "id": "394355767417921",
+      "bj": "12-02 07:57",
+      "views": 45,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 79,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)",
+        "em_dash_1(+6)"
+      ],
+      "len": 198,
+      "snip": "比 33 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 +0.14% 报 59,647，合约 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394355767417921"
+    },
+    {
+      "id": "393959265455484",
+      "bj": "12-01 05:04",
+      "views": 46,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 79,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)",
+        "em_dash_1(+6)"
+      ],
+      "len": 194,
+      "snip": "比 9 分钟前那份快照变动最扎眼的是 $ETH ：价只动了 +0.35% 报 1,638，合约 OI",
+      "url": "https://www.binance.com/zh-CN/square/post/393959265455484"
+    },
+    {
+      "id": "393815778097906",
+      "bj": "11-30 19:20",
+      "views": 47,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 221,
+      "snip": "恐惧贪婪指数掉到 19（Extreme Fear），较昨天 +8、比 7 天前弹了 +8 点；全网加",
+      "url": "https://www.binance.com/zh-CN/square/post/393815778097906"
+    },
+    {
+      "id": "393526164221721",
+      "bj": "11-29 23:42",
+      "views": 47,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 36,
+      "flags": [
+        "bot_cliche:盘口拆开很扎眼(+18)",
+        "bot_cliche:刚拉了一遍(+18)"
+      ],
+      "len": 310,
+      "snip": "刚拉了一遍Deribit期权链，饼子 $BTC 月底交割完立马打出罕见波动率倒挂：下周12月4日平值",
+      "url": "https://www.binance.com/zh-CN/square/post/393526164221721"
+    },
+    {
+      "id": "393583194278092",
+      "bj": "11-30 03:34",
+      "views": 47,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 20,
+      "flags": [
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 305,
+      "snip": "算了一笔硬账，$HYPE 下周撞上两股正面对撞的催化：12月1日富兰克林将其纳入指数ETF（EZPZ",
+      "url": "https://www.binance.com/zh-CN/square/post/393583194278092"
+    },
+    {
+      "id": "394315025017151",
+      "bj": "12-02 05:11",
+      "views": 49,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 160,
+      "snip": "活跃换手榜里今天动静不小的还有 $BTW ：24h +33.9% 报 2.371，币安合约直接干出 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394315025017151"
+    },
+    {
+      "id": "393647973074445",
+      "bj": "11-30 07:57",
+      "views": 49,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 46,
+      "flags": [
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 308,
+      "snip": "科技股周五弹得挺凶，可11月25–26日两条机构警报没几个人细看：三季度超大云厂AI资本开支冲到2,",
+      "url": "https://www.binance.com/zh-CN/square/post/393647973074445"
+    },
+    {
+      "id": "393864682885794",
+      "bj": "11-30 22:39",
+      "views": 50,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 83,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 180,
+      "snip": "同一时刻拉平三条全球资金温度计，资金往哪边走一眼看穿 ​ 风险端 $NVDA 报 148.42（24",
+      "url": "https://www.binance.com/zh-CN/square/post/393864682885794"
+    },
+    {
+      "id": "394298749501674",
+      "bj": "12-02 04:05",
+      "views": 51,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 170,
+      "snip": "活跃换手榜里今天动静不小的还有 $ZEC ：24h +12.8% 报 864.89，币安合约直接干出",
+      "url": "https://www.binance.com/zh-CN/square/post/394298749501674"
+    },
+    {
+      "id": "393983747526512",
+      "bj": "12-01 06:43",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 77,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 171,
+      "snip": "除以太坊外，全链真正还锁着大钱的公链梯队其实越来越集中 ​ DefiLlama 实时 TVL 前排分",
+      "url": "https://www.binance.com/zh-CN/square/post/393983747526512"
+    },
+    {
+      "id": "394269491209864",
+      "bj": "12-02 02:06",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 188,
+      "snip": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆 ​ $USELESS 24h 涨 23.",
+      "url": "https://www.binance.com/zh-CN/square/post/394269491209864"
+    },
+    {
+      "id": "393975670630333",
+      "bj": "12-01 06:11",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 221,
+      "snip": "币安实时持仓有个很刺眼的比例：$BTC 合约 OI 63.05 亿美元，$ETH 合约 OI 却干到",
+      "url": "https://www.binance.com/zh-CN/square/post/393975670630333"
+    },
+    {
+      "id": "393807711233337",
+      "bj": "11-30 18:47",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 61,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)"
+      ],
+      "len": 200,
+      "snip": "币安合约资金费率榜刷出极端负值，$YB 直接跌穿 -0.258%（现价 0.0735，24h +24",
+      "url": "https://www.binance.com/zh-CN/square/post/393807711233337"
+    },
+    {
+      "id": "393615533688847",
+      "bj": "11-30 05:45",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 0,
+      "flags": [],
+      "len": 306,
+      "snip": "$SUI 这周撞上双重节点：明天12月1日迎来1,297万枚悬崖解锁（约850万美元、占流通0.3%",
+      "url": "https://www.binance.com/zh-CN/square/post/393615533688847"
+    },
+    {
+      "id": "394290586676559",
+      "bj": "12-02 03:32",
+      "views": 53,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 100,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 216,
+      "snip": "主流币今天弹得极不均匀，$HYPE 跟 $XRP 的 24h 强弱直接拉开 3.6 个点，钱明显在挑",
+      "url": "https://www.binance.com/zh-CN/square/post/394290586676559"
+    },
+    {
+      "id": "393599294489632",
+      "bj": "11-30 04:39",
+      "views": 53,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 58,
+      "flags": [
+        "bot_cliche:扫一眼(+18)",
+        "cashtag_spam_3(+22)",
+        "pct_stuffing_8(+18)"
+      ],
+      "len": 300,
+      "snip": "扫一眼未来7天悬崖解锁榜，DefiLlama统计全网释放1.87亿美元，拿币安永续多空比一对照，盘口",
+      "url": "https://www.binance.com/zh-CN/square/post/393599294489632"
+    },
+    {
+      "id": "393839981457700",
+      "bj": "11-30 20:58",
+      "views": 54,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 77,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 205,
+      "snip": "币安合约 24h 成交前十里，美股和大宗标的直接抢走 4 个席位，合计干出 74.20 亿美元 换手",
+      "url": "https://www.binance.com/zh-CN/square/post/393839981457700"
+    },
+    {
+      "id": "393448387314187",
+      "bj": "11-29 18:25",
+      "views": 54,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 22,
+      "flags": [
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 298,
+      "snip": "公链真实资金座次刚换位了：DefiLlama 实时 TVL 显示，Base 以 46.01 亿美元正",
+      "url": "https://www.binance.com/zh-CN/square/post/393448387314187"
+    },
+    {
+      "id": "393783172076894",
+      "bj": "11-30 17:07",
+      "views": 57,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 66,
+      "flags": [
+        "raw_english_rss_quote(+40)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 250,
+      "snip": "币安官方 刚刚发了条新公告（Latest Binance News）：“From Wall Stre",
+      "url": "https://www.binance.com/zh-CN/square/post/393783172076894"
+    },
+    {
+      "id": "394226681546372",
+      "bj": "12-01 23:12",
+      "views": 58,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 218,
+      "snip": "外盘和加密今天走得贴身，标普500 报 7,375（+1.91%）、纳指 +2.18%，$BTC 报",
+      "url": "https://www.binance.com/zh-CN/square/post/394226681546372"
+    },
+    {
+      "id": "393534185079034",
+      "bj": "11-30 00:14",
+      "views": 60,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 0,
+      "flags": [],
+      "len": 302,
+      "snip": "亚洲周一第一颗雷明早9:05落地：日央行行长植田和男发声，美元兑日元顶在159.52，离160干预红",
+      "url": "https://www.binance.com/zh-CN/square/post/393534185079034"
+    },
+    {
+      "id": "393766993627503",
+      "bj": "11-30 16:01",
+      "views": 61,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 20,
+      "flags": [
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 317,
+      "snip": "去中心化AI龙头Bittensor 11月下旬甩出大改：Opentensor基金会将子网上限从128",
+      "url": "https://www.binance.com/zh-CN/square/post/393766993627503"
+    },
+    {
+      "id": "393460241902439",
+      "bj": "11-29 19:13",
+      "views": 62,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 18,
+      "flags": [
+        "bot_cliche:被动挨打位置(+18)"
+      ],
+      "len": 238,
+      "snip": "币安盘口刚拉出一个非常经典的逼空结构：$ACE 24h 逆势上涨 +5.7% 报 0.0790，成交",
+      "url": "https://www.binance.com/zh-CN/square/post/393460241902439"
+    },
+    {
+      "id": "393951189227442",
+      "bj": "12-01 04:31",
+      "views": 63,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 46,
+      "flags": [
+        "raw_english_rss_quote(+40)",
+        "em_dash_1(+6)"
+      ],
+      "len": 238,
+      "snip": "外盘刚刷到一条消息：“Anthropic climbs above $100 for first t",
+      "url": "https://www.binance.com/zh-CN/square/post/393951189227442"
+    },
+    {
+      "id": "393913556737224",
+      "bj": "12-01 01:58",
+      "views": 64,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 185,
+      "snip": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆 ​ $VANA 24h 涨 18.9% ",
+      "url": "https://www.binance.com/zh-CN/square/post/393913556737224"
+    },
+    {
+      "id": "393945341200151",
+      "bj": "12-01 04:07",
+      "views": 67,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 200,
+      "snip": "全网都在盯饼子，币安山寨合约里换手最猛的暗流其实在 $FIGHT ：24h 成交冲到 11.52 亿",
+      "url": "https://www.binance.com/zh-CN/square/post/393945341200151"
+    },
+    {
+      "id": "394000079315173",
+      "bj": "12-01 07:50",
+      "views": 69,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 168,
+      "snip": "$HYPE 从日内低点 63.53 拉回来 +7.0%，现价 67.95（24h +4.0%），离日",
+      "url": "https://www.binance.com/zh-CN/square/post/394000079315173"
+    },
+    {
+      "id": "394234818060257",
+      "bj": "12-01 23:45",
+      "views": 70,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 99,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:开关盯紧(+18)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 207,
+      "snip": "币安期现基差榜刷出明显错价：$EUL 永续报 1.103、现货报 1.128，期现贴水直接拉开到 -",
+      "url": "https://www.binance.com/zh-CN/square/post/394234818060257"
+    },
+    {
+      "id": "393921707095154",
+      "bj": "12-01 02:31",
+      "views": 76,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 76,
+      "flags": [
+        "bot_cliche:资金那条腿(+18)",
+        "bot_cliche:先不赌方向(+18)",
+        "4dec_api_vomit(+20)",
+        "switch_overuse(+20)"
+      ],
+      "len": 186,
+      "snip": "前面留的开关今天给答案了：$BTC 还是没守住 58,424，直接掉到 58,399（较当时 -0.",
+      "url": "https://www.binance.com/zh-CN/square/post/393921707095154"
+    },
+    {
+      "id": "393933518415303",
+      "bj": "12-01 03:19",
+      "views": 76,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 165,
+      "snip": "活跃换手榜里今天动静不小的还有 $BTW ：24h +22.0% 报 1.752，币安合约直接干出 ",
+      "url": "https://www.binance.com/zh-CN/square/post/393933518415303"
+    },
+    {
+      "id": "393466070014616",
+      "bj": "11-29 19:37",
+      "views": 77,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 6,
+      "flags": [
+        "em_dash_1(+6)"
+      ],
+      "len": 283,
+      "snip": "币圈最硬的印钞机刚又出手了：Tether 在扛过 87% 的回撤后，再次逆势加仓 1,000 万美元",
+      "url": "https://www.binance.com/zh-CN/square/post/393466070014616"
+    },
+    {
+      "id": "393848241868137",
+      "bj": "11-30 21:32",
+      "views": 83,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 170,
+      "snip": "$HYPE 从日内低点 63.14 拉回来 +3.1%，现价 65.08（24h +1.9%），离日",
+      "url": "https://www.binance.com/zh-CN/square/post/393848241868137"
+    },
+    {
+      "id": "393872822838733",
+      "bj": "11-30 23:12",
+      "views": 85,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 99,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:开关盯紧(+18)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 211,
+      "snip": "币安期现基差榜刷出明显错价：$VANA 永续报 0.7174、现货报 0.7740，期现贴水直接拉开",
+      "url": "https://www.binance.com/zh-CN/square/post/393872822838733"
+    },
+    {
+      "id": "393791450410161",
+      "bj": "11-30 17:41",
+      "views": 86,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 187,
+      "snip": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大 ​ 最挤的多头在 $NVDA ：高达 83.",
+      "url": "https://www.binance.com/zh-CN/square/post/393791450410161"
+    },
+    {
+      "id": "393558841440767",
+      "bj": "11-30 01:55",
+      "views": 90,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 22,
+      "flags": [
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 311,
+      "snip": "华尔街新山寨现货ETF正挨寒流：11月25日美股 $HYPE 与 $ZEC 基金单日共流出398万美",
+      "url": "https://www.binance.com/zh-CN/square/post/393558841440767"
+    },
+    {
+      "id": "394306777080044",
+      "bj": "12-02 04:38",
+      "views": 95,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 159,
+      "snip": "全网都在盯饼子，币安山寨合约里换手最猛的暗流其实在 $KORU ：24h 成交冲到 9.51 亿美元",
+      "url": "https://www.binance.com/zh-CN/square/post/394306777080044"
+    },
+    {
+      "id": "394339507797577",
+      "bj": "12-02 06:51",
+      "views": 98,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 77,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 170,
+      "snip": "除以太坊外，全链真正还锁着大钱的公链梯队其实越来越集中 ​ DefiLlama 实时 TVL 前排分",
+      "url": "https://www.binance.com/zh-CN/square/post/394339507797577"
+    },
+    {
+      "id": "393442583773866",
+      "bj": "11-29 18:01",
+      "views": 98,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 73,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:纯故事币(+18)"
+      ],
+      "len": 334,
+      "snip": "翻了一遍 DefiLlama 本周全链真实协议净收入，应用层出现了一个很扎眼的剪刀差：Hyperli",
+      "url": "https://www.binance.com/zh-CN/square/post/393442583773866"
+    },
+    {
+      "id": "393761001439775",
+      "bj": "11-30 15:37",
+      "views": 99,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "cashtag_spam_3(+22)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 316,
+      "snip": "五天内美国监管和头部所同时给储备划出硬红线：11月23日CFTC 26-31号指引允许衍生品所与清算",
+      "url": "https://www.binance.com/zh-CN/square/post/393761001439775"
+    },
+    {
+      "id": "393856425643221",
+      "bj": "11-30 22:05",
+      "views": 101,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 218,
+      "snip": "美股已经先走了，标普500 站上 7,297（+1.70%）、道指 +3.42%，饼子 $BTC 却",
+      "url": "https://www.binance.com/zh-CN/square/post/393856425643221"
+    },
+    {
+      "id": "393823955952625",
+      "bj": "11-30 19:53",
+      "views": 101,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "bot_cliche:我刚拉了(+18)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 259,
+      "snip": "我刚拉了一遍 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事，能持续印钞的",
+      "url": "https://www.binance.com/zh-CN/square/post/393823955952625"
+    },
+    {
+      "id": "393575046977292",
+      "bj": "11-30 03:00",
+      "views": 101,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 0,
+      "flags": [],
+      "len": 312,
+      "snip": "比特币算力刚现2021年来首次同比负增长（-8%），Hashprice砸穿地板，北美大矿企干脆放弃囤",
+      "url": "https://www.binance.com/zh-CN/square/post/393575046977292"
+    },
+    {
+      "id": "393483997876905",
+      "bj": "11-29 20:50",
+      "views": 107,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 24,
+      "flags": [
+        "em_dash_1(+6)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 307,
+      "snip": "概念币退潮从来都是价量双杀：$WLFI 24h 重挫 -21.8% 跌到 0.0175 附近创历史新",
+      "url": "https://www.binance.com/zh-CN/square/post/393483997876905"
+    },
+    {
+      "id": "393472108882692",
+      "bj": "11-29 20:02",
+      "views": 113,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 58,
+      "flags": [
+        "bot_cliche:车轻了(+18)",
+        "bot_cliche:筹码干净得多(+18)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 223,
+      "snip": "把币安主流合约的多空人数比排成一排，全市场多头几乎清一色超载：$NVDA 88.7%、$SOL 78",
+      "url": "https://www.binance.com/zh-CN/square/post/393472108882692"
+    },
+    {
+      "id": "393905323111824",
+      "bj": "12-01 01:24",
+      "views": 113,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 162,
+      "snip": "活跃换手榜里今天动静不小的还有 $EUL ：24h +64.6% 报 1.120，币安合约直接干出 ",
+      "url": "https://www.binance.com/zh-CN/square/post/393905323111824"
+    },
+    {
+      "id": "393775055453623",
+      "bj": "11-30 16:34",
+      "views": 117,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 40,
+      "flags": [
+        "cashtag_spam_3(+22)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 314,
+      "snip": "美元指数DXY周五收104.04，周线五连阳顶进年内高位区，把欧元摁回1.0939。偏偏此刻技术位和",
+      "url": "https://www.binance.com/zh-CN/square/post/393775055453623"
+    },
+    {
+      "id": "393831945335321",
+      "bj": "11-30 20:26",
+      "views": 121,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 100,
+      "flags": [
+        "bot_template_opener(+55)",
+        "raw_english_rss_quote(+40)",
+        "em_dash_1(+6)"
+      ],
+      "len": 240,
+      "snip": "华尔街刚甩出一条新盘面：“Nasdaq futures rise as Wall Street tr",
+      "url": "https://www.binance.com/zh-CN/square/post/393831945335321"
+    },
+    {
+      "id": "393639828717494",
+      "bj": "11-30 07:24",
+      "views": 125,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "cashtag_spam_3(+22)",
+        "pct_stuffing_10(+18)"
+      ],
+      "len": 303,
+      "snip": "盯盘别只盯着美联储一家，12月真正要命的是美欧英日四家央行凑一块抽水：9日美联储九成半定价加25bp",
+      "url": "https://www.binance.com/zh-CN/square/post/393639828717494"
+    },
+    {
+      "id": "393566952326173",
+      "bj": "11-30 02:28",
+      "views": 125,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 36,
+      "flags": [
+        "pct_stuffing_13(+18)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 307,
+      "snip": "周三那套美国数据放完假盘面还在反刍：三季度GDP上修到4.3%创三年新高，10月PCE冲上3.8%、",
+      "url": "https://www.binance.com/zh-CN/square/post/393566952326173"
+    },
+    {
+      "id": "393623603026545",
+      "bj": "11-30 06:18",
+      "views": 135,
+      "likes": 0,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 6,
+      "flags": [
+        "em_dash_1(+6)"
+      ],
+      "len": 303,
+      "snip": "富达11月25日向SEC递交现货Chainlink ETF（拟代码FLNK、登纳斯达克）S-1申请，",
+      "url": "https://www.binance.com/zh-CN/square/post/393623603026545"
+    },
+    {
+      "id": "393509943095461",
+      "bj": "11-29 22:36",
+      "views": 156,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 18,
+      "flags": [
+        "bot_cliche:价格腿(+18)"
+      ],
+      "len": 299,
+      "snip": "比特币财库股正被MSCI剔除按着摩擦，以太这边却有人周周硬买：Tom Lee坐镇的Bitmine（B",
+      "url": "https://www.binance.com/zh-CN/square/post/393509943095461"
+    },
+    {
+      "id": "393631769105066",
+      "bj": "11-30 06:51",
+      "views": 167,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 0,
+      "flags": [],
+      "len": 306,
+      "snip": "以太坊核心开发者把Glamsterdam升级的Hoodi测试网定在12月15日，比原计划拖了七周，围",
+      "url": "https://www.binance.com/zh-CN/square/post/393631769105066"
+    },
+    {
+      "id": "393897120981076",
+      "bj": "12-01 00:51",
+      "views": 178,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 73,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)"
+      ],
+      "len": 186,
+      "snip": "比 33 分钟前那份快照变动最扎眼的是 $ETH ：价只动了 -0.53% 报 1,632，合约 O",
+      "url": "https://www.binance.com/zh-CN/square/post/393897120981076"
+    },
+    {
+      "id": "393501884409533",
+      "bj": "11-29 22:03",
+      "views": 361,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PENDING",
+      "ai": 28,
+      "flags": [
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 315,
+      "snip": "明晚美股收盘（周二早5点BJ），MSCI把Strategy $MSTR 和日本Metaplanet踢",
+      "url": "https://www.binance.com/zh-CN/square/post/393501884409533"
+    },
+    {
+      "id": "393454226637973",
+      "bj": "11-29 18:49",
+      "views": 479,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 44,
+      "flags": [
+        "bot_cliche:超跌反抽第一条铁律(+18)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 242,
+      "snip": "今天币安跌幅榜第一名 $BULLA 给所有人上了一堂杠杆课：24h 直接砸掉 -23.8% 报 0.",
+      "url": "https://www.binance.com/zh-CN/square/post/393454226637973"
+    },
+    {
+      "id": "394380601775980",
+      "bj": "12-02 09:38",
+      "views": 1331,
+      "likes": 2,
+      "comments": 1,
+      "fc": "UNSURE",
+      "ai": 61,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)"
+      ],
+      "len": 247,
+      "snip": "宏观这边刚冒出新变量：“U.S. Senate committee signs off on Tru",
+      "url": "https://www.binance.com/zh-CN/square/post/394380601775980"
+    },
+    {
+      "id": "394406399876502",
+      "bj": "12-02 11:23",
+      "views": 1385,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 81,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)",
+        "cashtag_dense(+8)"
+      ],
+      "len": 176,
+      "snip": "比 10 分钟前那份快照变动最扎眼的是 $HYPE ：价只动了 -0.49% 报 66.56，合约 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394406399876502"
+    },
+    {
+      "id": "394372028797630",
+      "bj": "12-02 09:03",
+      "views": 1452,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 190,
+      "snip": "北京时间 09:03，正卡在亚洲盘时段：饼子 $BTC 报 59,754（日内振幅 3.8%），$E",
+      "url": "https://www.binance.com/zh-CN/square/post/394372028797630"
+    },
+    {
+      "id": "394363850121801",
+      "bj": "12-02 08:30",
+      "views": 1522,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 81,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 155,
+      "snip": "币安高成交跌幅榜前排砸出了 $ARIA ：24h 重挫 -29.8% 报 0.2172，合约放量 6",
+      "url": "https://www.binance.com/zh-CN/square/post/394363850121801"
+    },
+    {
+      "id": "393373396787559",
+      "bj": "11-29 13:20",
+      "views": 1631,
+      "likes": 3,
+      "comments": 1,
+      "fc": "clean",
+      "ai": 79,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)",
+        "em_dash_1(+6)"
+      ],
+      "len": 198,
+      "snip": "比 128 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 +0.06% 报 59,403，合约",
+      "url": "https://www.binance.com/zh-CN/square/post/393373396787559"
+    },
+    {
+      "id": "394163090670759",
+      "bj": "12-01 18:53",
+      "views": 1691,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 61,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)"
+      ],
+      "len": 201,
+      "snip": "币安合约资金费率榜刷出极端负值，$QTUM 直接跌穿 -0.514%（现价 0.6505，24h +",
+      "url": "https://www.binance.com/zh-CN/square/post/394163090670759"
+    },
+    {
+      "id": "394137793066301",
+      "bj": "12-01 17:10",
+      "views": 1792,
+      "likes": 2,
+      "comments": 0,
+      "fc": "UNSURE",
+      "ai": 26,
+      "flags": [
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 255,
+      "snip": "币安官方 2.2 小时前发了条新公告（Latest Binance News）：“Update on",
+      "url": "https://www.binance.com/zh-CN/square/post/394137793066301"
+    },
+    {
+      "id": "393663991729656",
+      "bj": "11-30 09:02",
+      "views": 1821,
+      "likes": 1,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 72,
+      "flags": [
+        "bot_cliche:资金腿(+18)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 314,
+      "snip": "恐慌指数VIX从11月20日35.89砸到周五23.81，单周跌33.7%，看着像雨过天晴。可拉长一",
+      "url": "https://www.binance.com/zh-CN/square/post/393663991729656"
+    },
+    {
+      "id": "394171418800419",
+      "bj": "12-01 19:27",
+      "views": 1848,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 221,
+      "snip": "恐惧贪婪指数掉到 12（Extreme Fear），较昨天 -7、比 7 天前又掉了 1 点；全网加",
+      "url": "https://www.binance.com/zh-CN/square/post/394171418800419"
+    },
+    {
+      "id": "393059330407867",
+      "bj": "11-28 16:02",
+      "views": 2185,
+      "likes": 1,
+      "comments": 1,
+      "fc": "clean",
+      "ai": 61,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)"
+      ],
+      "len": 197,
+      "snip": "币安合约资金费率榜刷出极端负值，$CFG 直接跌穿 -0.913%（现价 0.0594，24h +7",
+      "url": "https://www.binance.com/zh-CN/square/post/393059330407867"
+    },
+    {
+      "id": "393688395152158",
+      "bj": "11-30 10:42",
+      "views": 2189,
+      "likes": 2,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 56,
+      "flags": [
+        "bot_cliche:扫一眼(+18)",
+        "4dec_api_vomit(+20)",
+        "pct_stuffing_7(+18)"
+      ],
+      "len": 315,
+      "snip": "明天11月30日08:00 UTC，KuCoin下架全部4个 $XMR 现货对，成继MEXC 11月",
+      "url": "https://www.binance.com/zh-CN/square/post/393688395152158"
+    },
+    {
+      "id": "394102075056620",
+      "bj": "12-01 14:45",
+      "views": 2192,
+      "likes": 2,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 46,
+      "flags": [
+        "raw_english_rss_quote(+40)",
+        "em_dash_1(+6)"
+      ],
+      "len": 246,
+      "snip": "外盘刚刷到一条消息：“Zcash holders favor faster 20-second bl",
+      "url": "https://www.binance.com/zh-CN/square/post/394102075056620"
+    },
+    {
+      "id": "394195806871372",
+      "bj": "12-01 21:06",
+      "views": 2207,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 77,
+      "flags": [
+        "bot_template_opener(+55)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 206,
+      "snip": "币安合约 24h 成交前十里，美股和大宗标的直接抢走 5 个席位，合计干出 143.02 亿美元 换",
+      "url": "https://www.binance.com/zh-CN/square/post/394195806871372"
+    },
+    {
+      "id": "394154628241144",
+      "bj": "12-01 18:19",
+      "views": 2299,
+      "likes": 3,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 173,
+      "snip": "活跃换手榜里今天动静不小的还有 $FIGHT ：24h -10.6% 报 0.0133，币安合约直接",
+      "url": "https://www.binance.com/zh-CN/square/post/394154628241144"
+    },
+    {
+      "id": "393377026156959",
+      "bj": "11-29 13:35",
+      "views": 2337,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 99,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:开关盯紧(+18)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 207,
+      "snip": "币安期现基差榜刷出明显错价：$MMT 永续报 0.1317、现货报 0.1338，期现贴水直接拉开到",
+      "url": "https://www.binance.com/zh-CN/square/post/393377026156959"
+    },
+    {
+      "id": "394016392299934",
+      "bj": "12-01 08:56",
+      "views": 2753,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 97,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:价格那条腿(+18)",
+        "em_dash_1(+6)"
+      ],
+      "len": 180,
+      "snip": "$BTC 从日内低点 57,831 拉回来 +2.8%，现价 59,453（24h -1.0%），离",
+      "url": "https://www.binance.com/zh-CN/square/post/394016392299934"
+    },
+    {
+      "id": "394146218290097",
+      "bj": "12-01 17:45",
+      "views": 2846,
+      "likes": 0,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 182,
+      "snip": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大 ​ 最挤的多头在 $NVDA ：高达 82.",
+      "url": "https://www.binance.com/zh-CN/square/post/394146218290097"
+    },
+    {
+      "id": "394180069931303",
+      "bj": "12-01 20:02",
+      "views": 2883,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 40,
+      "flags": [
+        "bot_cliche:我刚拉了(+18)",
+        "cashtag_spam_3(+22)"
+      ],
+      "len": 259,
+      "snip": "我刚拉了一遍 DefiLlama 全链 7 日真实协议收入 Top 10，去掉补贴叙事，能持续印钞的",
+      "url": "https://www.binance.com/zh-CN/square/post/394180069931303"
+    },
+    {
+      "id": "394029822382573",
+      "bj": "12-01 09:51",
+      "views": 3027,
+      "likes": 4,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 81,
+      "flags": [
+        "bot_template_opener(+55)",
+        "bot_cliche:最扎眼的是(+18)",
+        "cashtag_dense(+8)"
+      ],
+      "len": 178,
+      "snip": "比 10 分钟前那份快照变动最扎眼的是 $BTC ：价只动了 -0.18% 报 59,302，合约 ",
+      "url": "https://www.binance.com/zh-CN/square/post/394029822382573"
+    },
+    {
+      "id": "393380669668819",
+      "bj": "11-29 13:50",
+      "views": 3086,
+      "likes": 7,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 36,
+      "flags": [
+        "bot_cliche:最扎眼的是(+18)",
+        "bot_cliche:接上避险叙事(+18)"
+      ],
+      "len": 363,
+      "snip": "美国银行又爆了一家，还是 2024 年来最大一笔：印第安纳州 United Fidelity Ban",
+      "url": "https://www.binance.com/zh-CN/square/post/393380669668819"
+    },
+    {
+      "id": "393696605009394",
+      "bj": "11-30 11:15",
+      "views": 3104,
+      "likes": 3,
+      "comments": 2,
+      "fc": "PASS",
+      "ai": 46,
+      "flags": [
+        "em_dash_1(+6)",
+        "cashtag_spam_3(+22)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 310,
+      "snip": "黄金11月从4,031上方杀穿3,500创15个月新低，周五抽回3,644现货、期金3,668.5，",
+      "url": "https://www.binance.com/zh-CN/square/post/393696605009394"
+    },
+    {
+      "id": "393430783007216",
+      "bj": "11-29 17:13",
+      "views": 3170,
+      "likes": 2,
+      "comments": 2,
+      "fc": "clean",
+      "ai": 56,
+      "flags": [
+        "bot_cliche:开关划在(+18)",
+        "bot_cliche:多杀多空间(+18)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 271,
+      "snip": "全网盯着大饼以太发呆，币安合约 24h 成交榜第三名竟然悄悄换成了 $ZEC ：单日干出 8.33 ",
+      "url": "https://www.binance.com/zh-CN/square/post/393430783007216"
+    },
+    {
+      "id": "393746932483054",
+      "bj": "11-30 14:40",
+      "views": 3225,
+      "likes": 2,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 44,
+      "flags": [
+        "em_dash_spam_2(+24)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 306,
+      "snip": "恐贪 19 冰点行情里，$BNB 稳守 557.00（+0.7%）抗跌得像块铁板，跟主流跌超两成彻底",
+      "url": "https://www.binance.com/zh-CN/square/post/393746932483054"
+    },
+    {
+      "id": "394204304085250",
+      "bj": "12-01 21:41",
+      "views": 3235,
+      "likes": 3,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 174,
+      "snip": "$BTC 从日内低点 57,831 拉回来 +5.0%，现价 60,703（24h +2.4%），离",
+      "url": "https://www.binance.com/zh-CN/square/post/394204304085250"
+    },
+    {
+      "id": "393183103421587",
+      "bj": "11-29 00:26",
+      "views": 3261,
+      "likes": 1,
+      "comments": 1,
+      "fc": "PASS",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 218,
+      "snip": "美股已经先走了，标普500 站上 7,297（+1.70%）、道指 +3.42%，饼子 $BTC 却",
+      "url": "https://www.binance.com/zh-CN/square/post/393183103421587"
+    },
+    {
+      "id": "394008314172019",
+      "bj": "12-01 08:23",
+      "views": 3325,
+      "likes": 2,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 81,
+      "flags": [
+        "bot_template_opener(+55)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 155,
+      "snip": "币安高成交跌幅榜前排砸出了 $IDOL ：24h 重挫 -15.2% 报 0.0202，合约放量 4",
+      "url": "https://www.binance.com/zh-CN/square/post/394008314172019"
+    },
+    {
+      "id": "394212768592148",
+      "bj": "12-01 22:15",
+      "views": 3693,
+      "likes": 1,
+      "comments": 1,
+      "fc": "UNSURE",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 218,
+      "snip": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却",
+      "url": "https://www.binance.com/zh-CN/square/post/394212768592148"
+    },
+    {
+      "id": "393049600796123",
+      "bj": "11-28 15:22",
+      "views": 3770,
+      "likes": 1,
+      "comments": 0,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 188,
+      "snip": "同样放量异动，翻一眼资金费率就能分清谁是真买盘、谁在塞杠杆 ​ $PORTAL 24h 涨 32.3",
+      "url": "https://www.binance.com/zh-CN/square/post/393049600796123"
+    },
+    {
+      "id": "393273373183375",
+      "bj": "11-29 06:33",
+      "views": 4151,
+      "likes": 1,
+      "comments": 1,
+      "fc": "clean",
+      "ai": 55,
+      "flags": [
+        "bot_template_opener(+55)"
+      ],
+      "len": 221,
+      "snip": "恐惧贪婪指数掉到 10（Extreme Fear），较昨天 -2、比 7 天前又掉了 1 点；全网加",
+      "url": "https://www.binance.com/zh-CN/square/post/393273373183375"
+    },
+    {
+      "id": "393755035749686",
+      "bj": "11-30 15:13",
+      "views": 4338,
+      "likes": 4,
+      "comments": 0,
+      "fc": "PASS",
+      "ai": 38,
+      "flags": [
+        "4dec_api_vomit(+20)",
+        "uniform_ai_3para_essay(+18)"
+      ],
+      "len": 307,
+      "snip": "感恩节前有条硬政策直接被假期埋了：11月25日USTR抛出14个经济体301产能过剩裁定，点名中欧日",
+      "url": "https://www.binance.com/zh-CN/square/post/393755035749686"
+    },
+    {
+      "id": "393424885986251",
+      "bj": "11-29 16:49",
+      "views": 4395,
+      "likes": 4,
+      "comments": 1,
+      "fc": "UNSURE",
+      "ai": 44,
+      "flags": [
+        "bot_cliche:数据摆这儿(+18)",
+        "em_dash_1(+6)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 306,
+      "snip": "下周一 12 月 1 日众议院闭门谈话、周三 12 月 3 日参议院听证会就在眼前，但币安永续上的 ",
+      "url": "https://www.binance.com/zh-CN/square/post/393424885986251"
+    },
+    {
+      "id": "393342073886220",
+      "bj": "11-29 11:12",
+      "views": 5541,
+      "likes": 2,
+      "comments": 3,
+      "fc": "clean",
+      "ai": 75,
+      "flags": [
+        "bot_template_opener(+55)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 182,
+      "snip": "币安合约实时多空人数比直接劈成两半，盘口拥挤度反差极大 ​ 最挤的多头在 $NVDA ：高达 88.",
+      "url": "https://www.binance.com/zh-CN/square/post/393342073886220"
+    },
+    {
+      "id": "393436632413030",
+      "bj": "11-29 17:37",
+      "views": 6118,
+      "likes": 4,
+      "comments": 1,
+      "fc": "clean",
+      "ai": 38,
+      "flags": [
+        "bot_cliche:人多车重(+18)",
+        "4dec_api_vomit(+20)"
+      ],
+      "len": 244,
+      "snip": "主流币里车最重的不是大饼，是 $SOL ：现价 70.43 美元（24h -1.39%），币安合约里",
+      "url": "https://www.binance.com/zh-CN/square/post/393436632413030"
+    }
+  ]
+}

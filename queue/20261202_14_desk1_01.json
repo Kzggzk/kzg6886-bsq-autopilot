@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_desk1_01",
+  "detector": "ag_newsroom_desk1_01",
+  "archetype": "tech_ai",
+  "category": "ai_infra",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "英伟达在华盛顿GTC发公告，联合SpaceX推出轨道AI平台Kyber Galaxy，把72颗Rubin GPU和36颗Vera CPU压进地面版三分之一体积，全靠太阳能和太空辐射散热，瞄准2027年发射\n​\n地面机房卡在电网扩容、冷却资本开支和社区公投上，巨头索性把供给瓶颈搬到近地轨道。马斯克在X上称轨道版性能高过标准Rubin机柜\n​\n商业账真考在单瓦发射成本与地面并网排队的剪刀差，2027年窗口一延这逻辑就落空",
+  "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "https://www.tikr.com/blog/musk-says-spacexs-orbital-nvidia-rack-has-significantly-higher-performance-than-a-standard-vera-rubin-rack"
+  ]
+}

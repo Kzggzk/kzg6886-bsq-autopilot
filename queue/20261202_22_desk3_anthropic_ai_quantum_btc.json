@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk3_anthropic_ai_quantum_btc",
+  "detector": "ag_newsroom_desk3_anthropic_ai_quantum_btc",
+  "archetype": "culture",
+  "category": "AI与密码学",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "这两天X上闹了场大乌龙，传Anthropic新模型把加密算法破了，21位密码学家建应急小组的帖子冲到490万阅读，不少人真开始问大饼私钥还安全吗。\n​\n等Anthropic把四篇格密码论文放出来一看，对现有密钥没构成威胁，Coinbase也确认BTC、ETH安全无恙。倒是Fireblocks借这波热度顺势开源了抗量子比特币方案，把单笔交易成本从60美元压到了3美元。",
+  "sources": [
+    "https://cellcog.ai/blog/anthropic-cryptography-rumor/",
+    "https://www.pymnts.com/cryptocurrency/2026/coinbase-says-anthropic-quantum-findings-leave-bitcoin-ethereum-security-intact/",
+    "https://fintechnews.sg/142973/crypto/fireblocks-post-quantum-bitcoin-cost/"
+  ]
+}

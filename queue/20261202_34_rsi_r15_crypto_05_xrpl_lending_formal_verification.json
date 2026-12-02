@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_05_xrpl_lending_formal_verification",
+  "detector": "ag_newsroom_rsi_r15_crypto_05_xrpl_lending_formal_verification",
+  "archetype": "culture",
+  "category": "公链治理",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "离主网激活只剩一周多，RippleX 12月1日公告撤回XRPL原生借贷协议和单资产金库的验证者投票。两项提案原已拿35席里的29到30票、定于12月9日和11日上线，终轮形式化验证查出未公开代码缺陷，撤票后跌回19票、低于80%门槛，14天倒计时清零。\n​\nXRPL链上趴着超8亿美元稳定币（九成是RLUSD），DeFi锁仓仅约3000万美元，机构借贷需求全卡在这里。就看漏洞报告何时披露，修完重守14天八成票才算落地",
+  "sources": [
+    "https://thedefiant.io/news/defi/xrp-ledger-lending-loses-its-dec-11-launch-window",
+    "https://www.tradingview.com/news/coinpedia:db6f60be0094b:0-ripple-withdraws-xrp-ledger-lending-votes-days-before-launch/",
+    "https://finance.biggo.com/news/328f2d6d-250e-4c04-97fc-b414d56a9591"
+  ]
+}

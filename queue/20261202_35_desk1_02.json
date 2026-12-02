@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_desk1_02",
+  "detector": "ag_newsroom_desk1_02",
+  "archetype": "tech_ai",
+  "category": "semiconductors",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "喊了多年要用晶圆级芯片挑落GPU的Cerebras，最终还是跟英伟达搭伙了。\n​\n英伟达官方文件写得很清楚，两边做推理拆分：GB300吃重算力的输入预填充，Cerebras CS-3靠片上SRAM管高速吐字，全套归英伟达Dynamo软件调度。消息一出CBRS盘中飙超25%，收盘涨17.29%\n​\n英伟达把异构硬件收进自家调度底座，利润池和软件定价权仍在手里，一旦Dynamo商用兑现，独立推理芯片厂的估值都得重新计价",
+  "sources": [
+    "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference",
+    "https://www.investing.com/news/stock-market-news/cerebras-soars-22-on-multiyear-ai-inference-deal-with-nvidia-5058106"
+  ]
+}

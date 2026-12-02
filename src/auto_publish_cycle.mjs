@@ -499,7 +499,7 @@ const engineBadge = srcStr.startsWith("antigravity_")
     : "⚡ 云端实时雷达兜底";
 const issueComment = [
   `### 📮 @KZG6886 实发新帖（${sentRecord.published_bj}）｜${engineBadge}`,
-  `- **分类 / 来源**：${sentRecord.category}（\`${sentRecord.source}\`）｜EV \`${chosen.gate.ev.score}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜标的：${chosen.gate.tickers.join(" ") || "无"}｜队列余量：\`${remainingQueue}\``,
+  `- **分类 / 来源**：${sentRecord.category}（\`${sentRecord.source}\`）｜X拟真 \`${chosen.gate.ev.xFidelity ?? chosen.gate.ev.score}\`｜AI味 \`${chosen.gate.ev.aiSmell ?? 0}\`｜热度 \`${liveData.heat.score}/100 (${liveData.heat.regime})\`｜队列余量：\`${remainingQueue}\``,
   `- **币安广场链接**：${webLink}`,
   result?.shareLink ? `- **分享短链**：${result.shareLink}` : null,
   "",

@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_01",
+  "detector": "ag_newsroom_rsi_r13_tech_01",
+  "archetype": "tech_ai",
+  "category": "china_chips",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "路透12月2日独家称，腾讯、阿里、字节正把部分2027年英伟达预算转向国产。腾讯原定明年至少花300亿元采租英伟达芯片，现拟将多达一半切给华为和燧原，阿里加码平头哥，字节续采华为与寒武纪。\n​\n预算回流不等于产能接得住。台积电收紧内地先进代工、中芯扩产受限，三家明年总资本开支反而可能放缓，阿里已提示或下调20GW机房目标。明年一季报就看总capex指引，盘子同步收缩的话，国产替代只是存量切盘。",
+  "sources": [
+    "https://wtvbam.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/",
+    "https://cryptobriefing.com/tencent-cuts-loss-making-units-chips-2027/"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_04_washington_clarity_act_cftc_sec",
+  "detector": "ag_newsroom_rsi_r15_crypto_04_washington_clarity_act_cftc_sec",
+  "archetype": "industry",
+  "category": "华盛顿政策",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "两院翻蓝后市场以为加密立法冻结，12月1日华盛顿放出两条分叉信号。\n​\n据The Block，众议院民主党人Horsford与Gottheimer称2027年有望重启Clarity Act（9月参议院49比50差11票未过），但点名WLFI要求加严利益冲突监管。同日参议院两委放行两名CFTC（23比0）和两名SEC提名人，给只剩1人的CFTC和2人的SEC补位。\n​\n1月3日前全院若没表决落地，四项提名自动作废。",
+  "sources": [
+    "https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271",
+    "https://www.meritalk.com/articles/house-democrats-see-path-to-reviving-clarity-act-in-2027/",
+    "https://unchainedcrypto.com/senate-agriculture-committee-advances-trumps-cftc-nominees-anonick-and-rowland/",
+    "https://www.vitallaw.com/news/cftc-news-and-speeches-nominees-to-fill-sec-and-cftc-commissioner-spots-proceed-to-full-senate/sld01c633d73d1aa64c3ea6999f8a9aedc420"
+  ]
+}

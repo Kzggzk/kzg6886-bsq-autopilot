@@ -1,14 +1,12 @@
 #!/usr/bin/env node
 /**
- * RSI v6.0 Human-First Anti-AI Gatekeeper for @KZG6886
- * Calibrated directly against 364 authentic pre-automation @KZG6886 posts
- * (median 176 chars, 93% zero-$TICKER natural prose, "左达右饼" AI/Tech/Stocks + World Hot Topics + Crypto Culture).
- *
- * Enforces:
- *   - Hard Anti-AI Smell Killer (computeAiSmellScore >= max_ai_smell -> REJECTED)
- *   - L0 brand safety & compliance redlines
- *   - Natural length & structure diversity (allows 55–340 chars, 1–3 paragraphs, natural ？/。)
- *   - Live 48h trigram Jaccard dedup + heat-adaptive 40-60/day pacing + PENDING safety brake
+ * RSI v7.0 X-Native Anti-AI & Anti-Weibo-Hype Gatekeeper for @KZG6886
+ * Calibrated empirically against 370 real X-synced @KZG6886 posts (state/x_style_dna.json):
+ *   - Length: p25=144, median=178, p75=229, p90=268
+ *   - Endings: 53.2% bare, 43.2% period (。), 3.5% question (？), 0.0% exclamation (!)
+ *   - Cashtags: 92.4% zero-$TICKER natural prose
+ *   - Tone: 0.0% Weibo/Douyin clickbait slang; 32.4% explicit source grounding; 34.1% falsifiable / next-check
+ *   - Topic Mix: 43% AI/Semis/US-HK Tech ("左达"), 25% Crypto Industry/People/ETF, 15% US Macro/Politics, 15% World/Asia/Commodities, <=3% pure crypto price
  */
 import fs from "fs";
 import path from "path";
@@ -21,13 +19,13 @@ export const CONFIG = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "config.jso
 const SENSITIVE_20022_RE = /(赌博|博彩|赌球|体育博彩)/;
 const RAW_TOKEN_CARD_RE = /\{(future|spot)\}\([^)]+\)/;
 const BAD_HASHTAG_RE = /#[^\s#]*[.%][^\s#]*/g;
-const BINARY_FLIP_RE = /不是.{1,24}而是/;
+const AI_ESSAY_FLIP_RE = /不是.{6,26}，\s*而是/;
 const COLON_SUBHEAD_RE = /(^|\n)\s*(核心逻辑|交易想法|关键观察|市场影响|核心看点|操作建议|总结|结论|情景一|情景二|一句话总结|核心观点)[：:]/;
 const HYPE_REDLINE_RE = /(必涨|稳赚|稳赢|保本|闭眼梭哈|全仓梭哈|百倍必到|躺赚)/;
 const IM_DIVERSION_RE = /(加我微信|加微|vx[:：]|V信|电报群|加tg|私信领|拉群)/i;
 const ANTI_BINANCE_RE = /(币安跑路|币安暴雷|币安拔网线|币安割韭菜|币安造假|币安诈骗|币安完蛋)/;
 
-// Instant-kill bot/template signatures (the exact slop patterns that dropped views to 24-92)
+// Instant-kill bot/template signatures (100% kill on legacy template slop)
 const INSTANT_KILL_BOT_RE = new RegExp(
   [
     "比\\s*\\d+\\s*分钟前那份快照",
@@ -63,6 +61,9 @@ const INSTANT_KILL_BOT_RE = new RegExp(
 // Raw untranslated English headline scraped verbatim into Chinese quotes
 const RAW_EN_HEADLINE_RE = /[“"][A-Za-z0-9 ,':;&$%\-/]{22,}[”"]/;
 
+// Weibo/Douyin emotional clickbait slang (0.0% in 370 real X @KZG6886 posts!)
+const WEIBO_HYPE_SLANG_RE = /(气笑了|你站哪边|谁扛得住|服了|真会演|够魔幻|玩得太熟|笑死|绝绝子|家人们|冲鸭|格局打开|细思极恐|破防了|杀疯了|炸裂|彻底疯了|直接起飞|太炸了|太狠了|真香|惊呆了)/g;
+
 // High-AI Chinese LLM clichés
 const AI_LLM_CLICHES = [
   /值得关注的是/g,
@@ -80,7 +81,6 @@ const AI_LLM_CLICHES = [
   /一方面.{2,35}另一方面/g,
   /短期来看.{2,35}长期来看/g,
   /本质上/g,
-  /说白了/g,
   /底层逻辑/g,
   /核心逻辑在于/g,
   /释放了.{1,10}信号/g,
@@ -93,10 +93,8 @@ const AI_LLM_CLICHES = [
   /显而易见/g,
 ];
 
-// Overused trading-bot formula clichés (our old v3/v4 bot tells!)
+// Overused trading-bot clichés
 const AI_BOT_CLICHES = [
-  /价格那条腿|资金那条腿|价格腿|资金腿/g,
-  /先不赌方向/g,
   /开关划在|开关盯紧|双边开关|宏观开关|短线开关/g,
   /最扎眼的是/g,
   /更有意思的是/g,
@@ -114,6 +112,11 @@ const AI_BOT_CLICHES = [
   /筹码干净得多/g,
   /被动挨打位置/g,
 ];
+
+// Real X @KZG6886 signal patterns (mined from 370 real X posts)
+const SOURCE_GROUND_RE = /(路透|彭博|FT|CNBC|纽时|华尔街日报|WSJ|BBC|CNN|AP|NBC|大摩|摩根|高盛|汇丰|美银|野村|KB证券|Omdia|Adobe|公司材料|财报|公告|纪要|FedWatch|Glassnode|Finnhub|Polymarket|Kalshi|商务部|证监会|SEC|SFC|央行|立法会|众议院|参议院|法庭|文件|披露|白宫|日经|世邦魏理仕)/i;
+const FALSIFY_NEXT_RE = /(失效|作废|重新计价|落空|悬案|再结算|看收盘|真考在|就看|站回|跌破|破发|才算|才定|下周看|周[一二三四五六日]看|明天看|明年看|解禁|听证|落地|验货|兑现|证伪)/;
+const MECHANISM_RE = /(定价|估值|锚|折价|溢价|产能|良率|现金流|库存|资本开支|capex|供给|需求|利率|收益率|利差|通胀|流通|筹码|净流出|净流入|成本|毛利|份额|传导|监管|管制|合规|套利|债务|亏损|税|财政|预算|租金|按揭|流动性)/i;
 
 export function normalizeText(raw) {
   let s = String(raw || "").replace(/\r\n/g, "\n").trim();
@@ -159,8 +162,8 @@ export function trigramJaccard(a, b) {
 }
 
 /**
- * Computes an empirical AI-Smell Score (0 = pure human, 100 = blatant AI/template bot).
- * Any post scoring >= CONFIG.max_ai_smell (default 28) is KILLED before publishing.
+ * Empirical AI & Weibo-Hype Smell Detector (0 = authentic clinical X voice, 100 = blatant AI/bot slop).
+ * Any post scoring >= CONFIG.max_ai_smell (default 26) is KILLED.
  */
 export function computeAiSmellScore(text) {
   let smell = 0;
@@ -175,13 +178,26 @@ export function computeAiSmellScore(text) {
     smell += 40;
     flags.push("raw_english_rss_quote(+40)");
   }
-  if (BINARY_FLIP_RE.test(clean)) {
-    smell += 20;
-    flags.push("binary_flip_formula(+20)");
+  if (AI_ESSAY_FLIP_RE.test(clean)) {
+    smell += 18;
+    flags.push("ai_essay_flip(+18)");
   }
   if (COLON_SUBHEAD_RE.test(clean)) {
     smell += 30;
     flags.push("colon_subhead(+30)");
+  }
+
+  // Weibo/Douyin emotional hype slang (0/370 in real X corpus!)
+  const weiboMatches = clean.match(WEIBO_HYPE_SLANG_RE);
+  if (weiboMatches) {
+    smell += weiboMatches.length * 28;
+    flags.push(`weibo_hype:${weiboMatches.join(",")}(+${weiboMatches.length * 28})`);
+  }
+
+  // Exclamation ending (0/370 in real X corpus!)
+  if (/[！!]$/.test(clean)) {
+    smell += 20;
+    flags.push("bang_ending(+20)");
   }
 
   let llmHits = 0;
@@ -204,7 +220,7 @@ export function computeAiSmellScore(text) {
   }
   smell += botHits * 18;
 
-  // Em-dash overuse (classic Chinese LLM tell)
+  // Em-dash overuse
   const emDashes = (clean.match(/——/g) || []).length;
   if (emDashes >= 2) {
     smell += 24;
@@ -214,7 +230,7 @@ export function computeAiSmellScore(text) {
     flags.push("em_dash_1(+6)");
   }
 
-  // Cashtag spam (93% of real @KZG6886 posts have 0 $TICKERs)
+  // Cashtag stuffing (92.4% of real X posts have 0 $TICKERs)
   const tickers = extractTickers(clean);
   if (tickers.length >= 3) {
     smell += 22;
@@ -246,7 +262,7 @@ export function computeAiSmellScore(text) {
     }
   }
 
-  // Overuse of "开关" in generic way
+  // Repeated "开关" crutch
   const swCount = (clean.match(/开关/g) || []).length;
   if (swCount >= 2) {
     smell += 20;
@@ -256,74 +272,102 @@ export function computeAiSmellScore(text) {
   return { score: Math.min(100, smell), flags };
 }
 
-export function computeEvScore(text, meta = {}) {
-  let score = 50;
-  const reasons = [];
-  const clean = text.replace(/\u200b/g, "").trim();
+/**
+ * Measures fidelity to @KZG6886's real 370-post X voice DNA (0-100).
+ */
+export function computeXStyleFidelity(text, ai = null) {
+  const clean = String(text || "").replace(/\u200b/g, "").trim();
+  const aiRes = ai || computeAiSmellScore(clean);
+  let fid = 44;
+  const traits = [];
   const len = clean.length;
-  const tickers = extractTickers(clean);
-  const hashtags = extractHashtags(clean);
-  const hasImages = Array.isArray(meta.images) && meta.images.length > 0;
-  const ai = computeAiSmellScore(clean);
 
-  // Calibrated to @KZG6886's real 364 posts (p25=143, med=176, p75=227)
-  if (len >= 85 && len <= 260) {
-    score += 18;
-    reasons.push("len_kzg_sweetspot(+18)");
-  } else if ((len >= 45 && len < 85) || (len > 260 && len <= 340)) {
-    score += 10;
-    reasons.push("len_good_variety(+10)");
+  // Real X length quartiles: p25=144, med=178, p75=229, p90=268
+  if (len >= 115 && len <= 265) {
+    fid += 18;
+    traits.push("x_len_core(+18)");
+  } else if ((len >= 75 && len < 115) || (len > 265 && len <= 320)) {
+    fid += 11;
+    traits.push("x_len_ok(+11)");
   } else {
-    score -= 10;
-    reasons.push("len_bloated_or_tiny(-10)");
+    fid -= 8;
+    traits.push("x_len_out(-8)");
   }
 
-  // Anti-AI cleanliness is the #1 quality signal
-  if (ai.score === 0) {
-    score += 22;
-    reasons.push("zero_ai_smell(+22)");
-  } else if (ai.score <= 12) {
-    score += 14;
-    reasons.push("low_ai_smell(+14)");
-  } else if (ai.score <= 24) {
-    score += 4;
-    reasons.push("mild_ai_smell(+4)");
+  // Zero AI & zero Weibo hype
+  if (aiRes.score === 0) {
+    fid += 16;
+    traits.push("zero_ai(+16)");
+  } else if (aiRes.score <= 10) {
+    fid += 8;
+    traits.push("low_ai(+8)");
   } else {
-    score -= 35;
-    reasons.push(`high_ai_smell_${ai.score}(-35)`);
+    fid -= Math.min(40, aiRes.score);
+    traits.push(`ai_penalty(-${Math.min(40, aiRes.score)})`);
   }
 
-  // Authentic human cadence (questions, colloquial turns, real source grounding)
-  if (/[？?]/.test(clean)) {
-    score += 6;
-    reasons.push("human_question(+6)");
+  // Source grounding (FT报的/彭博/路透/大摩/公司材料/财报/SEC...)
+  if (SOURCE_GROUND_RE.test(clean)) {
+    fid += 8;
+    traits.push("source_grounded(+8)");
   }
-  if (/(偏偏|结果|还以为|其实|离谱|先当悬案|搁这|真就|压根|反而|终归|居然|简直|挺准|笑死|好起来|确实|说实话|说到底)/.test(clean)) {
-    score += 8;
-    reasons.push("human_colloquial(+8)");
+
+  // Mechanism-first thinking (定价/估值/产能/良率/现金流/利率/库存/监管...)
+  if (MECHANISM_RE.test(clean)) {
+    fid += 8;
+    traits.push("mechanism_depth(+8)");
   }
-  if (/(路透|彭博|FT|CNBC|华尔街|财报|公告|纪要|大摩|摩根|高盛|商务部|参议院|美联储|央行|CZ|一姐|英伟达|谷歌|Google|苹果|微软|特斯拉|OpenAI|Anthropic|SpaceX|台积电|三星|腾讯|阿里|港股|美股|黄金|原油)/i.test(clean)) {
-    score += 8;
-    reasons.push("broad_world_grounding(+8)");
+
+  // Falsifiable or next-verification anchor (若…就失效 / 周四看 / 先当悬案...)
+  if (FALSIFY_NEXT_RE.test(clean)) {
+    fid += 8;
+    traits.push("falsifiable_anchor(+8)");
   }
+
+  // Concrete numbers/facts
   if (/\d/.test(clean)) {
-    score += 6;
-    reasons.push("concrete_fact(+6)");
-  }
-  if (hasImages) {
-    score += 8;
-    reasons.push("visual_asset(+8)");
-  }
-  if (hashtags.length >= 1 && hashtags.length <= 2) {
-    score += 4;
-    reasons.push("clean_hashtag(+4)");
-  }
-  if (tickers.length > 2) {
-    score -= 10;
-    reasons.push("too_many_tickers(-10)");
+    fid += 5;
+    traits.push("concrete_data(+5)");
   }
 
-  return { score: Math.min(100, Math.max(0, score)), aiSmell: ai.score, aiFlags: ai.flags, reasons };
+  // Natural calm X ending (96.5% of real X posts end with bare or 。, 0% with !)
+  if (!/[！!]$/.test(clean)) {
+    if (!/[？?]$/.test(clean)) {
+      fid += 4;
+      traits.push("calm_x_ending(+4)");
+    }
+  }
+
+  // Zero or minimal cashtags (92.4% of real X posts use 0 $TICKER)
+  const tickers = extractTickers(clean);
+  if (tickers.length === 0) {
+    fid += 4;
+    traits.push("clean_no_cashtag(+4)");
+  } else if (tickers.length > 1) {
+    fid -= 6;
+    traits.push("multi_cashtag(-6)");
+  }
+
+  return { score: Math.min(100, Math.max(0, fid)), traits };
+}
+
+export function computeEvScore(text, meta = {}) {
+  const clean = text.replace(/\u200b/g, "").trim();
+  const ai = computeAiSmellScore(clean);
+  const xFid = computeXStyleFidelity(clean, ai);
+  let score = xFid.score;
+  const reasons = [...xFid.traits];
+  if (Array.isArray(meta.images) && meta.images.length > 0) {
+    score = Math.min(100, score + 6);
+    reasons.push("visual_asset(+6)");
+  }
+  return {
+    score: Math.min(100, Math.max(0, score)),
+    aiSmell: ai.score,
+    aiFlags: ai.flags,
+    xFidelity: xFid.score,
+    reasons,
+  };
 }
 
 export async function fetchLiveProfilePosts(uid = CONFIG.uid, targetCount = CONFIG.live_profile_fetch_limit) {
@@ -394,7 +438,6 @@ export function lintItem(item) {
   if (ANTI_BINANCE_RE.test(text)) errors.push("Violates L0 brand safety red line");
   if (COLON_SUBHEAD_RE.test(text)) errors.push("Anti-AI lint: avoid colon subheads");
 
-  // Multi-paragraph spacing check only for longer posts (> 145 chars)
   if (cleanLen > 145 && !text.includes("\n\u200b\n")) {
     errors.push("Missing paragraph break on post > 145 chars");
   }
@@ -411,7 +454,7 @@ export function lintItem(item) {
     errors.push(`ANTI-AI KILL: aiSmell=${ev.aiSmell} >= ${maxAiSmell} (${ev.aiFlags.join(", ")})`);
   }
   if (ev.score < CONFIG.min_ev_score) {
-    errors.push(`EV score ${ev.score} < ${CONFIG.min_ev_score}`);
+    errors.push(`X-Fidelity EV score ${ev.score} < ${CONFIG.min_ev_score}`);
   }
 
   return { ok: errors.length === 0, text, cleanLen, tickers, ev, errors };

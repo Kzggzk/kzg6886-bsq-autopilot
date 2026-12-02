@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk2_14",
+  "detector": "ag_newsroom_desk2_14",
+  "archetype": "macro",
+  "category": "korea_economy",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "AI算力到底烧了多少钱，看韩国披露的11月外贸数据比看研报直白得多\n​\n韩国11月出口同比翻倍到1216亿美元创纪录，前11个月破1.05万亿，成为全球第四个年出口过万亿的国家。光半导体就卖了630亿美元，暴增265%，占全国出口的51.8%，基本是数据中心抢HBM内存抬出来的价\n​\n芯片税收盈余足够厚，韩国朝野今早敲定史上最大的825万亿韩元明年预算，还能同时少发17.5万亿国债",
+  "sources": [
+    "https://www.briefs.co/news/south-korea-s-export-blowout-in-november-was-all-chips-all-t/",
+    "https://www.vlsi.kr/en/chip-trade-supercycle-november-en/",
+    "https://www.briefs.co/news/south-korea-lifts-2027-budget-to-record-825-trillion-won-as/"
+  ]
+}

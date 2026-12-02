@@ -1,0 +1,12 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_05",
+  "detector": "ag_newsroom_rsi_r13_tech_05",
+  "archetype": "tech_ai",
+  "category": "ai_infra",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "彭博援引穆迪报告，美国五大云巨头加CoreWeave今年资本开支冲向8000亿美元，2027年将破1万亿，而六家年中12个月股息后现金流仅6440亿美元。\n​\n更重的是表外账：五大巨头年中调整后债务约7700亿，另压着2.8万亿美元长期承诺，含1万亿未启用机房租约。现金流追不上capex，信用风险正往银行和私募信贷外溢。\n​\n明年看债市发债利差会不会走阔，融资成本一旦抬头，高杠杆AI基建估值就得重新计价。",
+  "sources": [
+    "https://qz.com/moodys-ai-spending-trillion-2027-lender-risks-120126"
+  ]
+}

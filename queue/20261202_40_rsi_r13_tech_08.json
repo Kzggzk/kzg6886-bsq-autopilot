@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_08",
+  "detector": "ag_newsroom_rsi_r13_tech_08",
+  "archetype": "tech_ai",
+  "category": "semiconductors",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "路透披露，前苹果芯片高管、Nuvia创始人Gerard Williams的新公司Nuvacore刚融超2亿美元，估值22亿美元，Coatue领投，Arm亲自参股。\n​\n没芯片、零营收拿22亿估值，押的是AI代理时代数据中心CPU单核瓶颈，Agent编排任务大量吃通用处理器。当年Arm为Nuvia授权跟高通打官司，这次干脆直接入股锁死架构利益；公司称两年内找台积电、三星或英特尔流片，按期交片才算兑现",
+  "sources": [
+    "https://mlq.ai/news/nuvia-founders-nuvacore-raises-200-million-at-22-billion-for-an-ai-data-center-cpu/",
+    "https://whtc.com/2026/11/30/chip-startup-nuvacore-raises-more-than-200-million-at-2-2-billion-valuation-to-build-new-cpu/"
+  ]
+}

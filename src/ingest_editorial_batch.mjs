@@ -233,7 +233,7 @@ for (const p of ordered) {
 
   const ok = errs.length === 0;
   console.log(
-    `#${String(seq).padStart(2, "0")} ${String(p.id).padEnd(36)} | ok=${String(ok).padEnd(5)} | ev=${String(lint.ev.score).padStart(3)} | ai=${String(lint.ev.aiSmell ?? 0).padStart(2)} | len=${String(lint.cleanLen).padStart(3)} | tkr=${(lint.tickers.join(",") || "-").padEnd(14)} | liveJ=${maxLiveJac.toFixed(3)} | qJ=${maxSelfJac.toFixed(3)} | chart=${(p.chartSpec?.type || "-").padEnd(12)} | ${errs.join("; ")}`
+    `#${String(seq).padStart(2, "0")} ${String(p.id).padEnd(36)} | ok=${String(ok).padEnd(5)} | xFid=${String(lint.ev.xFidelity ?? lint.ev.score).padStart(3)} | ai=${String(lint.ev.aiSmell ?? 0).padStart(2)} | len=${String(lint.cleanLen).padStart(3)} | tkr=${(lint.tickers.join(",") || "-").padEnd(10)} | liveJ=${maxLiveJac.toFixed(3)} | qJ=${maxSelfJac.toFixed(3)} | chart=${(p.chartSpec?.type || "-").padEnd(12)} | ${errs.join("; ")}`
   );
 
   if (!ok) {

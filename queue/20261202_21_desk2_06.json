@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk2_06",
+  "detector": "ag_newsroom_desk2_06",
+  "archetype": "macro",
+  "category": "japan_fx",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "日元还是破了160，最低滑到160.90创7月底以来新低\n​\n日本央行行长植田和男放风12月18日可能加息到1.5%，财务大臣也出口头警告，市场依然不买账。账算得很明白：美联储下周三同样大概率加25个基点，两边同步加，美日利差一分没缩。7月底当局在164附近联手干预过一次，下周议息先后落地前，东京会不会在跌破164之前提前动手？",
+  "sources": [
+    "https://www.briefs.co/news/yen-slide-past-160-tests-how-much-weakness-authorities-will/",
+    "https://tradingeconomics.com/japan/currency",
+    "https://www.tradingpedia.com/2026/12/01/eur-jpy-holds-near-highs-as-boj-hike-bets-cap-upside/"
+  ]
+}

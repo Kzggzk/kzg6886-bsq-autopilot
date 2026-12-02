@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_03_wlfi_dolomite_debt_unwind",
+  "detector": "ag_newsroom_rsi_r15_crypto_03_wlfi_dolomite_debt_unwind",
+  "archetype": "culture",
+  "category": "链上与借贷",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "The Block披露，World Liberty 12月1日清掉了Dolomite上的WLFI质押债，币价反弹超33%，距去年9月仍跌超94%。\n​\n4月它用50亿枚WLFI在自家CTO联创的协议借出7500万美元，坏账预警当时被怼成FUD；上周五亏本卖2000万美元ETH压清算线，周末USD1仍短时脱锚到0.94美元。\n​\n最新SEC文件显示关联方AI Financial仍欠约3100万美元同款债务，再跌破周末低点，流动性风险还得重新计价",
+  "sources": [
+    "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257",
+    "https://thedefiant.io/news/defi/world-liberty-closes-wlfi-backed-loan-on-dolomite"
+  ]
+}

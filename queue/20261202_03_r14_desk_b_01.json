@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_r14_desk_b_01",
+  "detector": "ag_newsroom_r14_desk_b_01",
+  "archetype": "macro",
+  "category": "us_fed",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "美联储12月1日正式敲定新规，把FedNow即时支付系统推向跨境结算。按美联储公告，美国银行和信用社今后可通过代理行等中介经FedNow划转资金，打通跨境支付的美元端；此前该通道只允许两家美国境内银行直连。\n​\n这是官方支付管道首次补齐跨境短板，直指传统代理行时滞与美元稳定币跨境套利最厚的一层溢价。新规在联邦公报发布30天后生效，明年看大型清算行接入节奏和费率压缩幅度，如果只停留在中小银行试水，稳定币的跨境效率优势短期不会失效",
+  "sources": [
+    "https://compliancealliance.com/news-events/entry/federal-reserve-board-finalizes-rule-that-will-allow-u-s-banks-and-credit-unions-to-use-intermediaries-to-transfer-funds-through-the-fednow-service-the-federal-reserves-instant-paymen/",
+    "https://bankingjournal.aba.com/2026/12/fed-opens-fednow-to-cross-border-payments/"
+  ]
+}

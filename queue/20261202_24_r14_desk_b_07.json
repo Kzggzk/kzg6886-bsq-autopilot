@@ -1,0 +1,12 @@
+{
+  "source": "antigravity_newsroom_r14_desk_b_07",
+  "detector": "ag_newsroom_r14_desk_b_07",
+  "archetype": "hot_topic",
+  "category": "global_energy",
+  "primaryTicker": "",
+  "expires_at": "2026-12-04T00:37:49.491Z",
+  "text": "彭博新能源财经12月1日报告显示，2026年全球锂电池组均价反涨5%至117美元/kWh，2010年有统计以来仅第二次上涨，储能机柜更飙涨23%到89美元。\n​\n地区价差把关税账算得很直白：中国88美元仍是洼地，欧洲靠进口中国电芯反跌4%到130美元，北美受关税和本土化成本拖累暴涨16%至145美元，直接贵过欧洲。\n​\n机构预计明年电池重回降价，但中国拟明年1月取消剩余电池出口退税并提高消费税，一季度报价直接验货",
+  "sources": [
+    "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/"
+  ]
+}
