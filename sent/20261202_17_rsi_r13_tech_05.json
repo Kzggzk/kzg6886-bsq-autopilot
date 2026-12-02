@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_05",
+  "detector": "ag_newsroom_rsi_r13_tech_05",
+  "archetype": "tech_ai",
+  "category": "ai_infra",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "彭博援引穆迪报告，美国五大云巨头加CoreWeave今年资本开支冲向8000亿美元，2027年将破1万亿，而六家年中12个月股息后现金流仅6440亿美元。\n​\n更重的是表外账：五大巨头年中调整后债务约7700亿，另压着2.8万亿美元长期承诺，含1万亿未启用机房租约。现金流追不上capex，信用风险正往银行和私募信贷外溢。\n​\n明年看债市发债利差会不会走阔，融资成本一旦抬头，高杠杆AI基建估值就得重新计价。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 92,
+    "regime": "hot",
+    "drivers": [
+      "12个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+2.77%",
+      "恐贪12",
+      "突发消息15条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394570346803572,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394570346803572?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T14:30:51.222Z",
+  "published_bj": "2026-12-02 22:30:51 BJ"
+}
