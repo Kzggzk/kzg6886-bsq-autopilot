@@ -1,0 +1,38 @@
+{
+  "source": "antigravity_newsroom_desk2_01",
+  "detector": "ag_newsroom_desk2_01",
+  "archetype": "hot_topic",
+  "category": "global_icon",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2万亿美元的伯克希尔。\n​\n满屏都在追一夜十倍的时代，老爷子用七十年把耐心写透了。一路走好。",
+  "ev": {
+    "score": 96,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "reasons": [
+      "len_kzg_sweetspot(+18)",
+      "zero_ai_smell(+22)",
+      "concrete_fact(+6)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "14个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息7条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394441137649527,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394441137649527?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T05:45:05.985Z",
+  "published_bj": "2026-12-02 13:45:05 BJ"
+}
