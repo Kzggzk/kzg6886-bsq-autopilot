@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk1_11",
+  "detector": "ag_newsroom_desk1_11",
+  "archetype": "tech_ai",
+  "category": "silicon_valley",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "苹果跟OpenAI围绕AI硬件正式对簿公堂。OpenAI上周五先反诉苹果施压供应链，同时自曝挖走苹果约400名员工；苹果最新法庭文件紧跟着把涉案商业机密从8月的104项扩到481项，并指前苹果24年老将、现管OpenAI硬件的Tang Tan离职前克隆了工作Mac。\n​\n大模型想跨界抢终端入口，绕不开苹果用二十年堆出来的硬件供应链和专利合规壁垒。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 97,
+    "regime": "hot",
+    "drivers": [
+      "14个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息11条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394517821521445,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394517821521445?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T10:57:07.616Z",
+  "published_bj": "2026-12-02 18:57:07 BJ"
+}
