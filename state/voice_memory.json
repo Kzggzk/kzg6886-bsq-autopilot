@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-02T18:14:55.936Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-02T18:48:04.147Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 5,
   "theme_multipliers": {
-    "macro_equities": 1.43,
+    "macro_equities": 1.45,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.52,
+    "etf_capital_flow": 1.45,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "etf_capital_flow",
-    "macro_equities"
+    "macro_equities",
+    "etf_capital_flow"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -7,
@@ -21,8 +21,8 @@
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 9,
-    "world_headline_desk_take": -1,
+    "binance_official_event_alpha": 8,
+    "world_headline_desk_take": -2,
     "session_liquidity_clock_delta": -7,
     "relative_strength_pair_delta": -10,
     "intraday_reversal_delta_tape": 10,
@@ -37,8 +37,8 @@
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
     "defillama_protocol_rev": 14,
-    "defillama_stablecoin_flow": -1,
-    "defillama_chain_tvl_rotation": -1,
+    "defillama_stablecoin_flow": -2,
+    "defillama_chain_tvl_rotation": -2,
     "cross_asset_macro_tape": -2
   },
   "recent_winners": [
@@ -56,7 +56,7 @@
     },
     {
       "id": "393755035749686",
-      "views": 4340,
+      "views": 4342,
       "likes": 4,
       "snippet": "感恩节前有条硬政策直接被假期埋了：11月25日USTR抛出14个经济体301产能过剩裁定，点名中欧日韩越印等，拟加15%"
     },
