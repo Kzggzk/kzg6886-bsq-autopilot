@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk2_04",
+  "detector": "ag_newsroom_desk2_04",
+  "archetype": "macro",
+  "category": "europe_macro",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "欧元区11月通胀降到3.7%，比路透预期的3.9%低了一截，能源项同比却还在涨18.1%。中东原油压不下去，12月17日欧央行大概率照常加息，欧洲还能怎么喘气？",
+  "sources": [
+    "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128",
+    "https://tradingeconomics.com/euro-area/inflation-cpi/news/605935",
+    "https://global.morningstar.com/en-eu/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk3_eth_etf_12d_bitmine_tomlee",
+  "detector": "ag_newsroom_desk3_eth_etf_12d_bitmine_tomlee",
+  "archetype": "market",
+  "category": "以太坊观察",
+  "primaryTicker": "ETH",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "$ETH 还在 {{PRICE:ETH}} 美元附近磨着，11月跌超两成，华尔街和财库公司还在各干各的。\n​\n美国以太坊现货ETF已连着12天净流出，听着吓人，拆开单日数据其实快打平了：富达FETH净流入1932万美元，贝莱德ETHA流出1982万，净流出不到50万，抛压比前两周轻多了。\n​\nBitMine照买不误，上周再加7640枚把持仓推到609.3万枚（占总供应4.98%），董事长Tom Lee昨天还自掏腰包在二级市场买了6944股自家股票。",
+  "sources": [
+    "https://www.tokenpost.com/news/investing/66628",
+    "https://www.theblock.co/news/business/2026-11-30-bitmine-adds-7640-eth-tom-lee-warns-ai-threats-speed-blockchain-shift-448095",
+    "https://www.stocktitan.net/sec-filings/BMNR/form-4-bitmine-immersion-technologies-inc-insider-trading-activity-d5d37b7a8d23.html"
+  ]
+}

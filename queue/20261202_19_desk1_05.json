@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_desk1_05",
+  "detector": "ag_newsroom_desk1_05",
+  "archetype": "tech_ai",
+  "category": "memory_chips",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "KB证券放出的数字挺吓人：三星2027年HBM4价格谈判已经落定，一口气涨了约150%，明年下半年出货的HBM4E还要继续加价。\n​\n按KB证券测算，眼下存储库存已经掉到10天以下历史新低，DRAM订单满足率只剩五六成，近三分之一产能全被HBM吃掉，明年供给增速撑死20%，追不上26%的需求。AI卡成本大头真要轮到存储说了算？",
+  "sources": [
+    "https://siliconanalysts.com/market/samsung-locks-2027-hbm4-contracts-at-150-price-increase-2026-12-01",
+    "https://finance.biggo.com/news/3f921d59-4899-433f-8c6e-0a2ae3413239"
+  ]
+}

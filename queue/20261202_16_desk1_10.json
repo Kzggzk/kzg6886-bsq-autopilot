@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_desk1_10",
+  "detector": "ag_newsroom_desk1_10",
+  "archetype": "tech_ai",
+  "category": "china_ai",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "DeepSeek把跑在华为昇腾上的生产级推理代码DeepInfer直接开源到了GitHub，顺带亮出V4.1 Flash在昇腾950DT上的线上数据。\n​\n按公司自报口径，平均9.8万token输入下，首字延迟277毫秒，单流每秒吐137.9个token，缓存命中率97.2%，按闲时价算单卡每小时营收约118元，目前还得等社区复现。\n​\n国产算力以前老被挑刺只看纸面参数，如今连单卡流水和全套源码都摊桌上了，推理侧替代真走通了？",
+  "sources": [
+    "https://finance.biggo.com/news/d915b083-9e87-4d4f-918b-5253d3e56bf7",
+    "https://explainx.ai/blog/deepseek-deepinfer-huawei-ascend-production-code-december-2026"
+  ]
+}

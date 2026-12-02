@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk3_banks_sberbank_jordan_kakao",
+  "detector": "ag_newsroom_desk3_banks_sberbank_jordan_kakao",
+  "archetype": "industry",
+  "category": "银行与支付",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "别看币价11月跌得灰头土脸，各地银行接加密管道反倒加速了。俄罗斯最大银行Sberbank刚在手机银行里给1亿多客户分批上线BTC、ETH和USDT钱包，散户答对7道测试题就能买，年限额30万卢布。\n​\n同一天约旦央行放行银行托管比特币，硬要求90%冷存储；韩国Netmarble也拉着Kakao做韩元稳定币游戏支付。二级市场再怎么喊凉，银行端基建确实一天没停。",
+  "sources": [
+    "https://financefeeds.com/russias-largest-bank-sberbank-launches-bitcoin-ethereum-and-usdt-trading-through-mobile-banking-app/",
+    "https://bitcoinmagazine.com/news/jordan-central-bank-bitcoin-custody-rules",
+    "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201"
+  ]
+}

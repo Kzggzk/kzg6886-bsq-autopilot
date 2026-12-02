@@ -1,0 +1,13 @@
+{
+  "source": "antigravity_newsroom_desk2_10",
+  "detector": "ag_newsroom_desk2_10",
+  "archetype": "hot_topic",
+  "category": "global_consumer",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "嘴上天天喊东西贵，美国人黑五到网一五天还是在网上刷掉486亿美元，光网一单日就冲到156亿创了纪录。\n​\nAdobe拆出来的消费明细挺真实：先买后付单日刷到11亿美元新高，洗护日用品和基础款衣服销量猛涨超三倍，大家确实在省着花。同一份报告里，AI问答和AI浏览器带进电商的流量大涨91%，下单转化率比普通搜索高出72%。",
+  "sources": [
+    "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+    "https://business.adobe.com/resources/holiday-shopping-report.html"
+  ]
+}

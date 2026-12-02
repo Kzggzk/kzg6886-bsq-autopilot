@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk2_13",
+  "detector": "ag_newsroom_desk2_13",
+  "archetype": "macro",
+  "category": "us_banking",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "上周被FDIC接管的印第安纳州United Fidelity银行，新扒出的内情确实比硅谷银行还邪乎，参议员Jim Banks刚发函要FDIC给说法。\n​\n跟2023年硅谷银行被挤兑不同，这家60亿美元体量的银行倒下前根本没发生挤兑。雷全埋在资产端：89%贷款押在公寓楼上，三个月内不良贷款从1600万美元飙到21.6亿。\n​\n最新统计里，全美银行业债券浮亏也从上季的3270亿扩到了4860亿美元。",
+  "sources": [
+    "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb",
+    "https://blog.siebert.com/the-bank-that-failed-without-a-run?hs_amp=true",
+    "https://www.banks.senate.gov/news/press-releases/sen-banks-seeks-answers-from-fdic-on-united-fidelity-bank-failure/"
+  ]
+}

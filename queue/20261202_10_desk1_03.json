@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk1_03",
+  "detector": "ag_newsroom_desk1_03",
+  "archetype": "tech_ai",
+  "category": "ai_policy",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "黄仁勋这周在华盛顿真不好过。刚在众议院闭门被问了超11小时，周四还得去参议院银行委员会公开作证。众议院外委会放出的纪要很不客气，直接点出他改口承认见过芯片走私报告，却记不清卖给Megaspeed的具体账目。\n​\n前一天英伟达已经先递了投名状：强制非美AI新云装Fleet Intelligence定位监控，目前已覆盖超10万张数据中心GPU，加码实地抽查和远程访问限制，顺手新设了首席合规官。\n​\n海外买顶级卡以后等于自带定位锁，周四听证会先盯着看吧。",
+  "sources": [
+    "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+    "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+    "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  ]
+}

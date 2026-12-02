@@ -1,0 +1,14 @@
+{
+  "source": "antigravity_newsroom_desk3_asia_etf_japan_malaysia_adx",
+  "detector": "ag_newsroom_desk3_asia_etf_japan_malaysia_adx",
+  "archetype": "industry",
+  "category": "全球ETF版图",
+  "primaryTicker": "",
+  "expires_at": "2026-12-03T23:43:20.495Z",
+  "text": "同样在亚洲和中东，这两天对现货比特币ETF的态度简直冰火两重天。日经爆出日本就算2028年放行加密ETF，也要把它挡在3048万个免税NISA账户外，炒股免税、买币照交20%税。\n​\n隔壁根本没等它：马来西亚交易所今天挂牌全球首只伊斯兰合规现货比特币ETF，阿布扎比ADX也定12月9日上线灰度GBTC和ETHE。自家把门卡这么死，增量资金能不往别人桌上跑吗？",
+  "sources": [
+    "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+    "https://www.financexmagazine.com/post/shariah-bitcoin-etf-lists-on-bursa-malaysia-in-world-first",
+    "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc"
+  ]
+}
