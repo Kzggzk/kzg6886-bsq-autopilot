@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk2_07",
+  "detector": "ag_newsroom_desk2_07",
+  "archetype": "macro",
+  "category": "precious_metals",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "年初追高金银避险的仓位这轮回撤很重：黄金11月再跌6%连跌三月，较5318美元高点回撤超三成；白银单月跌12.6%，自115美元摔掉六成多，美元指数冲上104.39。\n​\n美债收益率逼近5%，不生息资产持有成本拉满，利率不掉头、美元不跌破103前，反弹都只能当弱修复看。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.78%",
+      "恐贪12",
+      "突发消息7条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394706892756275,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394706892756275?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T23:46:27.592Z",
+  "published_bj": "2026-12-03 07:46:27 BJ"
+}
