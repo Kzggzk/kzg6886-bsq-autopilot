@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-02T16:44:12.697Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-02T17:16:18.163Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 5,
   "theme_multipliers": {
     "macro_equities": 0.79,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.42,
+    "etf_capital_flow": 1.43,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -15,16 +15,16 @@
     "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -8,
+    "switch_callback_verdict": -7,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 3,
-    "world_headline_desk_take": -7,
+    "binance_official_event_alpha": 4,
+    "world_headline_desk_take": -6,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 9,
+    "intraday_reversal_delta_tape": 10,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -4,
@@ -67,7 +67,7 @@
     },
     {
       "id": "394212768592148",
-      "views": 3774,
+      "views": 3775,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     }

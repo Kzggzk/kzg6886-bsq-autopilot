@@ -1,0 +1,42 @@
+{
+  "source": "antigravity_newsroom_desk3_anthropic_ai_quantum_btc",
+  "detector": "ag_newsroom_desk3_anthropic_ai_quantum_btc",
+  "archetype": "culture",
+  "category": "AI与密码学",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "这两天X上闹了场大乌龙，传Anthropic新模型把加密算法破了，21位密码学家建应急小组的帖子冲到490万阅读，不少人真开始问大饼私钥还安全吗。\n​\n等Anthropic把四篇格密码论文放出来一看，对现有密钥没构成威胁，Coinbase也确认BTC、ETH安全无恙。倒是Fireblocks借这波热度顺势开源了抗量子比特币方案，把单笔交易成本从60美元压到了3美元。",
+  "ev": {
+    "score": 99,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 99,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.8%",
+      "恐贪12",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394611012002329,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394611012002329?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T17:16:19.214Z",
+  "published_bj": "2026-12-03 01:16:19 BJ"
+}
