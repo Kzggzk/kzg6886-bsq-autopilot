@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk2_10",
+  "detector": "ag_newsroom_desk2_10",
+  "archetype": "hot_topic",
+  "category": "global_consumer",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "美国通胀体感偏贵，黑五到网一五天线上消费还是刷到486亿美元，光网一单日冲到156亿创纪录。\n​\nAdobe拆出来的明细比总量更有信息量：先买后付单日刷到11亿美元新高，洗护日用品和基础款衣服销量涨超三倍，消费结构明显向刚需收缩。同一份报告里，AI问答和AI浏览器带进电商的流量涨了91%，下单转化率比普通搜索高出72%。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "11个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.99%",
+      "恐贪12",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394578360523300,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394578360523300?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T15:03:27.655Z",
+  "published_bj": "2026-12-02 23:03:27 BJ"
+}

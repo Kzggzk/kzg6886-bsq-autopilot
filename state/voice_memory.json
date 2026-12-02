@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T14:30:50.489Z",
+  "updated_at": "2026-12-02T15:03:26.623Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,7 +41,7 @@
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5303,
+      "views": 5306,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
@@ -59,7 +59,7 @@
     },
     {
       "id": "393738881606258",
-      "views": 4047,
+      "views": 4048,
       "likes": 3,
       "snippet": "GTC今天开幕，勋子（黄仁勋）没上台；12月1日闭门问话没新料，折价继续收敛，有新料，AA-只是起步。 开幕地华盛顿罗纳"
     },
