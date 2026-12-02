@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk1_03",
+  "detector": "ag_newsroom_desk1_03",
+  "archetype": "tech_ai",
+  "category": "ai_policy",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "黄仁勋这周在华盛顿不好过。前一天在众议院闭门被问了超11小时，周四还得去参议院银行委员会公开作证。众议院外委会纪要很不客气，点出他改口承认见过芯片走私报告，却记不清卖给Megaspeed的具体账目\n​\n英伟达抢先交了合规答卷：强制非美AI新云装Fleet Intelligence定位监控，目前已覆盖超10万张数据中心GPU，加码实地抽查和远程访问限制，并新设首席合规官\n​\n海外买顶级卡以后等于自带定位锁，周四参议院听证会见分晓",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 89,
+    "regime": "hot",
+    "drivers": [
+      "9个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+2.98%",
+      "恐贪12",
+      "突发消息11条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394649826886516,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394649826886516?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T19:54:15.498Z",
+  "published_bj": "2026-12-03 03:54:15 BJ"
+}
