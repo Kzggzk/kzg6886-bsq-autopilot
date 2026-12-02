@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_r14_desk_b_04",
+  "detector": "ag_newsroom_r14_desk_b_04",
+  "archetype": "macro",
+  "category": "china_markets",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "彭博披露，深交所11月30日起停发四项ETF实时申赎指标，与从不公开同类数据的上交所拉齐。就在上周五，国常会刚明确推动中央汇金发挥类平准基金作用，证监会也公布中长期资金净买A股约8500亿元，10月以来净买约2800亿元。\n​\n这套盘中数据过去是交易员盯“国家队”进出的直接入口，掐掉实时口径能挡住量化抢跑，代价是流动性托底信号转暗。T+1净申赎和成交额能否接住抛压才是真考，量能起不来，稳市预期仍会落空。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 89,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+3.04%",
+      "恐贪12",
+      "突发消息9条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394657882244411,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394657882244411?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T20:27:02.136Z",
+  "published_bj": "2026-12-03 04:27:02 BJ"
+}
