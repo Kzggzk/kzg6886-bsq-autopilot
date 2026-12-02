@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk2_05",
+  "detector": "ag_newsroom_desk2_05",
+  "archetype": "macro",
+  "category": "us_macro",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "市场一直在等美国经济降温，两份新数据又把预期打回去了。\n​\n11月ISM制造业PMI报55.4，连着11个月扩张，高于55.0的预期；劳工部随后披露的10月JOLTS职位空缺升至770万，创29个月新高，光金融和保险业就多出16.2万个岗位，裁员数几乎没动。\n​\n10年期美债收益率重新摸到5%附近，12月9日美联储加息25个基点概率被顶到96%。高利率下就业和制造业都没松劲，周五非农落地看薪资和失业率走不走软，加完这次停不停？",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394503509970467,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394503509970467?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T09:58:53.584Z",
+  "published_bj": "2026-12-02 17:58:53 BJ"
+}
