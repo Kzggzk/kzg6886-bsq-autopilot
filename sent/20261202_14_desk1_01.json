@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk1_01",
+  "detector": "ag_newsroom_desk1_01",
+  "archetype": "tech_ai",
+  "category": "ai_infra",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "英伟达在华盛顿GTC发公告，联合SpaceX推出轨道AI平台Kyber Galaxy，把72颗Rubin GPU和36颗Vera CPU压进地面版三分之一体积，全靠太阳能和太空辐射散热，瞄准2027年发射\n​\n地面机房卡在电网扩容、冷却资本开支和社区公投上，巨头索性把供给瓶颈搬到近地轨道。马斯克在X上称轨道版性能高过标准Rubin机柜\n​\n商业账真考在单瓦发射成本与地面并网排队的剪刀差，2027年窗口一延这逻辑就落空",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息15条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394546003978691,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394546003978691?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T12:51:48.105Z",
+  "published_bj": "2026-12-02 20:51:48 BJ"
+}
