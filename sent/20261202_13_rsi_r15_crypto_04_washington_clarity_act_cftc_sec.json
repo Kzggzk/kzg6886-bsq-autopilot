@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_04_washington_clarity_act_cftc_sec",
+  "detector": "ag_newsroom_rsi_r15_crypto_04_washington_clarity_act_cftc_sec",
+  "archetype": "industry",
+  "category": "华盛顿政策",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "两院翻蓝后市场以为加密立法冻结，12月1日华盛顿放出两条分叉信号。\n​\n据The Block，众议院民主党人Horsford与Gottheimer称2027年有望重启Clarity Act（9月参议院49比50差11票未过），但点名WLFI要求加严利益冲突监管。同日参议院两委放行两名CFTC（23比0）和两名SEC提名人，给只剩1人的CFTC和2人的SEC补位。\n​\n1月3日前全院若没表决落地，四项提名自动作废。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 93,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息14条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394537796277330,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394537796277330?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T12:18:24.274Z",
+  "published_bj": "2026-12-02 20:18:24 BJ"
+}
