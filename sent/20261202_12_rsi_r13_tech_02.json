@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_02",
+  "detector": "ag_newsroom_rsi_r13_tech_02",
+  "archetype": "tech_ai",
+  "category": "semiconductors",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "大摩把博通调成北美半导体首选、换下英伟达，目标价505美元。博通连涨两天，12月1日收涨5.41%报341.86美元。\n​\n11月市场怕联发科抢谷歌TPU单子狠砸过博通，大摩拆账称谷歌在博通2027年预期中不到40%，超六成靠Meta及另两家前沿AI客户，外销TPU也不受联发科挤压，且中国敞口极小，资金趁英伟达接受国会调查先切过来。\n​\n12月9日盘后财报直接验货，非谷歌AI指引偏软，这波换锚就失效",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 94,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394529742337507,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394529742337507?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T11:45:37.972Z",
+  "published_bj": "2026-12-02 19:45:37 BJ"
+}
