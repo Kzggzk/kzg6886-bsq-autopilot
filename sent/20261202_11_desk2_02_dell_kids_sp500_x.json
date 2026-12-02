@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk2_02_dell_kids_sp500_x",
+  "detector": "ag_newsroom_desk2_02_dell_kids_sp500_x",
+  "archetype": "hot_topic",
+  "category": "行为金融·戴尔62.5亿儿童标普基金",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "戴尔创始人夫妇出资62.5亿美元，给2500万名美国儿童每人存250美元定投标普500，但戴尔本人在X上披露，超过90%的家长至今没有去申领。\n​\n按当前每天约1万人的申领进度，把这笔无门槛资金发完要接近七年。金融普惠卡住的很少是本金，多半是开户和填表这一步摩擦成本，若后续不接入报税系统自动入账，高闲置率很难扭转。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "13个活跃币波动>=10%",
+      "13个极端费率",
+      "标普+2.31%",
+      "恐贪12",
+      "突发消息9条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394523836931394,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394523836931394?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T11:21:36.227Z",
+  "published_bj": "2026-12-02 19:21:36 BJ"
+}
