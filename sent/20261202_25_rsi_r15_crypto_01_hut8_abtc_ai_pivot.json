@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_01_hut8_abtc_ai_pivot",
+  "detector": "ag_newsroom_rsi_r15_crypto_01_hut8_abtc_ai_pivot",
+  "archetype": "industry",
+  "category": "矿企与AI算力",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "彭博和SEC文件披露，Hut 8 12月1日签下18年72亿美元AI机房租约，同日掏最高4.6亿美元请走控股矿企ABTC，两家股价分别大涨超18%和45%。\n​\n细看8-K条款，仅2500万无条件支付；首批清退的14.9 EH/s占ABTC算力过半，约2.43亿美元大头分36个月付。Hut 8把矿场换成AI现金流，ABTC拿回现金却得重找便宜电。\n​\n就看这14.9 EH/s多久重新通电，新电费成本压不住，估值还得重新计价",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 92,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+3.02%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394641670005325,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394641670005325?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T19:21:04.076Z",
+  "published_bj": "2026-12-03 03:21:04 BJ"
+}
