@@ -1,28 +1,29 @@
 {
-  "updated_at": "2026-12-02T17:16:18.163Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-02T17:49:43.966Z",
+  "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 5,
+  "pending_6h": 4,
   "theme_multipliers": {
-    "macro_equities": 0.79,
+    "macro_equities": 1.43,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.43,
+    "etf_capital_flow": 1.52,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "etf_capital_flow"
+    "etf_capital_flow",
+    "macro_equities"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -7,
-    "world_macro_crypto_divergence": -10,
+    "world_macro_crypto_divergence": -7,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 4,
-    "world_headline_desk_take": -6,
-    "session_liquidity_clock_delta": -10,
+    "binance_official_event_alpha": 9,
+    "world_headline_desk_take": -1,
+    "session_liquidity_clock_delta": -7,
     "relative_strength_pair_delta": -10,
     "intraday_reversal_delta_tape": 10,
     "perp_spot_basis_arbitrage": -10,
@@ -30,15 +31,15 @@
     "neg_funding_basis": -4,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": 2,
+    "volume_dominance_bstocks": 11,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
     "defillama_protocol_rev": 14,
-    "defillama_stablecoin_flow": -2,
-    "defillama_chain_tvl_rotation": -2,
-    "cross_asset_macro_tape": -10
+    "defillama_stablecoin_flow": -1,
+    "defillama_chain_tvl_rotation": -1,
+    "cross_asset_macro_tape": -2
   },
   "recent_winners": [
     {
@@ -67,7 +68,7 @@
     },
     {
       "id": "394212768592148",
-      "views": 3775,
+      "views": 3776,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     }
