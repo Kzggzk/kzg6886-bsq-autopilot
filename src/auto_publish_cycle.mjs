@@ -335,11 +335,11 @@ if (!chosen && llmCfg) {
   }
 }
 
-// 5. Tier-3 Live autonomous 24-detector real-time radar fallback (disabled when STRICT_LLM_ONLY=true)
-if (!chosen && STRICT_LLM_ONLY) {
+// 5. Tier-3 template fallback is PERMANENTLY KILLED when allow_template_fallback=false or STRICT_LLM_ONLY=true
+if (!chosen && (STRICT_LLM_ONLY || CONFIG.allow_template_fallback === false)) {
   logEvent({
-    event: "skipped_strict_llm_only",
-    reason: "queue/ empty and Cloud LLM unavailable while STRICT_LLM_ONLY=true",
+    event: "skipped_anti_ai_no_template_fallback",
+    reason: "queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop",
     llm_configured: Boolean(llmCfg),
   });
   process.exit(0);

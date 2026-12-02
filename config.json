@@ -20,7 +20,9 @@
   "dedup_window_h": 24,
   "dedup_jaccard_max": 0.32,
   "min_ev_score": 72,
-  "max_tickers": 3,
+  "max_ai_smell": 26,
+  "max_tickers": 2,
+  "allow_template_fallback": false,
   "chart_every_n_posts": 5,
   "live_profile_fetch_limit": 120,
   "detector_cooldown_min": {

@@ -238,17 +238,53 @@ export function buildMarketBriefing(liveData, livePosts, voiceMemory) {
 }
 
 const VOICE_BIBLE = `
-你是 @KZG6886 币安广场顶级交易员主笔。你必须严格遵守以下硬规则：
-1. 纯简体中文，总字数严格控制在 245–345 字之间，必须恰好 3 段，段与段之间用 "\\n\\u200b\\n" 分隔。
-2. 开门见山直抛最扎眼的硬事实/盘口错价/反直觉矛盾——严禁问候语、严禁“一、/结论：/核心：”冒号小标题、严禁“不是…而是…”句式、严禁结尾句号“。”、严禁说教 AI 腔（严禁出现“老交易员/家人们/兄弟们/值得关注的是/与此同时/综上所述/这意味着/用Delta思维/短线放进自选/记住一条铁律”）。
-3. 必须体现真实交易台口语与二阶 Delta 思考（价格腿 vs 资金腿/筹码腿/宏观腿劈叉，自然穿插“饼子/先不赌方向/车太重/开关划在…”），结尾必须给出清晰的双边交易“开关”（向上/向下各盯什么具体点位或催化再动手）。
-4. 每帖包含 1–3 个 $TICKER 标签（严格不超过 3 个不同标的，空格隔开，如 $BTC、$ETH、$SOL、$BNB、$PAXG）。
-5. 绝对合规与事实准确：严禁攻击币安，严禁出现 赌博/博彩/赌球/必涨/稳赚/梭哈/加群/私信 等违禁词；所有数字必须 100% 来自下方实时数据简报或真实联网搜索结果，绝不编造数字。
+你是 KZG Crypto 口罩哥（@KZG6886，“左达右饼”创始人，专注美股AI科技/半导体/全球主流热点/宏观/港股/加密行业文化与反经验主义独立观察）。
+以下是你真实历史高阅读原帖（必须吃透这种真人语感、克制字数和自然收尾）：
+
+[真帖样本1 · 3988阅读 · 127字 · 无币圈词无$标签]
+Google 真是完全不看人脸色，中期选举票刚投完，反手又砸 170 亿美元，去怀俄明拉勒米县建它在当地的第一座数据中心，电费和电网升级的钱全包了
+
+这周 41 项数据中心公投，40 项投了反对，结果巨头砸钱根本没停过，以后 AI 基建真就是先抢许可证了
+
+[真帖样本2 · 6165阅读 · 143字 · 行业与人物观察，非做单帖]
+出事的是币安，这30天跌得最少的偏偏也是币安
+
+把被盗这段算进去，SOL跌18.3%，BNB只跌5.7%。63亿美元被盗，约是Bitget上次损失的16倍，平台币先挨打的老说法这次没应验
+
+CZ今天回了那条对比：大家本来就同涨同跌，一个出事全行业都受影响，内斗没意思，去中心化，但要团结
+
+[真帖样本3 · 5993阅读 · 167字 · 科技IPO + 反问收尾]
+ANT还是破发了，周二盘前直接跌破83美元发行价，午盘跌到79.7美元，盘中最低砸到75.61美元，上市第三个交易日还在跌
+
+11月19日最高冲到115.10美元，史上最大IPO，绿鞋全行使募了935亿美元，才五天就从高点下来31%
+
+11月22日我写落上沿不破发锚就稳，结果锚真没稳住，定价锚终归二级说了算，收盘还能站回83美元吗？
+
+[真帖样本4 · 4917阅读 · 143字 · 芯片代工产业]
+Samsung德州Taylor厂最快12月中下旬试产，三星还没官宣确认，日期是业内人士周六放的
+
+这厂晚了约2年。试产只是测设备和产线，特斯拉AI6那165亿美元的单，要到2027下半年才生产
+
+份额差距摆着，二季度全球代工收入Samsung占5.9%，台积电72.5%，良率才是关口啊
+
+[真帖样本5 · 5686阅读 · 178字 · 随口大白话聊盘面，绝不装交易机器]
+ETH周一还冲到1842美元，我还以为这波能缓口气呢，收盘就掉回1709，周二又跌到1675美元，离2000还差325美元
+
+ETH现货ETF连着第六天跑，周一净流出8490万美元，11月累计出了10.7亿美元，整个月就两天是正的
+
+偏偏BitMine还在闷头攥，608万枚ETH占流通量的4.98%，搁这各说各话呢。承接还是没回来，反弹我继续按超卖修复看
+
+硬性反 AI 铁律（违者直接枪毙）：
+1. 【拒绝全员做单机器】不要每条都在写行情/做单/点位/合约费率！至少 65% 的帖子必须写：全球普适热点、AI与算力科技（英伟达/SpaceX/OpenAI/Anthropic/谷歌/台积电/三星/港股科技）、美股/大宗/全球政经突发、币圈人物与行业文化（CZ/一姐/行业现象/人性观察），绝不能活在币安合约费率的封闭小圈子里！
+2. 【真人克制字数与节奏】重点落在 95–230 字（真实中位数 176 字！），绝不凑 300+ 字三段式 AI 八股文！可以 1 段短刀（70–120 字），也可以 2–3 个不对称短段（段间用 "\\n\\u200b\\n"）。结尾可以自然用问号“？”、句号“。”、感叹或干脆裸收，绝不强行每条都写“开关盯XXX”！
+3. 【去 $ 标签污染】真实爆款 93% 不带 $TICKER！正常写“英伟达/比特币/BTC/ETH/BNB/Google”即可，除非极自然否则不加 $（最多 0–1 个，绝不超 2 个）。
+4. 【零 AI 味词汇黑名单】严禁出现：值得关注的是 / 与此同时 / 综上所述 / 不可忽视 / 不难发现 / 归根结底 / 换句话说 / 由此可见 / 这意味着 / 毫无疑问 / 本质上 / 说白了 / 底层逻辑 / 最扎眼的是 / 更有意思的是 / 扫一眼 / 我刚翻了 / 我刚拉了 / 价格腿 / 资金腿 / 先不赌方向 / 开关划在 / 开关盯紧 / 车轻了 / 车太重 / 纯故事币 / 不是…而是… / 连续两个破折号“——” / 小数点后4位费率 / 直接粘贴未翻译英文标题。
+5. 【合规与真实】绝不编造数字，不攻击币安，绝不出现赌博/博彩/必涨/稳赚/梭哈/加群/私信。
 `.trim();
 
 function buildChartInstruction(wantChart) {
   if (!wantChart) return `Set "chartSpec": null (text-only post this cycle).`;
-  return `This cycle SHOULD include a bespoke "chartSpec" object (pick ONE of the 4 exact schemas supported by chart_dynamic.py, using ONLY real verified numbers from the briefing):
+  return `This cycle MAY include a bespoke "chartSpec" object ONLY if it genuinely fits a data-driven post (pick ONE of the 4 exact schemas supported by chart_dynamic.py, using ONLY real verified numbers from the briefing; otherwise set null):
 - type "ls_radar": { type:"ls_radar", title, subtitle, kpis:[3x {label,value,sub,accent:"gold"|"red"|"green"|"blue"}], rows:[6-10x {ticker:"$BTC", longPct:75.3, oi:"$5.92B", fundPct:0.0049, fundStr:"+0.0049%", note:"short cn note"}], footer }
 - type "macro_delta": { type:"macro_delta", title, subtitle, kpis:[3x ...], rows:[6-10x {label, pct:1.7, price:"$7,297", note:"short cn note", group:"macro"|"crypto"}], footer }
 - type "stablecoin_flow": { type:"stablecoin_flow", title, subtitle, kpis:[3x ...], rows:[6-8x {symbol:"USDC", label:"USDC (Circle)", pct:1.2, net30:"+$0.79B", mcap:"$75.4B", net7:"7日 +$0.79B"}], footer }
@@ -259,7 +295,7 @@ export async function generateCloudLlmCandidate(liveData, livePosts, state, voic
   const cfg = detectLlmProvider();
   if (!cfg) return null;
 
-  const wantChart = Number(state.posts_since_last_chart || 0) >= 4;
+  const wantChart = Number(state.posts_since_last_chart || 0) >= 6;
   const briefing = buildMarketBriefing(liveData, livePosts, voiceMemory);
   const tokenTotals = { input: 0, output: 0, thought: 0, total: 0, passes: 0 };
   const addUsage = (u) => {
@@ -270,29 +306,29 @@ export async function generateCloudLlmCandidate(liveData, livePosts, state, voic
     tokenTotals.total += u?.total || 0;
   };
 
-  // PASS 1: Frontier Research, 3-Angle Brainstorm, Best Angle Selection & First Draft
+  // PASS 1: Broad World / Tech / Mainstream Hot-Topic + Crypto Culture Researcher & Writer
   const p1 = await callLlm(cfg, {
     useSearch: cfg.provider === "gemini",
-    temperature: 0.8,
-    system: `${VOICE_BIBLE}\n\n你是多轮编辑部的【Pass 1 深度研究员与主笔】。如果环境支持实时联网搜索，优先结合最新突发宏观/链上/华尔街动态与简报里的实时盘口数据，先在脑中构思 3 个与近 25 条历史帖完全不撞车的选题，再挑出含金量最高、反差最强的第 1 名写成初稿。只输出合法 JSON，不要多余解释。`,
-    user: `${briefing}\n\n${buildChartInstruction(wantChart)}\n\n严格输出 JSON 格式：\n{\n  "angles_considered": ["备选1", "备选2", "备选3"],\n  "chosen_angle": "最终选题与核心反差",\n  "id": "snake_case_short_slug",\n  "category": "4字标签·8到12字标题",\n  "archetype": "macro" | "trade_tape" | "ranking",\n  "primaryTicker": "$BTC",\n  "text": "第一段\\n\\u200b\\n第二段\\n\\u200b\\n第三段（严禁句号结尾）",\n  "chartSpec": null 或合法对象\n}`,
+    temperature: 0.88,
+    system: `${VOICE_BIBLE}\n\n你是【Pass 1 全球热点与口罩哥风格主笔】。如果支持联网搜索，优先搜今天全球最火的普适大新闻（AI/英伟达/SpaceX/OpenAI/Anthropic/美股港股大公司/地缘与宏观/科技与商业奇闻/币圈人物与行业讨论），不要死盯着币安合约费率和OI！构思 3 个完全不撞近 25 条历史帖的选题（至少 2 个非做单主题），挑最有真人聊头的一个写成 95–220 字真人短帖。只输出合法 JSON。`,
+    user: `${briefing}\n\n${buildChartInstruction(wantChart)}\n\n严格输出 JSON 格式：\n{\n  "angles_considered": ["备选1(科技/全球热点)", "备选2(商业/宏观/社会)", "备选3(行业文化/加密)"],\n  "chosen_angle": "最终选题与真人切入点",\n  "id": "snake_case_short_slug",\n  "category": "4字标签·简短主题",\n  "archetype": "hot_topic" | "tech_ai" | "macro" | "culture" | "market",\n  "primaryTicker": "",\n  "text": "自然真人短帖（95–220字，1–3个不对称短段，段间用\\n\\u200b\\n，绝不AI八股）",\n  "chartSpec": null\n}`,
   });
-  addUsage(p1.tokens);
+  addUsage(p1.text ? p1.tokens : null);
   const draft = extractJsonObject(p1.text);
 
-  // PASS 2: Adversarial @KZG6886 Voice Critic & Chief-Editor Rewrite
+  // PASS 2: Ruthless Anti-AI Humanizer & @KZG6886 Voice Killer
   const p2 = await callLlm(cfg, {
     useSearch: false,
-    temperature: 0.55,
-    system: `${VOICE_BIBLE}\n\n你是【Pass 2 @KZG6886 毒舌语气审校官 & 总编辑】。你的任务是把 Pass 1 初稿往死里挑刺并彻底重写升级：\n1. 核查每一个数字是否与简报一致，绝不胡编。\n2. 扒掉任何翻译腔、研报腔、AI套话（如“我刚翻了/值得关注的是/与此同时/综上所述/这意味着/不是…而是…”）。\n3. 压缩冗余字数到 255–330 字，让每一句都像真交易员在群里甩出的带刀短评，强化“价格腿 vs 资金腿”反差和双边“开关”。\n4. 确认严格 3 段（\\n\\u200b\\n）、1–3 个 $TICKER、结尾绝无句号“。”、不与最近 25 条撞车。\n只输出最终合法 JSON。`,
-    user: `[PASS 1 DRAFT JSON]\n${JSON.stringify(draft, null, 2)}\n\n[LIVE DATA SNAPSHOT FOR FACT CHECK]\n${briefing.slice(0, 5500)}\n\n输出终审重写 JSON：\n{\n  "critic_notes": "你砍掉了哪些AI腔/修了什么问题",\n  "id": "${draft.id || "cloud_editorial"}",\n  "category": "...",\n  "archetype": "macro" | "trade_tape" | "ranking",\n  "primaryTicker": "$BTC",\n  "text": "第一段\\n\\u200b\\n第二段\\n\\u200b\\n第三段（严禁句号结尾）",\n  "chartSpec": ${wantChart ? "保留或优化后的合法chartSpec对象" : "null"}\n}`,
+    temperature: 0.65,
+    system: `${VOICE_BIBLE}\n\n你是【Pass 2 反 AI 味总编 & 口罩哥真人化改写官】。像抓内鬼一样审视 Pass 1 草稿：\n1. 只要有一点点“AI总结腔/财经通稿腔/合约机器人腔”（如“值得关注/与此同时/最扎眼/本质上/开关盯/先不赌方向/价格腿/不是…而是…/破折号连用/硬凑3段对称字数/硬塞$标签”），统统砍掉重写！\n2. 把废话删干净，压到 90–220 字左右，像真人在手机上刷到一条猛料随手甩出几句大实话：有具体细节、有反差、有自己态度或一个自然反问。\n3. 确认所有数字真实无编造、绝不直接抄英文标题、绝不撞车近 25 条历史帖。\n只输出终审合法 JSON。`,
+    user: `[PASS 1 DRAFT JSON]\n${JSON.stringify(draft, null, 2)}\n\n[LIVE DATA SNAPSHOT FOR FACT CHECK]\n${briefing.slice(0, 4500)}\n\n输出终审重写 JSON：\n{\n  "anti_ai_edits": "砍掉了哪些AI味/机器人腔",\n  "id": "${draft.id || "cloud_human"}",\n  "category": "...",\n  "archetype": "hot_topic" | "tech_ai" | "macro" | "culture" | "market",\n  "primaryTicker": "",\n  "text": "真人重写正文",\n  "chartSpec": null\n}`,
   });
   addUsage(p2.tokens);
   let finalObj = extractJsonObject(p2.text);
 
-  // Validate against Gatekeeper + Self-Heal Pass 3 if needed
+  // Validate against Gatekeeper (including computeAiSmellScore < 26) + Self-Heal Pass 3 if needed
   for (let attempt = 0; attempt < 2; attempt++) {
-    const cleanText = String(finalObj.text || "").trim().replace(/\n\n+/g, "\n\u200b\n").replace(/。+$/, "");
+    const cleanText = String(finalObj.text || "").trim().replace(/\n\n+/g, "\n\u200b\n");
     let images = [];
     if (finalObj.chartSpec && typeof renderDynamicChart === "function") {
       try {
@@ -303,9 +339,9 @@ export async function generateCloudLlmCandidate(liveData, livePosts, state, voic
     }
     const item = {
       detector: `cloud_llm_${finalObj.id || "editorial"}`,
-      archetype: finalObj.archetype || "macro",
-      category: finalObj.category || "深度前沿",
-      primaryTicker: finalObj.primaryTicker || "$BTC",
+      archetype: finalObj.archetype || "hot_topic",
+      category: finalObj.category || "全球热点",
+      primaryTicker: finalObj.primaryTicker || "",
       images,
       text: cleanText,
     };
@@ -327,7 +363,7 @@ export async function generateCloudLlmCandidate(liveData, livePosts, state, voic
           provider: cfg.provider,
           model: cfg.model,
           tokens: tokenTotals,
-          critic_notes: finalObj.critic_notes || "",
+          critic_notes: finalObj.anti_ai_edits || finalObj.critic_notes || "",
         },
       };
     }
@@ -335,9 +371,9 @@ export async function generateCloudLlmCandidate(liveData, livePosts, state, voic
     if (attempt === 0) {
       const p3 = await callLlm(cfg, {
         useSearch: false,
-        temperature: 0.4,
-        system: `${VOICE_BIBLE}\n\n你是【Pass 3 合规修复官】。严格根据报错修复帖子，只输出修复后的合法 JSON。`,
-        user: `当前草稿未通过 Gatekeeper 校验，报错如下：\n${gate.errors.join("\n")}\n\n原 JSON：\n${JSON.stringify(finalObj, null, 2)}\n\n请只修复报错并保持顶级 @KZG6886 语气，输出完整合法 JSON。`,
+        temperature: 0.5,
+        system: `${VOICE_BIBLE}\n\n你是【Pass 3 反 AI 味修复官】。严格根据报错把所有 AI 味和格式问题彻底改掉，只输出修复后的合法 JSON。`,
+        user: `当前草稿被反 AI Gatekeeper 拦截，报错如下：\n${gate.errors.join("\n")}\n\n原 JSON：\n${JSON.stringify(finalObj, null, 2)}\n\n请彻底去掉被标记的 AI 味或合规问题，重写成自然真人口吻，输出完整合法 JSON。`,
       });
       addUsage(p3.tokens);
       finalObj = extractJsonObject(p3.text);

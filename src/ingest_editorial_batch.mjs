@@ -233,7 +233,7 @@ for (const p of ordered) {
 
   const ok = errs.length === 0;
   console.log(
-    `#${String(seq).padStart(2, "0")} ${String(p.id).padEnd(36)} | ok=${String(ok).padEnd(5)} | ev=${String(lint.ev.score).padStart(3)} | len=${String(lint.cleanLen).padStart(3)} | tkr=${lint.tickers.join(",").padEnd(18)} | liveJ=${maxLiveJac.toFixed(3)} | qJ=${maxSelfJac.toFixed(3)} | chart=${(p.chartSpec?.type || "-").padEnd(15)} | ${errs.join("; ")}`
+    `#${String(seq).padStart(2, "0")} ${String(p.id).padEnd(36)} | ok=${String(ok).padEnd(5)} | ev=${String(lint.ev.score).padStart(3)} | ai=${String(lint.ev.aiSmell ?? 0).padStart(2)} | len=${String(lint.cleanLen).padStart(3)} | tkr=${(lint.tickers.join(",") || "-").padEnd(14)} | liveJ=${maxLiveJac.toFixed(3)} | qJ=${maxSelfJac.toFixed(3)} | chart=${(p.chartSpec?.type || "-").padEnd(12)} | ${errs.join("; ")}`
   );
 
   if (!ok) {
@@ -245,9 +245,9 @@ for (const p of ordered) {
   const outObj = {
     source: `antigravity_newsroom_${p.id}`,
     detector: `ag_newsroom_${p.id}`,
-    archetype: p.archetype || "macro",
-    category: p.category || "深度前沿",
-    primaryTicker: p.primaryTicker || lint.tickers[0] || "$BTC",
+    archetype: p.archetype || "hot_topic",
+    category: p.category || "全球热点",
+    primaryTicker: p.primaryTicker || lint.tickers[0] || "",
     expires_at: p.expires_at || expiresIso,
     text: normalizedText,
     ...(p.thesisGuard ? { thesisGuard: p.thesisGuard } : {}),
