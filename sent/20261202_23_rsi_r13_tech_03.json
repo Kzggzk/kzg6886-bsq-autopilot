@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_03",
+  "detector": "ag_newsroom_rsi_r13_tech_03",
+  "archetype": "tech_ai",
+  "category": "ai_power",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "彭博扒出SpaceX交给得州环保署的许可文件：星舰基地拟建240亿美元AI超算，配套约4.3GW的Bloom Energy燃料电池。Bloom两日大涨，12月1日再拉近20%收报230.77美元。\n​\n4.3GW抵得上四座大型核电机组，超Bloom年底2GW年产能两倍，美国电网排队逼得巨头拉天然气自发电。\n​\n但环评不是实单，金额与交付表全没披露，今年指引市盈率已拉近70倍，就看出不出8-K实锤，没落纸前定价随时证伪",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "9个极端费率",
+      "标普+2.99%",
+      "恐贪12",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394625420779281,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394625420779281?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-02T18:14:56.974Z",
+  "published_bj": "2026-12-03 02:14:56 BJ"
+}
