@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 62,
+  "posts_since_last_chart": 63,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -122,7 +122,8 @@
     "ag_newsroom_rsi_r13_tech_08": "2026-12-03T09:10:56.417Z",
     "ag_newsroom_desk3_eth_etf_12d_bitmine_tomlee": "2026-12-03T10:10:59.502Z",
     "ag_newsroom_desk1_08": "2026-12-03T11:10:59.238Z",
-    "ag_newsroom_rsi_r15_crypto_06_eth_glamsterdam_hoodi_dec15": "2026-12-03T12:10:58.966Z"
+    "ag_newsroom_rsi_r15_crypto_06_eth_glamsterdam_hoodi_dec15": "2026-12-03T12:10:58.966Z",
+    "ag_newsroom_rsi_r13_tech_09": "2026-12-03T14:04:18.142Z"
   },
   "tickers": {
     "$HYPE": "2026-12-02T03:23:45.098Z",
@@ -173,7 +174,7 @@
     "$KORU": "2026-12-01T20:38:23.100Z",
     "$ARIA": "2026-12-02T00:30:36.969Z"
   },
-  "variant_cursor": 171,
+  "variant_cursor": 172,
   "last_6h_report_slot": "2026-12-03_H18",
   "last_switch": {
     "symbol": "BTCUSDT",

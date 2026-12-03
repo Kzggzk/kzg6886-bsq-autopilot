@@ -1,25 +1,24 @@
 {
-  "updated_at": "2026-12-03T13:51:59.733Z",
-  "mature_sample_count": 115,
+  "updated_at": "2026-12-03T14:04:17.356Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 11,
   "theme_multipliers": {
-    "macro_equities": 1.49,
+    "macro_equities": 1.5,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.6,
+    "fng_sentiment": 1.09,
     "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "fng_sentiment",
     "macro_equities"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -5,
     "world_macro_crypto_divergence": 11,
     "deribit_options_pain_delta": -5,
-    "fng_extreme_positioning_delta": 2,
+    "fng_extreme_positioning_delta": -2,
     "oi_funding_snapshot_delta": -10,
     "binance_official_event_alpha": 1,
     "world_headline_desk_take": 11,
@@ -50,7 +49,7 @@
     },
     {
       "id": "394441137649527",
-      "views": 4006,
+      "views": 4030,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
@@ -62,13 +61,13 @@
     },
     {
       "id": "394785955022988",
-      "views": 3733,
+      "views": 3760,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },
     {
       "id": "394777883434737",
-      "views": 3491,
+      "views": 3516,
       "likes": 1,
       "snippet": "十年期日债今天拍卖时，最低中标价和平均中标价对应的收益率只差 1.8 个基点，上次差 3.2 个基点，两次数据都只有日本"
     }

@@ -1,0 +1,46 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_09",
+  "detector": "ag_newsroom_rsi_r13_tech_09",
+  "archetype": "tech_ai",
+  "category": "cloud_ai",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "谷歌AI基建掌门Amin Vahdat在12月1日路透大会放话，除甲骨文和黑石系Crux AI外，还将签更多第三方云协议外卖TPU，否认这拖累自家模型研发。\n​\n路透点破了账本压力：Alphabet今年资本开支或破2000亿美元，连着两季录得负现金流，上市22年头一回。放开TPU外销，用外部订单摊薄自研芯片和2028年锁电成本，比单靠自家云回本现实得多。\n​\n下季财报就看自由现金流能否止血",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动18.4%",
+      "26个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+2.78%",
+      "VIX 20.6",
+      "恐贪13",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394917716077431,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394917716077431?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T14:04:18.141Z",
+  "published_bj": "2026-12-03 22:04:18 BJ"
+}
