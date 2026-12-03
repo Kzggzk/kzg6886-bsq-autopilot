@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T01:26:45.032Z",
+  "updated_at": "2026-12-03T01:47:20.529Z",
   "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 5,
+  "pending_6h": 6,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.5,
+    "etf_capital_flow": 1.22,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -15,16 +15,16 @@
     "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -7,
+    "switch_callback_verdict": -9,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 3,
-    "world_headline_desk_take": -7,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": -9,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 10,
+    "intraday_reversal_delta_tape": 8,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -4,
@@ -35,9 +35,9 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 14,
-    "defillama_stablecoin_flow": -1,
-    "defillama_chain_tvl_rotation": -1,
+    "defillama_protocol_rev": 13,
+    "defillama_stablecoin_flow": -5,
+    "defillama_chain_tvl_rotation": -5,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
@@ -61,7 +61,7 @@
     },
     {
       "id": "394441137649527",
-      "views": 3799,
+      "views": 3800,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
