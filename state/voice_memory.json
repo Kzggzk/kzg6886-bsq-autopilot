@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T05:40:55.738Z",
-  "mature_sample_count": 114,
+  "updated_at": "2026-12-03T06:08:54.744Z",
+  "mature_sample_count": 111,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.33,
+    "etf_capital_flow": 1.52,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -15,29 +15,29 @@
     "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -8,
+    "switch_callback_verdict": -7,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
-    "fng_extreme_positioning_delta": -3,
+    "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 0,
-    "world_headline_desk_take": -8,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": -7,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 9,
+    "intraday_reversal_delta_tape": 10,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
-    "neg_funding_basis": -4,
-    "ls_crowding_radar": 5,
+    "neg_funding_basis": -5,
+    "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -10,
     "volume_dominance_bstocks": 0,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 14,
-    "defillama_stablecoin_flow": -3,
-    "defillama_chain_tvl_rotation": -3,
+    "defillama_protocol_rev": 7,
+    "defillama_stablecoin_flow": -1,
+    "defillama_chain_tvl_rotation": -1,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
@@ -49,13 +49,13 @@
     },
     {
       "id": "394441137649527",
-      "views": 3836,
+      "views": 3842,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
       "id": "394212768592148",
-      "views": 3780,
+      "views": 3781,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     },
