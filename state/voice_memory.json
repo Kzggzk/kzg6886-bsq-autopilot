@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T08:43:38.300Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T09:10:55.769Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 12,
   "theme_multipliers": {
-    "macro_equities": 1.52,
+    "macro_equities": 1.53,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.82,
@@ -49,7 +49,7 @@
     },
     {
       "id": "394441137649527",
-      "views": 3857,
+      "views": 3862,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
