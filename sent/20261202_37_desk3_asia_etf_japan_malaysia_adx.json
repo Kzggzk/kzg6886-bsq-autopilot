@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk3_asia_etf_japan_malaysia_adx",
+  "detector": "ag_newsroom_desk3_asia_etf_japan_malaysia_adx",
+  "archetype": "industry",
+  "category": "全球ETF版图",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。\n​\n日经称日本即便2028年放行加密ETF，也计划把它挡在3048万个免税NISA账户外，炒股免税、买币照交20%税。周边市场没等它：马来西亚交易所今日挂牌全球首只伊斯兰合规现货比特币ETF，阿布扎比ADX定于12月9日上线灰度GBTC和ETHE。\n​\n税制把入口卡死，12月9日阿布扎比首周成交就是最硬的验货窗口。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 95,
+    "regime": "hot",
+    "drivers": [
+      "15个活跃币波动>=10%",
+      "14个极端费率",
+      "标普+2.78%",
+      "恐贪13",
+      "突发消息6条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394785955022988,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394785955022988?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T05:08:09.889Z",
+  "published_bj": "2026-12-03 13:08:09 BJ"
+}
