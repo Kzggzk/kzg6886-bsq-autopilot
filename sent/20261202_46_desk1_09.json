@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_desk1_09",
+  "detector": "ag_newsroom_desk1_09",
+  "archetype": "tech_ai",
+  "category": "cloud_ai",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "AWS在re:Invent发布官方文件，新芯片Trainium3SR用Trainium3算输入、配专用SRAM芯片管吐字，新模型Ergo跑出每秒2200个token，提速近五倍\n​\nSam Altman现身AWS主舞台站台，OpenAI锁下2027年起2GW的Trainium算力，亚马逊自研芯片年化营收也已突破250亿美元\n​\n云巨头拿自研ASIC压单token推理成本、切英伟达毛利份额，明年看OpenAI这2GW交付能不能如期兑现",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动18.4%",
+      "28个活跃币波动>=10%",
+      "6个极端费率",
+      "标普+2.54%",
+      "恐贪13",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394934132392022,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394934132392022?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T15:11:06.037Z",
+  "published_bj": "2026-12-03 23:11:06 BJ"
+}
