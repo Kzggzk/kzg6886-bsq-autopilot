@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T11:44:22.444Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T12:10:58.129Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 13,
+  "pending_6h": 10,
   "theme_multipliers": {
-    "macro_equities": 1.53,
+    "macro_equities": 1.46,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.03,
+    "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -20,25 +20,25 @@
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 4,
-    "world_headline_desk_take": 4,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": 1,
     "session_liquidity_clock_delta": -7,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 8,
+    "intraday_reversal_delta_tape": 5,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": 7,
+    "volume_dominance_bstocks": 6,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 0,
-    "defillama_stablecoin_flow": 0,
-    "defillama_chain_tvl_rotation": -8,
-    "cross_asset_macro_tape": 7
+    "defillama_protocol_rev": -5,
+    "defillama_stablecoin_flow": -5,
+    "defillama_chain_tvl_rotation": -10,
+    "cross_asset_macro_tape": 6
   },
   "recent_winners": [
     {
@@ -49,7 +49,7 @@
     },
     {
       "id": "394441137649527",
-      "views": 3883,
+      "views": 3889,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
@@ -61,7 +61,7 @@
     },
     {
       "id": "394785955022988",
-      "views": 3378,
+      "views": 3433,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },

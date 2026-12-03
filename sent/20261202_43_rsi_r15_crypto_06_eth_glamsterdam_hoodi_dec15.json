@@ -1,0 +1,46 @@
+{
+  "source": "antigravity_newsroom_rsi_r15_crypto_06_eth_glamsterdam_hoodi_dec15",
+  "detector": "ag_newsroom_rsi_r15_crypto_06_eth_glamsterdam_hoodi_dec15",
+  "archetype": "industry",
+  "category": "以太坊协议",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "以太坊基金会12月1日公告敲定，推迟的Glamsterdam升级改在12月15日登陆Hoodi测试网，区块Gas上限同步提到200M，主网日期未定。\n​\n此前卡壳源于EIP-8037提高状态创建Gas成本，怕撞坏老合约；开发者在ACDC #192决定照推不改，连同ePBS和区块级访问列表一起打包，用并行读写换扩容，写死固定Gas的老合约得自行适配。12月15日测试网激活直接验货，不报错主网排期才算有谱。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动17.3%",
+      "51个活跃币波动>=10%",
+      "7个极端费率",
+      "标普+2.78%",
+      "VIX 20.6",
+      "恐贪13",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394889866767620,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394889866767620?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T12:10:58.965Z",
+  "published_bj": "2026-12-03 20:10:58 BJ"
+}
