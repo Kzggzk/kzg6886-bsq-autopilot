@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T23:24:34.612Z",
+  "updated_at": "2026-12-03T23:29:40.009Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -8,7 +8,7 @@
     "options_deribit": 0.65,
     "fng_sentiment": 1.09,
     "etf_capital_flow": 0.65,
-    "funding_squeeze": 0.94,
+    "funding_squeeze": 0.95,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [],
@@ -47,7 +47,7 @@
     },
     {
       "id": "394785955022988",
-      "views": 4348,
+      "views": 4349,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },
