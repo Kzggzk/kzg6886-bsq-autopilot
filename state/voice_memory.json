@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:40:09.426Z",
+  "updated_at": "2026-12-03T02:58:44.030Z",
   "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 5,
@@ -7,7 +7,7 @@
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.31,
+    "etf_capital_flow": 1.15,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -15,16 +15,16 @@
     "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -8,
+    "switch_callback_verdict": -9,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 2,
-    "world_headline_desk_take": -8,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": -9,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 9,
+    "intraday_reversal_delta_tape": 8,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -4,
@@ -35,9 +35,9 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 14,
-    "defillama_stablecoin_flow": -4,
-    "defillama_chain_tvl_rotation": -4,
+    "defillama_protocol_rev": 12,
+    "defillama_stablecoin_flow": -6,
+    "defillama_chain_tvl_rotation": -6,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
