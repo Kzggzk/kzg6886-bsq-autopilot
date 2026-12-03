@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T01:47:20.529Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T02:07:44.492Z",
+  "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 6,
+  "pending_6h": 5,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.22,
+    "etf_capital_flow": 1.26,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -35,9 +35,9 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 13,
-    "defillama_stablecoin_flow": -5,
-    "defillama_chain_tvl_rotation": -5,
+    "defillama_protocol_rev": 14,
+    "defillama_stablecoin_flow": -4,
+    "defillama_chain_tvl_rotation": -4,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
@@ -61,7 +61,7 @@
     },
     {
       "id": "394441137649527",
-      "views": 3800,
+      "views": 3803,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
