@@ -1,30 +1,28 @@
 {
-  "updated_at": "2026-12-03T06:40:54.400Z",
-  "mature_sample_count": 113,
+  "updated_at": "2026-12-03T07:10:53.514Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.46,
+    "etf_capital_flow": 0.8,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [
-    "etf_capital_flow"
-  ],
+  "top_human_themes": [],
   "detector_boosts": {
-    "switch_callback_verdict": -7,
+    "switch_callback_verdict": -10,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 1,
-    "world_headline_desk_take": 1,
+    "binance_official_event_alpha": -4,
+    "world_headline_desk_take": -4,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 10,
+    "intraday_reversal_delta_tape": 5,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -5,
@@ -35,9 +33,9 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 6,
-    "defillama_stablecoin_flow": -2,
-    "defillama_chain_tvl_rotation": -2,
+    "defillama_protocol_rev": -3,
+    "defillama_stablecoin_flow": -10,
+    "defillama_chain_tvl_rotation": -10,
     "cross_asset_macro_tape": -10
   },
   "recent_winners": [
@@ -49,13 +47,13 @@
     },
     {
       "id": "394441137649527",
-      "views": 3842,
+      "views": 3854,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
       "id": "394212768592148",
-      "views": 3781,
+      "views": 3784,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     },
@@ -67,7 +65,7 @@
     },
     {
       "id": "394204304085250",
-      "views": 3299,
+      "views": 3302,
       "likes": 3,
       "snippet": "$BTC 从日内低点 57,831 拉回来 +5.0%，现价 60,703（24h +2.4%），离日内高点 61,47"
     }

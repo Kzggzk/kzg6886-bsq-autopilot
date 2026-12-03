@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk1_07",
+  "detector": "ag_newsroom_desk1_07",
+  "archetype": "tech_ai",
+  "category": "us_tech_stocks",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "上周ANT破发最低砸到73.85美元，市场一度以为史上最大IPO锚碎了，结果五天拉回30%多，11月30日大涨15.86%首次站上百元收报106.45，隔天接着收到110.76美元\n​\n大涨当天CEO Dario Amodei还把下一代模型预训练推迟至少6周到明年1月，股价愣是没跌，全靠12月1日生效的MSCI指数买盘托底，外加广发香港估算11月ARR升到891亿美元\n​\n现在流通盘才约6%，12月15日解禁才是真考场，先看吧",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动8.4%",
+      "22个活跃币波动>=10%",
+      "12个极端费率",
+      "标普+2.78%",
+      "恐贪13",
+      "突发消息10条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394816120288059,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394816120288059?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T07:10:54.450Z",
+  "published_bj": "2026-12-03 15:10:54 BJ"
+}
