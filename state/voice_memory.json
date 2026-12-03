@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T07:44:56.377Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T08:10:56.028Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 3,
+  "pending_6h": 8,
   "theme_multipliers": {
-    "macro_equities": 1.12,
+    "macro_equities": 1.16,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 0.81,
+    "etf_capital_flow": 0.82,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -16,13 +16,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": -10,
-    "world_macro_crypto_divergence": -10,
+    "world_macro_crypto_divergence": -9,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
     "binance_official_event_alpha": 0,
     "world_headline_desk_take": 0,
-    "session_liquidity_clock_delta": -10,
+    "session_liquidity_clock_delta": -9,
     "relative_strength_pair_delta": -10,
     "intraday_reversal_delta_tape": 6,
     "perp_spot_basis_arbitrage": -10,
@@ -43,13 +43,13 @@
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5318,
+      "views": 5322,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
     {
       "id": "394441137649527",
-      "views": 3854,
+      "views": 3855,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
@@ -67,7 +67,7 @@
     },
     {
       "id": "394204304085250",
-      "views": 3303,
+      "views": 3305,
       "likes": 3,
       "snippet": "$BTC 从日内低点 57,831 拉回来 +5.0%，现价 60,703（24h +2.4%），离日内高点 61,47"
     }
