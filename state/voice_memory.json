@@ -1,28 +1,26 @@
 {
-  "updated_at": "2026-12-03T14:04:17.356Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T14:37:44.978Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 11,
   "theme_multipliers": {
-    "macro_equities": 1.5,
+    "macro_equities": 0.84,
     "options_deribit": 0.65,
     "fng_sentiment": 1.09,
     "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [
-    "macro_equities"
-  ],
+  "top_human_themes": [],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": 11,
+    "world_macro_crypto_divergence": 6,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -2,
-    "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 1,
-    "world_headline_desk_take": 11,
-    "session_liquidity_clock_delta": 2,
+    "oi_funding_snapshot_delta": -2,
+    "binance_official_event_alpha": -4,
+    "world_headline_desk_take": 6,
+    "session_liquidity_clock_delta": -3,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": 5,
     "perp_spot_basis_arbitrage": -5,
@@ -30,7 +28,7 @@
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": 7,
+    "volume_dominance_bstocks": -2,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
@@ -38,20 +36,26 @@
     "defillama_protocol_rev": -5,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -10,
-    "cross_asset_macro_tape": 7
+    "cross_asset_macro_tape": -2
   },
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 6876,
+      "views": 6878,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
     {
       "id": "394441137649527",
-      "views": 4030,
+      "views": 4073,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
+    },
+    {
+      "id": "394785955022988",
+      "views": 3853,
+      "likes": 0,
+      "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },
     {
       "id": "394212768592148",
@@ -60,14 +64,8 @@
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     },
     {
-      "id": "394785955022988",
-      "views": 3760,
-      "likes": 0,
-      "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
-    },
-    {
       "id": "394777883434737",
-      "views": 3516,
+      "views": 3590,
       "likes": 1,
       "snippet": "十年期日债今天拍卖时，最低中标价和平均中标价对应的收益率只差 1.8 个基点，上次差 3.2 个基点，两次数据都只有日本"
     }
