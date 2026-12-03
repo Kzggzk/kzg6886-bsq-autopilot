@@ -1,34 +1,36 @@
 {
-  "updated_at": "2026-12-03T07:10:53.514Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-03T07:44:09.807Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 3,
   "theme_multipliers": {
-    "macro_equities": 0.65,
+    "macro_equities": 1.12,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 0.8,
+    "etf_capital_flow": 0.81,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [],
+  "top_human_themes": [
+    "macro_equities"
+  ],
   "detector_boosts": {
     "switch_callback_verdict": -10,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": -4,
-    "world_headline_desk_take": -4,
+    "binance_official_event_alpha": 0,
+    "world_headline_desk_take": 0,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 5,
+    "intraday_reversal_delta_tape": 6,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": 0,
+    "volume_dominance_bstocks": 2,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
@@ -36,12 +38,12 @@
     "defillama_protocol_rev": -3,
     "defillama_stablecoin_flow": -10,
     "defillama_chain_tvl_rotation": -10,
-    "cross_asset_macro_tape": -10
+    "cross_asset_macro_tape": -6
   },
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5308,
+      "views": 5318,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
@@ -65,7 +67,7 @@
     },
     {
       "id": "394204304085250",
-      "views": 3302,
+      "views": 3303,
       "likes": 3,
       "snippet": "$BTC 从日内低点 57,831 拉回来 +5.0%，现价 60,703（24h +2.4%），离日内高点 61,47"
     }
