@@ -1,31 +1,30 @@
 {
-  "updated_at": "2026-12-03T10:43:52.694Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-03T11:10:58.392Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 15,
   "theme_multipliers": {
     "macro_equities": 1.53,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.53,
+    "etf_capital_flow": 1,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "macro_equities",
-    "etf_capital_flow"
+    "macro_equities"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -7,
+    "switch_callback_verdict": -10,
     "world_macro_crypto_divergence": 11,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 7,
-    "world_headline_desk_take": 7,
+    "binance_official_event_alpha": 4,
+    "world_headline_desk_take": 4,
     "session_liquidity_clock_delta": -7,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 11,
+    "intraday_reversal_delta_tape": 8,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -5,
@@ -36,39 +35,39 @@
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
     "oversold_capitulation_watch": 5,
-    "defillama_protocol_rev": 7,
-    "defillama_stablecoin_flow": 7,
-    "defillama_chain_tvl_rotation": -1,
+    "defillama_protocol_rev": 0,
+    "defillama_stablecoin_flow": 0,
+    "defillama_chain_tvl_rotation": -8,
     "cross_asset_macro_tape": 7
   },
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5368,
+      "views": 5370,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
     {
       "id": "394441137649527",
-      "views": 3876,
+      "views": 3880,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
       "id": "394212768592148",
-      "views": 3786,
+      "views": 3788,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     },
     {
       "id": "394204304085250",
-      "views": 3336,
+      "views": 3342,
       "likes": 3,
       "snippet": "$BTC 从日内低点 57,831 拉回来 +5.0%，现价 60,703（24h +2.4%），离日内高点 61,47"
     },
     {
       "id": "394008314172019",
-      "views": 3336,
+      "views": 3338,
       "likes": 2,
       "snippet": "币安高成交跌幅榜前排砸出了 $IDOL ：24h 重挫 -15.2% 报 0.0202，合约放量 4900 万美元 ​ "
     }

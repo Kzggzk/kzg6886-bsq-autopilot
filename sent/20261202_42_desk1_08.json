@@ -1,0 +1,46 @@
+{
+  "source": "antigravity_newsroom_desk1_08",
+  "detector": "ag_newsroom_desk1_08",
+  "archetype": "tech_ai",
+  "category": "us_tech_stocks",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "亚马逊盘后发公告给130亿美元可转债定完价，算上20亿超额配售最高能融150亿，票息才0.75%，2030年到期，初始转股价341.23美元，较收盘价溢价30%\n​\n翻前三季财报账本，亚马逊资本开支和投资比经营现金流多花1256亿美元，长期债务滚到1731亿。云巨头靠0.75%低息可转债续血、花13.85亿买上限期权防稀释，AI基建后半场比的就是融资成本，若明年云增速跑不赢折旧压力，高投入逻辑就失效",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动15.6%",
+      "33个活跃币波动>=10%",
+      "8个极端费率",
+      "标普+2.78%",
+      "VIX 20.2",
+      "恐贪13",
+      "突发消息12条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394875122248744,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394875122248744?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T11:10:59.237Z",
+  "published_bj": "2026-12-03 19:10:59 BJ"
+}
