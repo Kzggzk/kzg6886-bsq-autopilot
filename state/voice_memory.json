@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:07:44.492Z",
+  "updated_at": "2026-12-03T02:39:14.293Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
   "pending_6h": 5,
@@ -7,7 +7,7 @@
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.26,
+    "etf_capital_flow": 1.31,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -15,16 +15,16 @@
     "etf_capital_flow"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -9,
+    "switch_callback_verdict": -8,
     "world_macro_crypto_divergence": -10,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": -3,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": 1,
-    "world_headline_desk_take": -9,
+    "binance_official_event_alpha": 2,
+    "world_headline_desk_take": -8,
     "session_liquidity_clock_delta": -10,
     "relative_strength_pair_delta": -10,
-    "intraday_reversal_delta_tape": 8,
+    "intraday_reversal_delta_tape": 9,
     "perp_spot_basis_arbitrage": -10,
     "altcoin_momentum_rotation": -10,
     "neg_funding_basis": -4,
@@ -43,31 +43,31 @@
   "recent_winners": [
     {
       "id": "394091281232398",
-      "views": 5307,
+      "views": 5308,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
     },
     {
       "id": "393755035749686",
-      "views": 4343,
+      "views": 4344,
       "likes": 4,
       "snippet": "感恩节前有条硬政策直接被假期埋了：11月25日USTR抛出14个经济体301产能过剩裁定，点名中欧日韩越印等，拟加15%"
     },
     {
       "id": "393738881606258",
-      "views": 4050,
+      "views": 4051,
       "likes": 3,
       "snippet": "GTC今天开幕，勋子（黄仁勋）没上台；12月1日闭门问话没新料，折价继续收敛，有新料，AA-只是起步。 开幕地华盛顿罗纳"
     },
     {
       "id": "394441137649527",
-      "views": 3803,
+      "views": 3805,
       "likes": 6,
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
       "id": "394212768592148",
-      "views": 3779,
+      "views": 3780,
       "likes": 1,
       "snippet": "美股已经先走了，标普500 站上 7,345（+6.29%）、道指 +5.56%，饼子 $BTC 却还趴在 60,471"
     }
