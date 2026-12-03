@@ -1,0 +1,43 @@
+{
+  "source": "antigravity_newsroom_desk2_12",
+  "detector": "ag_newsroom_desk2_12",
+  "archetype": "hot_topic",
+  "category": "global_auto",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "欧盟对中国混动车设限生效当天，福特发布公告称2028年停掉德国科隆整车产线，波及2300人。此前投入20亿美元做电动化改造仍算不过成本账，如今还要计提最高22亿美元相关费用\n​\n中国车企反手已在匈牙利和西班牙建厂落子，单靠关税墙拦不住已经本土化的产能",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 90,
+    "regime": "hot",
+    "drivers": [
+      "18个活跃币波动>=10%",
+      "15个极端费率",
+      "标普+2.78%",
+      "恐贪13",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394773668372459,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394773668372459?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T04:18:10.209Z",
+  "published_bj": "2026-12-03 12:18:10 BJ"
+}

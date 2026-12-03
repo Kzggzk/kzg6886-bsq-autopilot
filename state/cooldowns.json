@@ -1,5 +1,5 @@
 {
-  "posts_since_last_chart": 54,
+  "posts_since_last_chart": 55,
   "detectors": {
     "defillama_protocol_rev": "2026-12-01T12:02:48.747Z",
     "neg_funding_basis": "2026-12-01T10:53:43.409Z",
@@ -114,7 +114,8 @@
     "ag_newsroom_desk1_10": "2026-12-02T23:12:53.533Z",
     "ag_newsroom_desk2_07": "2026-12-02T23:46:27.593Z",
     "ag_newsroom_rsi_r15_crypto_05_xrpl_lending_formal_verification": "2026-12-03T00:20:03.919Z",
-    "ag_newsroom_desk1_02": "2026-12-03T00:53:33.210Z"
+    "ag_newsroom_desk1_02": "2026-12-03T00:53:33.210Z",
+    "ag_newsroom_desk2_12": "2026-12-03T04:18:10.210Z"
   },
   "tickers": {
     "$HYPE": "2026-12-02T03:23:45.098Z",
@@ -165,8 +166,8 @@
     "$KORU": "2026-12-01T20:38:23.100Z",
     "$ARIA": "2026-12-02T00:30:36.969Z"
   },
-  "variant_cursor": 163,
-  "last_6h_report_slot": "2026-12-03_H06",
+  "variant_cursor": 164,
+  "last_6h_report_slot": "2026-12-03_H12",
   "last_switch": {
     "symbol": "BTCUSDT",
     "ticker": "$BTC",
@@ -176,5 +177,5 @@
     "ts": "2026-12-01T23:24:44.632Z",
     "postId": 394347661378504
   },
-  "last_low_water_alert_at": "2026-12-02T01:38:46.722Z"
+  "last_low_water_alert_at": "2026-12-03T04:18:10.209Z"
 }
