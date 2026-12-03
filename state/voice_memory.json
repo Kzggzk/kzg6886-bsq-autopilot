@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T00:20:02.891Z",
+  "updated_at": "2026-12-03T00:53:32.418Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 5,
   "theme_multipliers": {
-    "macro_equities": 1.6,
+    "macro_equities": 1.5,
     "options_deribit": 0.65,
     "fng_sentiment": 1.06,
     "etf_capital_flow": 1.6,
@@ -12,18 +12,18 @@
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "macro_equities",
-    "etf_capital_flow"
+    "etf_capital_flow",
+    "macro_equities"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -6,
-    "world_macro_crypto_divergence": -6,
+    "world_macro_crypto_divergence": -7,
     "deribit_options_pain_delta": -10,
     "fng_extreme_positioning_delta": 0,
     "oi_funding_snapshot_delta": -10,
     "binance_official_event_alpha": 10,
     "world_headline_desk_take": 0,
-    "session_liquidity_clock_delta": -6,
+    "session_liquidity_clock_delta": -7,
     "relative_strength_pair_delta": -10,
     "intraday_reversal_delta_tape": 11,
     "perp_spot_basis_arbitrage": -10,
@@ -31,7 +31,7 @@
     "neg_funding_basis": -4,
     "ls_crowding_radar": 5,
     "crowded_pos_funding_vs_spot": -10,
-    "volume_dominance_bstocks": 13,
+    "volume_dominance_bstocks": 12,
     "whale_quiet_volume": -10,
     "eth_btc_leverage_density": -10,
     "taker_flow_imbalance": -10,
@@ -39,7 +39,7 @@
     "defillama_protocol_rev": 14,
     "defillama_stablecoin_flow": 0,
     "defillama_chain_tvl_rotation": 0,
-    "cross_asset_macro_tape": 0
+    "cross_asset_macro_tape": -1
   },
   "recent_winners": [
     {
@@ -47,12 +47,6 @@
       "views": 5307,
       "likes": 3,
       "snippet": "今天闭门问话能不能出东西，变量就一个：周三那份笔录。勋子今天进国会山，问他的只剩外交事务和中国特别委员会，情报委员会被踢"
-    },
-    {
-      "id": "393655998479500",
-      "views": 5089,
-      "likes": 2,
-      "snippet": "World Liberty Financial昨天断臂去杠杆：链上割肉卖出12,121枚 $ETH （均价1,655、较"
     },
     {
       "id": "393755035749686",
@@ -65,6 +59,12 @@
       "views": 4050,
       "likes": 3,
       "snippet": "GTC今天开幕，勋子（黄仁勋）没上台；12月1日闭门问话没新料，折价继续收敛，有新料，AA-只是起步。 开幕地华盛顿罗纳"
+    },
+    {
+      "id": "394441137649527",
+      "views": 3786,
+      "likes": 6,
+      "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
       "id": "394212768592148",

@@ -1,0 +1,44 @@
+{
+  "source": "antigravity_newsroom_desk1_02",
+  "detector": "ag_newsroom_desk1_02",
+  "archetype": "tech_ai",
+  "category": "semiconductors",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "喊了多年要用晶圆级芯片挑落GPU的Cerebras，最终还是跟英伟达搭伙了。\n​\n英伟达官方文件写得很清楚，两边做推理拆分：GB300吃重算力的输入预填充，Cerebras CS-3靠片上SRAM管高速吐字，全套归英伟达Dynamo软件调度。消息一出CBRS盘中飙超25%，收盘涨17.29%\n​\n英伟达把异构硬件收进自家调度底座，利润池和软件定价权仍在手里，一旦Dynamo商用兑现，独立推理芯片厂的估值都得重新计价",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 88,
+    "regime": "hot",
+    "drivers": [
+      "10个活跃币波动>=10%",
+      "11个极端费率",
+      "标普+2.78%",
+      "恐贪13",
+      "突发消息5条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394723381637198,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394723381637198?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T00:53:33.207Z",
+  "published_bj": "2026-12-03 08:53:33 BJ"
+}
