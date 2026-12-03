@@ -1,0 +1,45 @@
+{
+  "source": "antigravity_newsroom_rsi_r13_tech_10",
+  "detector": "ag_newsroom_rsi_r13_tech_10",
+  "archetype": "tech_ai",
+  "category": "us_software",
+  "has_image": false,
+  "image_urls": [],
+  "published_text": "Okta 12月1日盘后发财报，三季度营收8.34亿美元涨12%、每股收益1.04美元双双超预期，RPO破50亿，股价却在日内跌4.59%后盘后再砸近一成。\n​\n据CNBC和公司披露，症结在四季度营收指引8.37亿至8.41亿美元、增速降到10%至11%。管理层猛讲AI代理拉动，可高估值SaaS只要指引贴近一成增速，资金照样先砍倍数。\n​\n12月2日盘后轮到年内跌约三成的Salesforce和Snowflake交卷，指引偏软的话，软件修复就落空。",
+  "ev": {
+    "score": 100,
+    "aiSmell": 0,
+    "aiFlags": [],
+    "xFidelity": 100,
+    "reasons": [
+      "x_len_core(+18)",
+      "zero_ai(+16)",
+      "source_grounded(+8)",
+      "mechanism_depth(+8)",
+      "falsifiable_anchor(+8)",
+      "concrete_data(+5)",
+      "calm_x_ending(+4)",
+      "clean_no_cashtag(+4)"
+    ]
+  },
+  "learned_boost": 0,
+  "market_heat": {
+    "score": 100,
+    "regime": "hot",
+    "drivers": [
+      "BTC波动18.4%",
+      "30个活跃币波动>=10%",
+      "10个极端费率",
+      "标普+2.97%",
+      "恐贪13",
+      "突发消息13条"
+    ]
+  },
+  "tickers": [],
+  "publish_result": {
+    "id": 394950273083804,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394950273083804?r=H8I8GFRQ&l=zh-CN"
+  },
+  "published_at": "2026-12-03T16:16:46.635Z",
+  "published_bj": "2026-12-04 00:16:46 BJ"
+}
