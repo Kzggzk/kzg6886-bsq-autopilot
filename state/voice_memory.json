@@ -1,26 +1,28 @@
 {
-  "updated_at": "2026-12-04T23:38:09.858Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-04T23:43:14.940Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 2,
   "theme_multipliers": {
-    "macro_equities": 0.97,
+    "macro_equities": 1.55,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [],
+  "top_human_themes": [
+    "macro_equities"
+  ],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": -3,
+    "world_macro_crypto_divergence": 1,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -10,
-    "binance_official_event_alpha": -3,
-    "world_headline_desk_take": -3,
-    "session_liquidity_clock_delta": -3,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": 1,
+    "session_liquidity_clock_delta": 1,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
@@ -28,7 +30,7 @@
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": 0,
+    "volume_dominance_bstocks": 8,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
@@ -36,12 +38,12 @@
     "defillama_protocol_rev": -5,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
-    "cross_asset_macro_tape": 0
+    "cross_asset_macro_tape": 8
   },
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 7866,
+      "views": 7876,
       "likes": 2,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
@@ -64,10 +66,10 @@
       "snippet": "巴菲特走了，96岁。1958年花3.15万美元在奥马哈买的老房子，他住了一辈子，生前捐出去超600亿美元，留下一家1.2"
     },
     {
-      "id": "394765598734112",
-      "views": 3802,
-      "likes": 0,
-      "snippet": "币安今天开始调整传统资产永续的休市费率算法，休市用盘口算价格指数时，溢价样本先打五折再算平均，公开图也显示折过的数，这个"
+      "id": "395334527942709",
+      "views": 3842,
+      "likes": 3,
+      "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     }
   ]
 }
