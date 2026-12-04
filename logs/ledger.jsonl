@@ -570,3 +570,4 @@
 {"ts":"2026-12-04T18:24:10.094Z","bj":"2026-12-05 02:24:10 BJ","event":"skipped_spacing","minsSinceLast":3.9,"minGap":23,"heat":{"score":100,"regime":"hot","drivers":["BTC波动10.6%","22个活跃币波动>=10%","9个极端费率","VIX 21.6","恐贪6","突发消息6条"]}}
 {"ts":"2026-12-04T18:44:03.350Z","bj":"2026-12-05 02:44:03 BJ","event":"skipped_spacing","minsSinceLast":3.8,"minGap":23,"heat":{"score":100,"regime":"hot","drivers":["BTC波动10.6%","25个活跃币波动>=10%","12个极端费率","VIX 21.0","恐贪6","突发消息6条"]}}
 {"ts":"2026-12-04T19:04:02.803Z","bj":"2026-12-05 03:04:02 BJ","event":"skipped_spacing","minsSinceLast":3.7,"minGap":23,"heat":{"score":100,"regime":"hot","drivers":["BTC波动11.7%","25个活跃币波动>=10%","11个极端费率","VIX 20.9","恐贪6","突发消息6条"]}}
+{"ts":"2026-12-04T19:24:07.866Z","bj":"2026-12-05 03:24:07 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
