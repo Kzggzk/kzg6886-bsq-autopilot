@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T18:13:04.921Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-04T18:24:10.093Z",
+  "mature_sample_count": 115,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
@@ -41,13 +41,13 @@
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 7542,
+      "views": 7559,
       "likes": 2,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "394785955022988",
-      "views": 4795,
+      "views": 4796,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },
