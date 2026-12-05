@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T19:57:38.978Z",
+  "updated_at": "2026-12-05T20:15:44.591Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 3,
+  "pending_6h": 4,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,7 +41,7 @@
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15511,
+      "views": 15521,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
@@ -53,7 +53,7 @@
     },
     {
       "id": "395309979562487",
-      "views": 5897,
+      "views": 5901,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5200,
+      "views": 5212,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     }
