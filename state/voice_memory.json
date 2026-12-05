@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T15:07:24.036Z",
+  "updated_at": "2026-12-05T15:25:29.624Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 1.56,
     "options_deribit": 0.65,
@@ -43,7 +43,7 @@
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 14967,
+      "views": 15005,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
@@ -55,7 +55,7 @@
     },
     {
       "id": "395309979562487",
-      "views": 5768,
+      "views": 5781,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
@@ -67,7 +67,7 @@
     },
     {
       "id": "395437762746245",
-      "views": 4843,
+      "views": 4861,
       "likes": 2,
       "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
