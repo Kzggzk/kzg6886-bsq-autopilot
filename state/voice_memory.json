@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-05T04:03:18.132Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-05T04:33:06.495Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.57,
     "options_deribit": 0.65,
     "fng_sentiment": 1.6,
-    "etf_capital_flow": 1.14,
+    "etf_capital_flow": 1.57,
     "funding_squeeze": 1.54,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "fng_sentiment",
     "macro_equities",
-    "funding_squeeze",
-    "etf_capital_flow"
+    "etf_capital_flow",
+    "funding_squeeze"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -1,
+    "switch_callback_verdict": 2,
     "world_macro_crypto_divergence": 2,
     "deribit_options_pain_delta": 1,
     "fng_extreme_positioning_delta": 8,
     "oi_funding_snapshot_delta": 4,
-    "binance_official_event_alpha": 5,
-    "world_headline_desk_take": 5,
+    "binance_official_event_alpha": 8,
+    "world_headline_desk_take": 8,
     "session_liquidity_clock_delta": 2,
     "relative_strength_pair_delta": 1,
-    "intraday_reversal_delta_tape": -1,
+    "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": -7,
     "neg_funding_basis": 8,
@@ -38,27 +38,27 @@
     "eth_btc_leverage_density": 1,
     "taker_flow_imbalance": 1,
     "oversold_capitulation_watch": 1,
-    "defillama_protocol_rev": 2,
-    "defillama_stablecoin_flow": 2,
-    "defillama_chain_tvl_rotation": 2,
+    "defillama_protocol_rev": 8,
+    "defillama_stablecoin_flow": 8,
+    "defillama_chain_tvl_rotation": 8,
     "cross_asset_macro_tape": 8
   },
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 8263,
-      "likes": 2,
+      "views": 8267,
+      "likes": 3,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "395309979562487",
-      "views": 5185,
+      "views": 5238,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
     {
       "id": "395334527942709",
-      "views": 5158,
+      "views": 5189,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     },
