@@ -1,63 +1,61 @@
 {
-  "updated_at": "2026-12-05T09:23:04.012Z",
+  "updated_at": "2026-12-05T09:53:14.493Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
   "pending_6h": 2,
   "theme_multipliers": {
-    "macro_equities": 1.6,
+    "macro_equities": 1.56,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.6,
-    "etf_capital_flow": 1.03,
-    "funding_squeeze": 1.41,
+    "fng_sentiment": 0.65,
+    "etf_capital_flow": 0.65,
+    "funding_squeeze": 0.99,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "macro_equities",
-    "fng_sentiment",
-    "funding_squeeze"
+    "macro_equities"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": -2,
-    "world_macro_crypto_divergence": 2,
-    "deribit_options_pain_delta": 0,
-    "fng_extreme_positioning_delta": 7,
-    "oi_funding_snapshot_delta": 0,
-    "binance_official_event_alpha": 4,
-    "world_headline_desk_take": 4,
-    "session_liquidity_clock_delta": 2,
-    "relative_strength_pair_delta": 0,
-    "intraday_reversal_delta_tape": -2,
-    "perp_spot_basis_arbitrage": 0,
-    "altcoin_momentum_rotation": 0,
-    "neg_funding_basis": 6,
-    "ls_crowding_radar": 6,
-    "crowded_pos_funding_vs_spot": 0,
+    "switch_callback_verdict": -5,
+    "world_macro_crypto_divergence": 1,
+    "deribit_options_pain_delta": -3,
+    "fng_extreme_positioning_delta": -3,
+    "oi_funding_snapshot_delta": -3,
+    "binance_official_event_alpha": 1,
+    "world_headline_desk_take": 1,
+    "session_liquidity_clock_delta": 1,
+    "relative_strength_pair_delta": -3,
+    "intraday_reversal_delta_tape": -5,
+    "perp_spot_basis_arbitrage": -3,
+    "altcoin_momentum_rotation": -3,
+    "neg_funding_basis": 0,
+    "ls_crowding_radar": 0,
+    "crowded_pos_funding_vs_spot": -3,
     "volume_dominance_bstocks": 8,
-    "whale_quiet_volume": 0,
-    "eth_btc_leverage_density": 0,
-    "taker_flow_imbalance": 0,
-    "oversold_capitulation_watch": 0,
-    "defillama_protocol_rev": 0,
-    "defillama_stablecoin_flow": 0,
-    "defillama_chain_tvl_rotation": 0,
+    "whale_quiet_volume": -3,
+    "eth_btc_leverage_density": -3,
+    "taker_flow_imbalance": -3,
+    "oversold_capitulation_watch": -3,
+    "defillama_protocol_rev": -5,
+    "defillama_stablecoin_flow": -5,
+    "defillama_chain_tvl_rotation": -5,
     "cross_asset_macro_tape": 8
   },
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 8307,
+      "views": 8311,
       "likes": 3,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "395309979562487",
-      "views": 5492,
+      "views": 5506,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
     {
       "id": "395334527942709",
-      "views": 5307,
+      "views": 5311,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     },
@@ -69,7 +67,7 @@
     },
     {
       "id": "395437762746245",
-      "views": 4631,
+      "views": 4657,
       "likes": 2,
       "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
