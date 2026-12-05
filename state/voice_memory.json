@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-05T05:53:07.129Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-05T06:13:48.190Z",
+  "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 0.65,
     "fng_sentiment": 1.6,
-    "etf_capital_flow": 1.57,
+    "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "macro_equities",
     "fng_sentiment",
-    "funding_squeeze",
-    "etf_capital_flow"
+    "etf_capital_flow",
+    "funding_squeeze"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 2,
@@ -46,19 +46,19 @@
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 8289,
+      "views": 8294,
       "likes": 3,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "395309979562487",
-      "views": 5340,
+      "views": 5375,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
     {
       "id": "395334527942709",
-      "views": 5258,
+      "views": 5266,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "395437762746245",
-      "views": 4359,
+      "views": 4414,
       "likes": 1,
       "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
