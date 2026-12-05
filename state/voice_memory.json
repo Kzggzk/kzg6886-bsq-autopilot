@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05T10:23:53.882Z",
+  "updated_at": "2026-12-05T10:53:11.388Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 3,
+  "pending_6h": 4,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
-    "funding_squeeze": 0.7,
+    "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [],
@@ -25,8 +25,8 @@
     "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -5,
-    "neg_funding_basis": -4,
-    "ls_crowding_radar": -4,
+    "neg_funding_basis": -5,
+    "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
     "volume_dominance_bstocks": -5,
     "whale_quiet_volume": -5,
@@ -40,6 +40,12 @@
   },
   "recent_winners": [
     {
+      "id": "395518853642859",
+      "views": 12098,
+      "likes": 7,
+      "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
+    },
+    {
       "id": "395153850619688",
       "views": 8311,
       "likes": 3,
@@ -47,7 +53,7 @@
     },
     {
       "id": "395309979562487",
-      "views": 5522,
+      "views": 5531,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
@@ -62,12 +68,6 @@
       "views": 4825,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
-    },
-    {
-      "id": "395437762746245",
-      "views": 4670,
-      "likes": 2,
-      "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
   ]
 }
