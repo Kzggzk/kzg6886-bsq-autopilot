@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-05T03:23:13.656Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-05T03:53:06.701Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.56,
     "options_deribit": 0.65,
-    "fng_sentiment": 1.1,
+    "fng_sentiment": 1.6,
     "etf_capital_flow": 1.13,
     "funding_squeeze": 1.41,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
+    "fng_sentiment",
     "macro_equities",
     "funding_squeeze",
-    "etf_capital_flow",
-    "fng_sentiment"
+    "etf_capital_flow"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -2,
     "world_macro_crypto_divergence": 1,
     "deribit_options_pain_delta": 0,
-    "fng_extreme_positioning_delta": 4,
+    "fng_extreme_positioning_delta": 7,
     "oi_funding_snapshot_delta": 3,
     "binance_official_event_alpha": 5,
     "world_headline_desk_take": 5,
@@ -46,19 +46,19 @@
   "recent_winners": [
     {
       "id": "395153850619688",
-      "views": 8246,
+      "views": 8258,
       "likes": 2,
       "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "395309979562487",
-      "views": 5118,
+      "views": 5165,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
     {
       "id": "395334527942709",
-      "views": 5108,
+      "views": 5141,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "394777883434737",
-      "views": 4316,
+      "views": 4317,
       "likes": 1,
       "snippet": "十年期日债今天拍卖时，最低中标价和平均中标价对应的收益率只差 1.8 个基点，上次差 3.2 个基点，两次数据都只有日本"
     }
