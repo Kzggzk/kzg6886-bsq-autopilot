@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-05T18:09:08.725Z",
+  "updated_at": "2026-12-05T18:27:13.826Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
   "pending_6h": 2,
   "theme_multipliers": {
-    "macro_equities": 0.98,
+    "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
@@ -14,13 +14,13 @@
   "top_human_themes": [],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": -3,
+    "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": -3,
-    "world_headline_desk_take": -3,
-    "session_liquidity_clock_delta": -3,
+    "binance_official_event_alpha": -5,
+    "world_headline_desk_take": -5,
+    "session_liquidity_clock_delta": -5,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
@@ -28,7 +28,7 @@
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": 0,
+    "volume_dominance_bstocks": -5,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
@@ -36,12 +36,12 @@
     "defillama_protocol_rev": -5,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
-    "cross_asset_macro_tape": 0
+    "cross_asset_macro_tape": -5
   },
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15420,
+      "views": 15445,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
@@ -53,7 +53,7 @@
     },
     {
       "id": "395309979562487",
-      "views": 5871,
+      "views": 5875,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5059,
+      "views": 5091,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     }
