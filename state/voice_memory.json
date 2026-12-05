@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-05T07:44:08.706Z",
+  "updated_at": "2026-12-05T07:59:07.586Z",
   "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 0.65,
     "fng_sentiment": 1.6,
-    "etf_capital_flow": 1.57,
+    "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
-    "intraday_reversal": 1.26
+    "intraday_reversal": 1.16
   },
   "top_human_themes": [
     "macro_equities",
     "fng_sentiment",
-    "funding_squeeze",
     "etf_capital_flow",
+    "funding_squeeze",
     "intraday_reversal"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": 6,
-    "world_macro_crypto_divergence": 6,
+    "switch_callback_verdict": 5,
+    "world_macro_crypto_divergence": 5,
     "deribit_options_pain_delta": 2,
     "fng_extreme_positioning_delta": 8,
-    "oi_funding_snapshot_delta": 6,
+    "oi_funding_snapshot_delta": 5,
     "binance_official_event_alpha": 8,
     "world_headline_desk_take": 8,
-    "session_liquidity_clock_delta": 6,
-    "relative_strength_pair_delta": 6,
-    "intraday_reversal_delta_tape": 6,
-    "perp_spot_basis_arbitrage": 6,
-    "altcoin_momentum_rotation": 6,
+    "session_liquidity_clock_delta": 5,
+    "relative_strength_pair_delta": 5,
+    "intraday_reversal_delta_tape": 5,
+    "perp_spot_basis_arbitrage": 5,
+    "altcoin_momentum_rotation": 5,
     "neg_funding_basis": 8,
     "ls_crowding_radar": 8,
-    "crowded_pos_funding_vs_spot": 6,
+    "crowded_pos_funding_vs_spot": 5,
     "volume_dominance_bstocks": 8,
-    "whale_quiet_volume": 6,
-    "eth_btc_leverage_density": 6,
-    "taker_flow_imbalance": 6,
-    "oversold_capitulation_watch": 6,
+    "whale_quiet_volume": 5,
+    "eth_btc_leverage_density": 5,
+    "taker_flow_imbalance": 5,
+    "oversold_capitulation_watch": 5,
     "defillama_protocol_rev": 8,
     "defillama_stablecoin_flow": 8,
     "defillama_chain_tvl_rotation": 8,
@@ -53,25 +53,25 @@
     },
     {
       "id": "395309979562487",
-      "views": 5432,
+      "views": 5440,
       "likes": 2,
       "snippet": "行情跌成这样，链上真正在大把进账的其实就那几家。 ​ 图里有个数字挺扎眼， $HYPE 这边的 Hyperliquid "
     },
     {
       "id": "395334527942709",
-      "views": 5281,
+      "views": 5287,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
     },
     {
       "id": "394785955022988",
-      "views": 4824,
+      "views": 4825,
       "likes": 0,
       "snippet": "亚洲和中东这两天对现货比特币ETF的政策取向完全分叉。 ​ 日经称日本即便2028年放行加密ETF，也计划把它挡在304"
     },
     {
       "id": "395437762746245",
-      "views": 4529,
+      "views": 4542,
       "likes": 2,
       "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
