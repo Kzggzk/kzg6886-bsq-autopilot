@@ -699,3 +699,4 @@
 {"ts":"2026-12-05T22:59:21.157Z","bj":"2026-12-06 06:59:21 BJ","event":"skipped_24h_cap","rolling24h":80,"cap":60,"heat":{"score":100,"regime":"hot","drivers":["BTC波动13.0%","26个活跃币波动>=10%","7个极端费率","VIX 21.7","恐贪9"]}}
 {"ts":"2026-12-05T23:17:26.692Z","bj":"2026-12-06 07:17:26 BJ","event":"skipped_24h_cap","rolling24h":80,"cap":60,"heat":{"score":100,"regime":"hot","drivers":["BTC波动13.0%","27个活跃币波动>=10%","7个极端费率","VIX 21.7","恐贪9"]}}
 {"ts":"2026-12-05T23:35:32.068Z","bj":"2026-12-06 07:35:32 BJ","event":"skipped_24h_cap","rolling24h":81,"cap":60,"heat":{"score":100,"regime":"hot","drivers":["BTC波动13.0%","26个活跃币波动>=10%","8个极端费率","VIX 21.7","恐贪9"]}}
+{"ts":"2026-12-05T23:53:37.657Z","bj":"2026-12-06 07:53:37 BJ","event":"skipped_24h_cap","rolling24h":81,"cap":60,"heat":{"score":100,"regime":"hot","drivers":["BTC波动12.5%","24个活跃币波动>=10%","7个极端费率","VIX 21.7","恐贪9"]}}
