@@ -1,30 +1,28 @@
 {
-  "updated_at": "2026-12-06T04:08:04.085Z",
-  "mature_sample_count": 114,
+  "updated_at": "2026-12-06T04:26:11.158Z",
+  "mature_sample_count": 115,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 1.19,
+    "etf_capital_flow": 0.95,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [
-    "etf_capital_flow"
-  ],
+  "top_human_themes": [],
   "detector_boosts": {
-    "switch_callback_verdict": -1,
+    "switch_callback_verdict": -3,
     "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": -1,
-    "world_headline_desk_take": -1,
+    "binance_official_event_alpha": -3,
+    "world_headline_desk_take": -3,
     "session_liquidity_clock_delta": -5,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": -1,
+    "intraday_reversal_delta_tape": -3,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -5,
     "neg_funding_basis": -5,
@@ -35,23 +33,17 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 3,
-    "defillama_stablecoin_flow": 3,
-    "defillama_chain_tvl_rotation": 3,
+    "defillama_protocol_rev": -1,
+    "defillama_stablecoin_flow": -1,
+    "defillama_chain_tvl_rotation": -1,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15676,
+      "views": 15678,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
-    },
-    {
-      "id": "395153850619688",
-      "views": 9914,
-      "likes": 4,
-      "snippet": "听证开完了，勋子没圆上。12月3日参议院3个多小时质询，勋子第一次承认：装着英伟达芯片的电脑确实在走私进中国——等于推翻"
     },
     {
       "id": "395309979562487",
@@ -61,7 +53,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5489,
+      "views": 5493,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
@@ -70,6 +62,12 @@
       "views": 5385,
       "likes": 3,
       "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
+    },
+    {
+      "id": "395507777888985",
+      "views": 5367,
+      "likes": 2,
+      "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
     }
   ]
 }
