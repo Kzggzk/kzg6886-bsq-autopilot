@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06T04:26:11.158Z",
-  "mature_sample_count": 115,
+  "updated_at": "2026-12-06T04:44:16.952Z",
+  "mature_sample_count": 114,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 0.95,
+    "etf_capital_flow": 0.97,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
@@ -33,9 +33,9 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": -1,
-    "defillama_stablecoin_flow": -1,
-    "defillama_chain_tvl_rotation": -1,
+    "defillama_protocol_rev": 0,
+    "defillama_stablecoin_flow": 0,
+    "defillama_chain_tvl_rotation": 0,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
@@ -53,7 +53,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5493,
+      "views": 5494,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395507777888985",
-      "views": 5367,
+      "views": 5371,
       "likes": 2,
       "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
     }
