@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-06T05:02:21.243Z",
-  "mature_sample_count": 114,
+  "updated_at": "2026-12-06T05:20:25.202Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
-    "etf_capital_flow": 0.99,
+    "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [],
   "detector_boosts": {
-    "switch_callback_verdict": -3,
+    "switch_callback_verdict": -5,
     "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": -3,
-    "world_headline_desk_take": -3,
+    "binance_official_event_alpha": -5,
+    "world_headline_desk_take": -5,
     "session_liquidity_clock_delta": -5,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": -3,
+    "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -5,
     "neg_funding_basis": -5,
@@ -33,15 +33,15 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 0,
-    "defillama_stablecoin_flow": 0,
-    "defillama_chain_tvl_rotation": 0,
+    "defillama_protocol_rev": -5,
+    "defillama_stablecoin_flow": -5,
+    "defillama_chain_tvl_rotation": -5,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15679,
+      "views": 15682,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
@@ -53,7 +53,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5496,
+      "views": 5498,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395507777888985",
-      "views": 5372,
+      "views": 5376,
       "likes": 2,
       "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
     }
