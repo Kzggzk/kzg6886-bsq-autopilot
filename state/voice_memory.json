@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T10:28:41.180Z",
+  "updated_at": "2026-12-06T10:46:46.238Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
-  "pending_6h": 3,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,7 +41,7 @@
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15702,
+      "views": 15703,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
