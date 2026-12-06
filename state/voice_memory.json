@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T07:45:46.467Z",
-  "mature_sample_count": 118,
+  "updated_at": "2026-12-06T08:03:52.524Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 3,
+  "pending_6h": 4,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -47,13 +47,13 @@
     },
     {
       "id": "395515167484449",
-      "views": 5511,
+      "views": 5512,
       "likes": 3,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
     {
       "id": "395507777888985",
-      "views": 5389,
+      "views": 5390,
       "likes": 2,
       "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395437762746245",
-      "views": 4962,
+      "views": 4963,
       "likes": 2,
       "snippet": "过去一个月钱确实在往链外走，前十大美元稳定币合计少了 132.7 亿美元，光 $USDT 和 $USDC 就流出了 83"
     }
