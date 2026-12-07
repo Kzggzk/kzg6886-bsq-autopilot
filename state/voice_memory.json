@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T15:39:44.012Z",
+  "updated_at": "2026-12-07T16:08:09.515Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -65,7 +65,7 @@
     },
     {
       "id": "395821154112345",
-      "views": 5233,
+      "views": 5234,
       "likes": 2,
       "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
     }
