@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T04:34:09.258Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-07T04:39:13.835Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -47,7 +47,7 @@
     },
     {
       "id": "395785502418382",
-      "views": 5764,
+      "views": 5767,
       "likes": 1,
       "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
     },
@@ -64,10 +64,10 @@
       "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
     },
     {
-      "id": "395334527942709",
-      "views": 5397,
-      "likes": 3,
-      "snippet": "今晚主流币跟着一起跌，但盘口吃单的方向其实分叉了。 ​ 像 $XRP 一天跌了快 10% 掉到 0.8 附近，做多的人还"
+      "id": "395821154112345",
+      "views": 5177,
+      "likes": 2,
+      "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
     }
   ]
 }
