@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T05:08:12.144Z",
+  "updated_at": "2026-12-07T05:38:10.681Z",
   "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,13 +41,13 @@
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15729,
+      "views": 15730,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
     {
       "id": "395785502418382",
-      "views": 5773,
+      "views": 5774,
       "likes": 1,
       "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395821154112345",
-      "views": 5188,
+      "views": 5192,
       "likes": 2,
       "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
     }
