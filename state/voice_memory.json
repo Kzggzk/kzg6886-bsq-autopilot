@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T14:14:30.027Z",
+  "updated_at": "2026-12-08T14:19:35.322Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -65,7 +65,7 @@
     },
     {
       "id": "396226658582887",
-      "views": 4374,
+      "views": 4379,
       "likes": 1,
       "snippet": "这波暴跌满屏清算，别人亏钱， $AAVE 账上倒赚疯了，币价直接弹了 8% 到 85.97 附近。 ​ 平时它一天净收大"
     }
