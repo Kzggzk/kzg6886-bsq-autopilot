@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T05:53:21.517Z",
-  "mature_sample_count": 118,
+  "updated_at": "2026-12-08T05:58:26.294Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -58,16 +58,16 @@
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
     {
-      "id": "395507777888985",
-      "views": 5524,
-      "likes": 2,
-      "snippet": "“I do not recall”138次，“I don't know”122次。周五夜放出的253页笔录，黄仁勋（勋子"
-    },
-    {
       "id": "395821154112345",
       "views": 5245,
       "likes": 2,
       "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
+    },
+    {
+      "id": "396328632995692",
+      "views": 5006,
+      "likes": 2,
+      "snippet": "今天算纳斯达克和纽交所跑完头一个23小时交易夜盘了，以后工作日美股几乎全天不断电。过去亚洲白天想博弈宏观和科技股，不少人"
     }
   ]
 }
