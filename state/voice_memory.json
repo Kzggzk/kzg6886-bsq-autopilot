@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-08T05:05:18.310Z",
+  "updated_at": "2026-12-08T05:33:04.287Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 0.65,
@@ -41,7 +41,7 @@
   "recent_winners": [
     {
       "id": "395518853642859",
-      "views": 15805,
+      "views": 15806,
       "likes": 7,
       "snippet": "昨天 $BTC 盘中砸穿 42,000、最低探到 41,689.5 的时候，估计不少拿着现货的人连行情软件都不太想点开了"
     },
@@ -53,7 +53,7 @@
     },
     {
       "id": "395515167484449",
-      "views": 5764,
+      "views": 5765,
       "likes": 4,
       "snippet": "看到指数掉到 6，好多人顺手就把这波跟 2022 年 FTX 暴雷摆一块比了。 ​ 单论跌幅确实都够狠。2022 年从顶"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "395821154112345",
-      "views": 5244,
+      "views": 5245,
       "likes": 2,
       "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
     }
