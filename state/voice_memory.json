@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:02:31.087Z",
+  "updated_at": "2026-12-09T15:07:36.401Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -41,13 +41,13 @@
   "recent_winners": [
     {
       "id": "395785502418382",
-      "views": 5840,
+      "views": 5841,
       "likes": 1,
       "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
     },
     {
       "id": "396700958951718",
-      "views": 5257,
+      "views": 5268,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5124,
+      "views": 5126,
       "likes": 5,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
