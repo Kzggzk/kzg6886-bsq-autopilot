@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:11:58.471Z",
+  "updated_at": "2026-12-09T04:17:03.200Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -59,13 +59,13 @@
     },
     {
       "id": "396342149438329",
-      "views": 4807,
+      "views": 4808,
       "likes": 1,
       "snippet": "英特尔把三星海力士美光HBM认证全拿齐，9倍光罩封装也开了，台积电CoWoS终于有对手了？"
     },
     {
       "id": "396700958951718",
-      "views": 4704,
+      "views": 4711,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     }
