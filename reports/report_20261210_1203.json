@@ -1,0 +1,169 @@
+{
+  "generated_at_bj": "2026-12-10 12:03:40 BJ",
+  "window_6h": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "window_24h": {
+    "count": 2,
+    "totalViews": 9813,
+    "avgViews": 4907,
+    "medViews": 4907,
+    "likes": 6,
+    "comments": 2,
+    "shares": 0,
+    "over5k": 1,
+    "over5kPct": 50,
+    "pending": 0
+  },
+  "img24": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "txt24": {
+    "count": 2,
+    "totalViews": 9813,
+    "avgViews": 4907,
+    "medViews": 4907,
+    "likes": 6,
+    "comments": 2,
+    "shares": 0,
+    "over5k": 1,
+    "over5kPct": 50,
+    "pending": 0
+  },
+  "top5": [
+    {
+      "id": "396921772849448",
+      "tsMs": 1796795929000,
+      "published_bj": "2026-12-09 13:58:49 BJ",
+      "views": 6281,
+      "likes": 4,
+      "comments": 1,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 5,
+      "engRatePct": 0.08,
+      "factCheck": "PASS",
+      "hasImage": false,
+      "len": 215,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100",
+      "webLink": "https://www.binance.com/zh-CN/square/post/396921772849448"
+    },
+    {
+      "id": "396921753294924",
+      "tsMs": 1796795924000,
+      "published_bj": "2026-12-09 13:58:44 BJ",
+      "views": 3532,
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 3,
+      "engRatePct": 0.085,
+      "factCheck": "UNSURE",
+      "hasImage": false,
+      "len": 243,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "钱回来了，量没回来，这不叫反转，叫有人在低位接、场外还在看。 12月8日比特币现货E",
+      "webLink": "https://www.binance.com/zh-CN/square/post/396921753294924"
+    }
+  ],
+  "recent_6h": [],
+  "voice_memory": {
+    "updated_at": "2026-12-10T04:03:42.418Z",
+    "mature_sample_count": 118,
+    "baseline_median_views": 800,
+    "pending_6h": 0,
+    "theme_multipliers": {
+      "macro_equities": 0.65,
+      "options_deribit": 0.65,
+      "fng_sentiment": 0.65,
+      "etf_capital_flow": 0.65,
+      "funding_squeeze": 0.65,
+      "intraday_reversal": 0.65
+    },
+    "top_human_themes": [],
+    "detector_boosts": {
+      "switch_callback_verdict": -5,
+      "world_macro_crypto_divergence": -5,
+      "deribit_options_pain_delta": -5,
+      "fng_extreme_positioning_delta": -5,
+      "oi_funding_snapshot_delta": -5,
+      "binance_official_event_alpha": -5,
+      "world_headline_desk_take": -5,
+      "session_liquidity_clock_delta": -5,
+      "relative_strength_pair_delta": -5,
+      "intraday_reversal_delta_tape": -5,
+      "perp_spot_basis_arbitrage": -5,
+      "altcoin_momentum_rotation": -5,
+      "neg_funding_basis": -5,
+      "ls_crowding_radar": -5,
+      "crowded_pos_funding_vs_spot": -5,
+      "volume_dominance_bstocks": -5,
+      "whale_quiet_volume": -5,
+      "eth_btc_leverage_density": -5,
+      "taker_flow_imbalance": -5,
+      "oversold_capitulation_watch": -5,
+      "defillama_protocol_rev": -5,
+      "defillama_stablecoin_flow": -5,
+      "defillama_chain_tvl_rotation": -5,
+      "cross_asset_macro_tape": -5
+    },
+    "recent_winners": [
+      {
+        "id": "396921772849448",
+        "views": 6281,
+        "likes": 4,
+        "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
+      },
+      {
+        "id": "395785502418382",
+        "views": 5841,
+        "likes": 1,
+        "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
+      },
+      {
+        "id": "396700958951718",
+        "views": 5563,
+        "likes": 3,
+        "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
+      },
+      {
+        "id": "396713248214200",
+        "views": 5277,
+        "likes": 6,
+        "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
+      },
+      {
+        "id": "395821154112345",
+        "views": 5259,
+        "likes": 2,
+        "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
+      }
+    ]
+  }
+}
