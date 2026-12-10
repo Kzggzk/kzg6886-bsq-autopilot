@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:34:31.726Z",
+  "updated_at": "2026-12-10T08:35:37.632Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -53,7 +53,7 @@
     },
     {
       "id": "396700958951718",
-      "views": 5662,
+      "views": 5664,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
