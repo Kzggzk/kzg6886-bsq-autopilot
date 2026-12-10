@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T16:43:14.614Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-10T16:48:20.762Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 0.65,
@@ -43,7 +43,7 @@
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6573,
+      "views": 6575,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
