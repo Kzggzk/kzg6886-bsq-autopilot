@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-10T13:04:35.206Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-10T13:33:03.814Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 0.65,
+    "macro_equities": 1.03,
     "options_deribit": 0.65,
     "fng_sentiment": 0.65,
     "etf_capital_flow": 0.65,
@@ -14,13 +14,13 @@
   "top_human_themes": [],
   "detector_boosts": {
     "switch_callback_verdict": -5,
-    "world_macro_crypto_divergence": -5,
+    "world_macro_crypto_divergence": -2,
     "deribit_options_pain_delta": -5,
     "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": -5,
-    "world_headline_desk_take": -5,
-    "session_liquidity_clock_delta": -5,
+    "binance_official_event_alpha": -2,
+    "world_headline_desk_take": -2,
+    "session_liquidity_clock_delta": -2,
     "relative_strength_pair_delta": -5,
     "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
@@ -28,7 +28,7 @@
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": -5,
+    "volume_dominance_bstocks": 0,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
@@ -36,12 +36,12 @@
     "defillama_protocol_rev": -5,
     "defillama_stablecoin_flow": -5,
     "defillama_chain_tvl_rotation": -5,
-    "cross_asset_macro_tape": -5
+    "cross_asset_macro_tape": 0
   },
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6539,
+      "views": 6541,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
@@ -65,7 +65,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5307,
+      "views": 5308,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
