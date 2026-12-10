@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T13:38:08.267Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-10T13:43:12.631Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 0,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 1.03,
     "options_deribit": 0.65,
@@ -41,13 +41,13 @@
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6543,
+      "views": 6544,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
     {
       "id": "396700958951718",
-      "views": 5924,
+      "views": 5925,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
