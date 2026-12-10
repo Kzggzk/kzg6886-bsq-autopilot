@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:54:22.961Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-10T14:59:28.016Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
@@ -43,7 +43,7 @@
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6558,
+      "views": 6559,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
@@ -61,13 +61,13 @@
     },
     {
       "id": "395785502418382",
-      "views": 5841,
+      "views": 5843,
       "likes": 1,
       "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
     },
     {
       "id": "396713248214200",
-      "views": 5315,
+      "views": 5316,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
