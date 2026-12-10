@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T15:34:19.323Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-10T15:39:24.397Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
@@ -49,13 +49,13 @@
     },
     {
       "id": "396700958951718",
-      "views": 5937,
+      "views": 5938,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
     {
       "id": "396568243211121",
-      "views": 5850,
+      "views": 5851,
       "likes": 4,
       "snippet": "NSA 现在连找漏洞都想管了？路透 12 月 6 日：NSA 正考虑限制 AI 破解密码学的研究，形式未定，HN 吵到 "
     },
@@ -67,7 +67,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5317,
+      "views": 5319,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
