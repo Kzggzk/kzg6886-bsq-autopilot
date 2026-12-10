@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-10T20:23:09.098Z",
+  "updated_at": "2026-12-10T20:43:08.528Z",
   "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
