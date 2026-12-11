@@ -1950,3 +1950,4 @@
 {"ts":"2026-12-11T20:13:06.902Z","bj":"2026-12-12 04:13:06 BJ","event":"skipped_spacing","minsSinceLast":13,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["22个活跃币波动>=10%","12个极端费率","标普-3.13%","VIX 23.5","恐贪5","突发消息6条"]}}
 {"ts":"2026-12-11T20:32:58.963Z","bj":"2026-12-12 04:32:58 BJ","event":"skipped_spacing","minsSinceLast":12.7,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["23个活跃币波动>=10%","12个极端费率","标普-3.01%","VIX 24.0","恐贪5","突发消息6条"]}}
 {"ts":"2026-12-11T20:53:03.975Z","bj":"2026-12-12 04:53:03 BJ","event":"skipped_spacing","minsSinceLast":12.7,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["22个活跃币波动>=10%","12个极端费率","标普-3.15%","VIX 23.7","恐贪5","突发消息6条"]}}
+{"ts":"2026-12-11T21:13:08.909Z","bj":"2026-12-12 05:13:08 BJ","event":"skipped_spacing","minsSinceLast":13,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["26个活跃币波动>=10%","12个极端费率","标普-3.16%","VIX 23.6","恐贪5","突发消息6条"]}}

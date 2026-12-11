@@ -1,25 +1,26 @@
 {
-  "updated_at": "2026-12-11T20:53:03.974Z",
+  "updated_at": "2026-12-11T21:13:08.908Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 2034,
-  "pending_6h": 5,
+  "baseline_median_views": 2039,
+  "pending_6h": 6,
   "theme_multipliers": {
     "macro_equities": 1.11,
     "options_deribit": 1.52,
-    "fng_sentiment": 1.06,
+    "fng_sentiment": 1.17,
     "etf_capital_flow": 0.94,
-    "funding_squeeze": 0.87,
+    "funding_squeeze": 0.94,
     "intraday_reversal": 0.97
   },
   "top_human_themes": [
     "options_deribit",
+    "fng_sentiment",
     "macro_equities"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -1,
     "world_macro_crypto_divergence": 1,
     "deribit_options_pain_delta": 3,
-    "fng_extreme_positioning_delta": 0,
+    "fng_extreme_positioning_delta": 1,
     "oi_funding_snapshot_delta": -1,
     "binance_official_event_alpha": 0,
     "world_headline_desk_take": 0,
@@ -28,8 +29,8 @@
     "intraday_reversal_delta_tape": -1,
     "perp_spot_basis_arbitrage": -1,
     "altcoin_momentum_rotation": -1,
-    "neg_funding_basis": -2,
-    "ls_crowding_radar": -2,
+    "neg_funding_basis": -1,
+    "ls_crowding_radar": -1,
     "crowded_pos_funding_vs_spot": -1,
     "volume_dominance_bstocks": 2,
     "whale_quiet_volume": -1,
