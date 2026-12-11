@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-11T04:06:29.692Z",
+  "updated_at": "2026-12-11T04:37:57.646Z",
   "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 1.6,
     "options_deribit": 1.6,
@@ -57,7 +57,7 @@
     },
     {
       "id": "396568243211121",
-      "views": 5863,
+      "views": 5865,
       "likes": 4,
       "snippet": "NSA 现在连找漏洞都想管了？路透 12 月 6 日：NSA 正考虑限制 AI 破解密码学的研究，形式未定，HN 吵到 "
     },
