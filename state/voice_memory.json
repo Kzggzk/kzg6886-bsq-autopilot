@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-11T16:23:57.952Z",
-  "mature_sample_count": 115,
-  "baseline_median_views": 1926,
-  "pending_6h": 1,
+  "updated_at": "2026-12-11T16:53:08.189Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 1936,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 1.17,
     "options_deribit": 1.6,
     "fng_sentiment": 1.24,
-    "etf_capital_flow": 0.96,
+    "etf_capital_flow": 0.99,
     "funding_squeeze": 0.84,
     "intraday_reversal": 0.65
   },
@@ -37,9 +37,9 @@
     "eth_btc_leverage_density": -4,
     "taker_flow_imbalance": -4,
     "oversold_capitulation_watch": -4,
-    "defillama_protocol_rev": -1,
-    "defillama_stablecoin_flow": -1,
-    "defillama_chain_tvl_rotation": -1,
+    "defillama_protocol_rev": 0,
+    "defillama_stablecoin_flow": 0,
+    "defillama_chain_tvl_rotation": 0,
     "cross_asset_macro_tape": 2
   },
   "recent_winners": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5331,
+      "views": 5332,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
