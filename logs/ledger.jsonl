@@ -1945,3 +1945,4 @@
 {"ts":"2026-12-11T19:13:04.283Z","bj":"2026-12-12 03:13:04 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-11T19:18:09.044Z","bj":"2026-12-12 03:18:09 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-11T19:23:13.581Z","bj":"2026-12-12 03:23:13 BJ","event":"skipped_spacing","minsSinceLast":2.9,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["20个活跃币波动>=10%","13个极端费率","标普-2.87%","VIX 23.2","恐贪5","突发消息6条"]}}
+{"ts":"2026-12-11T19:53:07.019Z","bj":"2026-12-12 03:53:07 BJ","event":"skipped_spacing","minsSinceLast":12.8,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["23个活跃币波动>=10%","11个极端费率","标普-2.87%","VIX 23.3","恐贪5","突发消息6条"]}}
