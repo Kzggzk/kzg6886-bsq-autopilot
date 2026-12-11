@@ -1,64 +1,44 @@
 {
-  "updated_at": "2026-12-11T08:54:35.769Z",
-  "mature_sample_count": 118,
-  "baseline_median_views": 1517,
+  "updated_at": "2026-12-11T08:59:40.103Z",
+  "mature_sample_count": 109,
+  "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.09,
-    "options_deribit": 1.06,
-    "fng_sentiment": 1.26,
-    "etf_capital_flow": 1.02,
+    "macro_equities": 0.65,
+    "options_deribit": 0.65,
+    "fng_sentiment": 0.65,
+    "etf_capital_flow": 0.65,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
-  "top_human_themes": [
-    "fng_sentiment"
-  ],
+  "top_human_themes": [],
   "detector_boosts": {
-    "switch_callback_verdict": -2,
-    "world_macro_crypto_divergence": -2,
-    "deribit_options_pain_delta": -2,
-    "fng_extreme_positioning_delta": -1,
+    "switch_callback_verdict": -5,
+    "world_macro_crypto_divergence": -5,
+    "deribit_options_pain_delta": -5,
+    "fng_extreme_positioning_delta": -5,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": 1,
-    "world_headline_desk_take": 1,
-    "session_liquidity_clock_delta": -2,
+    "binance_official_event_alpha": -5,
+    "world_headline_desk_take": -5,
+    "session_liquidity_clock_delta": -5,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": -2,
+    "intraday_reversal_delta_tape": -5,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -5,
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": 1,
+    "volume_dominance_bstocks": -5,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 0,
-    "defillama_stablecoin_flow": 0,
-    "defillama_chain_tvl_rotation": 0,
-    "cross_asset_macro_tape": 1
+    "defillama_protocol_rev": -5,
+    "defillama_stablecoin_flow": -5,
+    "defillama_chain_tvl_rotation": -5,
+    "cross_asset_macro_tape": -5
   },
   "recent_winners": [
-    {
-      "id": "396921772849448",
-      "views": 6589,
-      "likes": 4,
-      "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
-    },
-    {
-      "id": "396700958951718",
-      "views": 5949,
-      "likes": 3,
-      "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
-    },
-    {
-      "id": "396568243211121",
-      "views": 5865,
-      "likes": 4,
-      "snippet": "NSA 现在连找漏洞都想管了？路透 12 月 6 日：NSA 正考虑限制 AI 破解密码学的研究，形式未定，HN 吵到 "
-    },
     {
       "id": "395785502418382",
       "views": 5843,
@@ -66,10 +46,28 @@
       "snippet": "主流币集体摔掉一成多，最抗跌的反而是空头挤成一团的那几个。 ​ 像 $CKB 做空太扎堆，空头每轮结算都得倒贴高额持仓费"
     },
     {
-      "id": "396713248214200",
-      "views": 5331,
-      "likes": 6,
-      "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
+      "id": "395821154112345",
+      "views": 5263,
+      "likes": 2,
+      "snippet": "配图三条绿柱都是手续费 100% 留进自己腰包，除了两家美元稳定币巨头，就是 $TRX 所在的波场。 ​ 紧跟着的 $H"
+    },
+    {
+      "id": "395817451352433",
+      "views": 4023,
+      "likes": 1,
+      "snippet": "$BTC 凌晨砸穿四万一又拉回四万四附近，总市值跌破一万亿，落到沃尔玛后面。价格趴在这，老矿机算上电费和折旧很难打平，扛"
+    },
+    {
+      "id": "396214628623162",
+      "views": 3191,
+      "likes": 1,
+      "snippet": "42000 没守住，又收回来了。周末最低 40953 美元，近三年最低；周一现价 47620 美元，24 小时涨 8.4"
+    },
+    {
+      "id": "395810454302899",
+      "views": 3127,
+      "likes": 0,
+      "snippet": "Circle 把 EURC 带到 Ink，这条链也接上了欧元稳定币的原生跨链通道。 按今早 Ink 链上发行合约的读数，"
     }
   ]
 }
