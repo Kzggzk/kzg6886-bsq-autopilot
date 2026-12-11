@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-11T06:14:02.412Z",
-  "mature_sample_count": 115,
-  "baseline_median_views": 1297,
-  "pending_6h": 1,
+  "updated_at": "2026-12-11T06:41:00.100Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 1334,
+  "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.36,
-    "options_deribit": 1.24,
-    "fng_sentiment": 1.37,
-    "etf_capital_flow": 1.25,
+    "macro_equities": 1.33,
+    "options_deribit": 1.21,
+    "fng_sentiment": 1.33,
+    "etf_capital_flow": 1.21,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
-    "fng_sentiment",
     "macro_equities",
-    "etf_capital_flow",
-    "options_deribit"
+    "fng_sentiment",
+    "options_deribit",
+    "etf_capital_flow"
   ],
   "detector_boosts": {
     "switch_callback_verdict": -1,
@@ -38,9 +38,9 @@
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 4,
-    "defillama_stablecoin_flow": 4,
-    "defillama_chain_tvl_rotation": 4,
+    "defillama_protocol_rev": 3,
+    "defillama_stablecoin_flow": 3,
+    "defillama_chain_tvl_rotation": 3,
     "cross_asset_macro_tape": 5
   },
   "recent_winners": [
