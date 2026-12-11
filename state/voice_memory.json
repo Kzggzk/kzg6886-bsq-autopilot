@@ -1,46 +1,47 @@
 {
-  "updated_at": "2026-12-11T05:47:54.844Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 991,
+  "updated_at": "2026-12-11T05:52:58.743Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 1115,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1.6,
-    "options_deribit": 1.6,
-    "fng_sentiment": 0.92,
-    "etf_capital_flow": 1.6,
+    "macro_equities": 1.46,
+    "options_deribit": 1.44,
+    "fng_sentiment": 1.46,
+    "etf_capital_flow": 1.45,
     "funding_squeeze": 0.65,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "macro_equities",
-    "options_deribit",
-    "etf_capital_flow"
+    "fng_sentiment",
+    "etf_capital_flow",
+    "options_deribit"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": 2,
-    "world_macro_crypto_divergence": 2,
-    "deribit_options_pain_delta": 2,
-    "fng_extreme_positioning_delta": -3,
+    "switch_callback_verdict": 1,
+    "world_macro_crypto_divergence": 1,
+    "deribit_options_pain_delta": 1,
+    "fng_extreme_positioning_delta": 1,
     "oi_funding_snapshot_delta": -5,
-    "binance_official_event_alpha": 8,
-    "world_headline_desk_take": 8,
-    "session_liquidity_clock_delta": 2,
+    "binance_official_event_alpha": 6,
+    "world_headline_desk_take": 6,
+    "session_liquidity_clock_delta": 1,
     "relative_strength_pair_delta": -5,
-    "intraday_reversal_delta_tape": 2,
+    "intraday_reversal_delta_tape": 1,
     "perp_spot_basis_arbitrage": -5,
     "altcoin_momentum_rotation": -5,
     "neg_funding_basis": -5,
     "ls_crowding_radar": -5,
     "crowded_pos_funding_vs_spot": -5,
-    "volume_dominance_bstocks": 8,
+    "volume_dominance_bstocks": 6,
     "whale_quiet_volume": -5,
     "eth_btc_leverage_density": -5,
     "taker_flow_imbalance": -5,
     "oversold_capitulation_watch": -5,
-    "defillama_protocol_rev": 8,
-    "defillama_stablecoin_flow": 8,
-    "defillama_chain_tvl_rotation": 8,
-    "cross_asset_macro_tape": 8
+    "defillama_protocol_rev": 6,
+    "defillama_stablecoin_flow": 6,
+    "defillama_chain_tvl_rotation": 6,
+    "cross_asset_macro_tape": 6
   },
   "recent_winners": [
     {
@@ -69,7 +70,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5326,
+      "views": 5328,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
