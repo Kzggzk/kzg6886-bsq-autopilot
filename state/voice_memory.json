@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-12T15:43:02.773Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 1974,
+  "updated_at": "2026-12-12T15:48:07.083Z",
+  "mature_sample_count": 118,
+  "baseline_median_views": 1975,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.09,
     "options_deribit": 1.57,
-    "fng_sentiment": 0.97,
+    "fng_sentiment": 0.96,
     "etf_capital_flow": 1.03,
     "funding_squeeze": 1.15,
     "intraday_reversal": 0.65
@@ -44,13 +44,13 @@
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6595,
+      "views": 6596,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
     {
       "id": "396700958951718",
-      "views": 5952,
+      "views": 5954,
       "likes": 3,
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
@@ -68,7 +68,7 @@
     },
     {
       "id": "396713248214200",
-      "views": 5332,
+      "views": 5333,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
