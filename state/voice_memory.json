@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T12:04:03.055Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 2020,
+  "updated_at": "2026-12-12T12:09:07.573Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 2022,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 1,
+    "macro_equities": 1.06,
     "options_deribit": 1.53,
     "fng_sentiment": 1.21,
     "etf_capital_flow": 1,
@@ -32,7 +32,7 @@
     "neg_funding_basis": 4,
     "ls_crowding_radar": 4,
     "crowded_pos_funding_vs_spot": 0,
-    "volume_dominance_bstocks": 0,
+    "volume_dominance_bstocks": 1,
     "whale_quiet_volume": 0,
     "eth_btc_leverage_density": 0,
     "taker_flow_imbalance": 0,
@@ -40,7 +40,7 @@
     "defillama_protocol_rev": 0,
     "defillama_stablecoin_flow": 0,
     "defillama_chain_tvl_rotation": 0,
-    "cross_asset_macro_tape": 0
+    "cross_asset_macro_tape": 1
   },
   "recent_winners": [
     {
@@ -62,16 +62,16 @@
       "snippet": "NSA 现在连找漏洞都想管了？路透 12 月 6 日：NSA 正考虑限制 AI 破解密码学的研究，形式未定，HN 吵到 "
     },
     {
+      "id": "397761441065209",
+      "views": 5333,
+      "likes": 0,
+      "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
+    },
+    {
       "id": "396713248214200",
       "views": 5332,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
-    },
-    {
-      "id": "397761441065209",
-      "views": 5329,
-      "likes": 0,
-      "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     }
   ]
 }
