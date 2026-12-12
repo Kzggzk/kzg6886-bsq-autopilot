@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12T13:18:17.182Z",
-  "mature_sample_count": 116,
-  "baseline_median_views": 2027,
+  "updated_at": "2026-12-12T13:38:51.364Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 2026,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 1.12,
     "options_deribit": 1.53,
     "fng_sentiment": 1.21,
-    "etf_capital_flow": 1.01,
+    "etf_capital_flow": 1.03,
     "funding_squeeze": 1.3,
     "intraday_reversal": 0.65
   },
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "396921772849448",
-      "views": 6593,
+      "views": 6595,
       "likes": 4,
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "397761441065209",
-      "views": 5358,
+      "views": 5363,
       "likes": 0,
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     },
