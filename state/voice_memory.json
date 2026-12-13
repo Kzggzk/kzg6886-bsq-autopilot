@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T16:14:17.240Z",
+  "updated_at": "2026-12-13T16:19:27.268Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 2038,
-  "pending_6h": 0,
+  "baseline_median_views": 2030,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 0.96,
+    "fng_sentiment": 0.87,
     "etf_capital_flow": 1.21,
-    "funding_squeeze": 1.06,
-    "intraday_reversal": 1.08
+    "funding_squeeze": 1.07,
+    "intraday_reversal": 1.09
   },
   "top_human_themes": [
     "etf_capital_flow"
@@ -61,13 +61,13 @@
     },
     {
       "id": "398352440304374",
-      "views": 5797,
+      "views": 5799,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
     {
       "id": "397761441065209",
-      "views": 5448,
+      "views": 5449,
       "likes": 0,
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     }
