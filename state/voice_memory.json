@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T16:47:56.326Z",
+  "updated_at": "2026-12-13T17:07:55.052Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 2034,
+  "baseline_median_views": 2025,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 0.9,
-    "etf_capital_flow": 1.2,
-    "funding_squeeze": 1.1,
+    "fng_sentiment": 0.93,
+    "etf_capital_flow": 1.21,
+    "funding_squeeze": 1.11,
     "intraday_reversal": 1.09
   },
   "top_human_themes": [
@@ -28,8 +28,8 @@
     "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": 1,
-    "neg_funding_basis": 1,
-    "ls_crowding_radar": 1,
+    "neg_funding_basis": 2,
+    "ls_crowding_radar": 2,
     "crowded_pos_funding_vs_spot": 1,
     "volume_dominance_bstocks": -5,
     "whale_quiet_volume": 1,
@@ -62,7 +62,7 @@
     },
     {
       "id": "398352440304374",
-      "views": 5827,
+      "views": 5836,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
