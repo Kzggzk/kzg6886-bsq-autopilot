@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13T23:50:44.145Z",
+  "updated_at": "2026-12-13T23:55:47.549Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
-  "pending_6h": 6,
+  "pending_6h": 5,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 5907,
+      "views": 5909,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "397452942703642",
-      "views": 4762,
+      "views": 4763,
       "likes": 2,
       "snippet": "离谱，十年美债飙到5.03%、十年国债压在1.54%，利差拉爆349bp，日元捅破160.7，下周欧央行还要加息，高估值"
     },
