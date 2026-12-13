@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-13T19:23:08.688Z",
+  "updated_at": "2026-12-13T19:52:48.875Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 1981,
+  "baseline_median_views": 1954,
   "pending_6h": 4,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 1.04,
-    "etf_capital_flow": 1.25,
-    "funding_squeeze": 1.2,
-    "intraday_reversal": 1.12
+    "fng_sentiment": 1.08,
+    "etf_capital_flow": 1.26,
+    "funding_squeeze": 1.23,
+    "intraday_reversal": 1.13
   },
   "top_human_themes": [
     "etf_capital_flow",
@@ -19,24 +19,24 @@
   "detector_boosts": {
     "switch_callback_verdict": 3,
     "world_macro_crypto_divergence": -2,
-    "deribit_options_pain_delta": 1,
+    "deribit_options_pain_delta": 2,
     "fng_extreme_positioning_delta": 2,
-    "oi_funding_snapshot_delta": 2,
+    "oi_funding_snapshot_delta": 3,
     "binance_official_event_alpha": -1,
     "world_headline_desk_take": -1,
     "session_liquidity_clock_delta": -2,
-    "relative_strength_pair_delta": 2,
+    "relative_strength_pair_delta": 3,
     "intraday_reversal_delta_tape": 3,
-    "perp_spot_basis_arbitrage": 2,
-    "altcoin_momentum_rotation": 2,
+    "perp_spot_basis_arbitrage": 3,
+    "altcoin_momentum_rotation": 3,
     "neg_funding_basis": 3,
     "ls_crowding_radar": 3,
-    "crowded_pos_funding_vs_spot": 2,
+    "crowded_pos_funding_vs_spot": 3,
     "volume_dominance_bstocks": -5,
-    "whale_quiet_volume": 2,
-    "eth_btc_leverage_density": 2,
-    "taker_flow_imbalance": 2,
-    "oversold_capitulation_watch": 2,
+    "whale_quiet_volume": 3,
+    "eth_btc_leverage_density": 3,
+    "taker_flow_imbalance": 3,
+    "oversold_capitulation_watch": 3,
     "defillama_protocol_rev": 4,
     "defillama_stablecoin_flow": 4,
     "defillama_chain_tvl_rotation": 4,
@@ -50,14 +50,8 @@
       "snippet": "今晚美股不是看加不加息，是看两份文件：美联储点阵图，和英伟达迟交的季报。 纳指100期货跌1.1%，标普期货跌0.6%，"
     },
     {
-      "id": "396700958951718",
-      "views": 5954,
-      "likes": 3,
-      "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
-    },
-    {
       "id": "398352440304374",
-      "views": 5867,
+      "views": 5868,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -72,6 +66,12 @@
       "views": 5335,
       "likes": 6,
       "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
+    },
+    {
+      "id": "397398932323650",
+      "views": 5333,
+      "likes": 0,
+      "snippet": "公链彻底被应用干翻了。刚拉DefiLlama七天手续费， $AAVE 狂收4925万反超Circle，Polymarke"
     }
   ]
 }
