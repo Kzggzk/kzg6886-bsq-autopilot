@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-13T04:06:58.314Z",
+  "updated_at": "2026-12-13T04:37:56.559Z",
   "mature_sample_count": 117,
   "baseline_median_views": 2083,
   "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 1.09,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.47,
+    "fng_sentiment": 1.49,
     "etf_capital_flow": 1.15,
     "funding_squeeze": 1.27,
     "intraday_reversal": 1.06
