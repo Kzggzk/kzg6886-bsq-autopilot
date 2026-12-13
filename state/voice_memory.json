@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-13T21:12:53.523Z",
+  "updated_at": "2026-12-13T21:32:51.165Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 924,
-  "pending_6h": 6,
+  "baseline_median_views": 800,
+  "pending_6h": 7,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 5875,
+      "views": 5879,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -63,16 +63,16 @@
       "snippet": "公链彻底被应用干翻了。刚拉DefiLlama七天手续费， $AAVE 狂收4925万反超Circle，Polymarke"
     },
     {
-      "id": "397275051664244",
-      "views": 5280,
-      "likes": 1,
-      "snippet": "英伟达文件交了，博通数字也炸了，AI今晚先看订单。 英伟达赶在死线前交了延迟的10-Q，明说SEC、司法部、商务部都在查"
-    },
-    {
       "id": "397452942703642",
       "views": 4762,
       "likes": 2,
       "snippet": "离谱，十年美债飙到5.03%、十年国债压在1.54%，利差拉爆349bp，日元捅破160.7，下周欧央行还要加息，高估值"
+    },
+    {
+      "id": "397752811601716",
+      "views": 4472,
+      "likes": 0,
+      "snippet": "签名号称256位，结果量子机一来居然扛不住？钱包和链上资产，安全是不是得重算？"
     }
   ]
 }
