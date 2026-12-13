@@ -2265,3 +2265,4 @@
 {"ts":"2026-12-13T11:15:58.793Z","bj":"2026-12-13 19:15:58 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-13T11:21:03.576Z","bj":"2026-12-13 19:21:03 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-13T11:26:08.440Z","bj":"2026-12-13 19:26:08 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
+{"ts":"2026-12-13T11:31:13.177Z","bj":"2026-12-13 19:31:13 BJ","event":"skipped_spacing","minsSinceLast":1.1,"minGap":32,"heat":{"score":92,"regime":"hot","drivers":["14个活跃币波动>=10%","7个极端费率","标普-3.16%","VIX 23.3","恐贪7","突发消息2条"]}}
