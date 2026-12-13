@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T17:47:52.229Z",
+  "updated_at": "2026-12-13T18:07:56.254Z",
   "mature_sample_count": 116,
   "baseline_median_views": 2031,
-  "pending_6h": 1,
+  "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 0.99,
+    "fng_sentiment": 1,
     "etf_capital_flow": 1.22,
-    "funding_squeeze": 1.19,
+    "funding_squeeze": 1.2,
     "intraday_reversal": 1.09
   },
   "top_human_themes": [
@@ -55,14 +55,8 @@
       "snippet": "安全线这周到处漏水？Solana刚澄清共识不受BN254影响，Bitkey又爆八千多邮箱泄露"
     },
     {
-      "id": "396568243211121",
-      "views": 5871,
-      "likes": 4,
-      "snippet": "NSA 现在连找漏洞都想管了？路透 12 月 6 日：NSA 正考虑限制 AI 破解密码学的研究，形式未定，HN 吵到 "
-    },
-    {
       "id": "398352440304374",
-      "views": 5844,
+      "views": 5852,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -71,6 +65,12 @@
       "views": 5451,
       "likes": 0,
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
+    },
+    {
+      "id": "396713248214200",
+      "views": 5335,
+      "likes": 6,
+      "snippet": "明晚美联储议息、周四晚间紧接着出11月美国CPI，CNBC刚统计 $BTC 波动率已经超过FTX那会儿，金融时报调查45"
     }
   ]
 }
