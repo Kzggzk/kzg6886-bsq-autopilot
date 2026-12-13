@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T03:06:06.240Z",
+  "updated_at": "2026-12-13T03:11:10.265Z",
   "mature_sample_count": 118,
   "baseline_median_views": 2062,
   "pending_6h": 2,
   "theme_multipliers": {
     "macro_equities": 1.1,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.4,
+    "fng_sentiment": 1.42,
     "etf_capital_flow": 1.16,
-    "funding_squeeze": 1.27,
+    "funding_squeeze": 1.28,
     "intraday_reversal": 1.07
   },
   "top_human_themes": [
@@ -65,7 +65,7 @@
     },
     {
       "id": "397761441065209",
-      "views": 5428,
+      "views": 5430,
       "likes": 0,
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     },
