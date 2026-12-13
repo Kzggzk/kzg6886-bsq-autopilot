@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-13T02:40:44.565Z",
+  "updated_at": "2026-12-13T02:45:48.789Z",
   "mature_sample_count": 118,
   "baseline_median_views": 2060,
   "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 1.1,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.37,
+    "fng_sentiment": 1.38,
     "etf_capital_flow": 1.16,
-    "funding_squeeze": 1.24,
+    "funding_squeeze": 1.25,
     "intraday_reversal": 1.07
   },
   "top_human_themes": [
@@ -31,8 +31,8 @@
     "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 2,
     "altcoin_momentum_rotation": 2,
-    "neg_funding_basis": 3,
-    "ls_crowding_radar": 3,
+    "neg_funding_basis": 4,
+    "ls_crowding_radar": 4,
     "crowded_pos_funding_vs_spot": 2,
     "volume_dominance_bstocks": 1,
     "whale_quiet_volume": 2,
