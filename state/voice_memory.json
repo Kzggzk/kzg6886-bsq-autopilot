@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T19:27:58.118Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-14T19:33:03.754Z",
+  "mature_sample_count": 116,
   "baseline_median_views": 800,
-  "pending_6h": 2,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -58,19 +58,19 @@
     },
     {
       "id": "398697741521758",
-      "views": 5311,
+      "views": 5313,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
     {
       "id": "398811967173243",
-      "views": 4742,
+      "views": 4750,
       "likes": 5,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
       "id": "398451952842332",
-      "views": 4630,
+      "views": 4631,
       "likes": 1,
       "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
     }
