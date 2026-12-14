@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T07:44:12.699Z",
-  "mature_sample_count": 117,
+  "updated_at": "2026-12-14T07:49:17.488Z",
+  "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
   "theme_multipliers": {
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 6005,
+      "views": 6008,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "398680500995530",
-      "views": 5207,
+      "views": 5268,
       "likes": 5,
       "snippet": "拿了九个月，1932万美元ETH清掉，亏了728.1万。结果今天ETH居然还翻红，卖在恐惧指数6，这单是真扛不住了。"
     },
