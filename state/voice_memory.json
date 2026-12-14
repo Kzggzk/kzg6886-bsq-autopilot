@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T16:48:05.491Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-14T17:17:52.116Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -58,7 +58,7 @@
     },
     {
       "id": "398697741521758",
-      "views": 5159,
+      "views": 5214,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
