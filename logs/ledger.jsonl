@@ -2482,3 +2482,4 @@
 {"ts":"2026-12-14T14:33:47.079Z","bj":"2026-12-14 22:33:47 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-14T14:38:51.716Z","bj":"2026-12-14 22:38:51 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-14T14:43:56.166Z","bj":"2026-12-14 22:43:56 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
+{"ts":"2026-12-14T14:49:00.996Z","bj":"2026-12-14 22:49:00 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
