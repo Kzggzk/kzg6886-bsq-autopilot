@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:43:37.340Z",
+  "updated_at": "2026-12-14T23:48:45.531Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 8,
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 6057,
+      "views": 6058,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -57,20 +57,20 @@
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     },
     {
-      "id": "398697741521758",
-      "views": 5444,
-      "likes": 1,
-      "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
-    },
-    {
       "id": "398811967173243",
-      "views": 5433,
+      "views": 5455,
       "likes": 5,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
+      "id": "398697741521758",
+      "views": 5449,
+      "likes": 1,
+      "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
+    },
+    {
       "id": "398451952842332",
-      "views": 4641,
+      "views": 4643,
       "likes": 1,
       "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
     }
