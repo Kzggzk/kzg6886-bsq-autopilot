@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T13:38:51.584Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-14T14:07:56.163Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -63,16 +63,16 @@
       "snippet": "离谱，十年美债飙到5.03%、十年国债压在1.54%，利差拉爆349bp，日元捅破160.7，下周欧央行还要加息，高估值"
     },
     {
-      "id": "398451952842332",
-      "views": 4580,
-      "likes": 1,
-      "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
-    },
-    {
       "id": "398697741521758",
-      "views": 4479,
+      "views": 4603,
       "likes": 0,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
+    },
+    {
+      "id": "398451952842332",
+      "views": 4584,
+      "likes": 1,
+      "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
     }
   ]
 }
