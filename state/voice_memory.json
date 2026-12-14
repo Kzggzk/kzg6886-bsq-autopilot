@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T16:08:03.262Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-14T16:37:56.475Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 6051,
+      "views": 6052,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
@@ -58,7 +58,7 @@
     },
     {
       "id": "398697741521758",
-      "views": 5035,
+      "views": 5120,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "398451952842332",
-      "views": 4613,
+      "views": 4620,
       "likes": 1,
       "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
     }
