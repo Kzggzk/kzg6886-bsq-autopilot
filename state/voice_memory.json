@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T12:58:57.334Z",
-  "mature_sample_count": 116,
+  "updated_at": "2026-12-14T13:27:49.433Z",
+  "mature_sample_count": 117,
   "baseline_median_views": 800,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -46,13 +46,13 @@
   "recent_winners": [
     {
       "id": "398352440304374",
-      "views": 6030,
+      "views": 6034,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
     {
       "id": "397761441065209",
-      "views": 5460,
+      "views": 5461,
       "likes": 0,
       "snippet": "街边比特币ATM你还当换币窗口？巴尔的摩刚起诉了Bitstop和Express BTM，调查称至少45%的现金存款涉嫌诈"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "398451952842332",
-      "views": 4568,
+      "views": 4574,
       "likes": 1,
       "snippet": "币安净流入冲两年高，结果以太坊恐慌抛售居然只涨1.35%到1482，见过？"
     },
