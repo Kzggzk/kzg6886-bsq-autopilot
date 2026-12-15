@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T02:32:02.015Z",
+  "updated_at": "2026-12-15T02:37:06.779Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
-  "pending_6h": 4,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
@@ -46,8 +46,8 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 6349,
-      "likes": 5,
+      "views": 6369,
+      "likes": 6,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "id": "398697741521758",
-      "views": 5563,
+      "views": 5566,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
