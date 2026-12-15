@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:32:47.168Z",
+  "updated_at": "2026-12-15T16:37:51.479Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -46,33 +46,33 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 8424,
+      "views": 8431,
       "likes": 6,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
       "id": "398352440304374",
-      "views": 6076,
+      "views": 6077,
       "likes": 6,
       "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     },
     {
       "id": "398697741521758",
-      "views": 5987,
+      "views": 5989,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
     {
-      "id": "398784918985767",
-      "views": 5978,
-      "likes": 3,
-      "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
-    },
-    {
       "id": "398858672198691",
-      "views": 5974,
+      "views": 5982,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
+    },
+    {
+      "id": "398784918985767",
+      "views": 5982,
+      "likes": 3,
+      "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
     }
   ]
 }
