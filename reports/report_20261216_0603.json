@@ -1,0 +1,174 @@
+{
+  "generated_at_bj": "2026-12-16 06:03:55 BJ",
+  "window_6h": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "window_24h": {
+    "count": 2,
+    "totalViews": 402,
+    "avgViews": 201,
+    "medViews": 201,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 2
+  },
+  "img24": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "txt24": {
+    "count": 2,
+    "totalViews": 402,
+    "avgViews": 201,
+    "medViews": 201,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 2
+  },
+  "top5": [
+    {
+      "id": "398937342590784",
+      "tsMs": 1797288012000,
+      "published_bj": "2026-12-15 06:40:12 BJ",
+      "views": 269,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 1,
+      "engRatePct": 0.372,
+      "factCheck": "PENDING",
+      "hasImage": false,
+      "len": 123,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "810亿美元对500亿美元，两家头部AI公司的商业化节奏彻底劈叉了。 ​ Anthr",
+      "webLink": "https://www.binance.com/zh-CN/square/post/398937342590784"
+    },
+    {
+      "id": "398929944907131",
+      "tsMs": 1797286206000,
+      "published_bj": "2026-12-15 06:10:06 BJ",
+      "views": 133,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 1,
+      "engRatePct": 0.752,
+      "factCheck": "PENDING",
+      "hasImage": false,
+      "len": 109,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "公开测试网都还没上线，资本已经开始抢筹码了。 ​ 专注后量子密码学的QMS Netw",
+      "webLink": "https://www.binance.com/zh-CN/square/post/398929944907131"
+    }
+  ],
+  "recent_6h": [],
+  "voice_memory": {
+    "updated_at": "2026-12-15T22:03:56.744Z",
+    "mature_sample_count": 118,
+    "baseline_median_views": 800,
+    "pending_6h": 0,
+    "theme_multipliers": {
+      "macro_equities": 0.65,
+      "options_deribit": 1,
+      "fng_sentiment": 1.6,
+      "etf_capital_flow": 1.6,
+      "funding_squeeze": 1.6,
+      "intraday_reversal": 1.47
+    },
+    "top_human_themes": [
+      "fng_sentiment",
+      "etf_capital_flow",
+      "funding_squeeze",
+      "intraday_reversal"
+    ],
+    "detector_boosts": {
+      "switch_callback_verdict": 7,
+      "world_macro_crypto_divergence": 1,
+      "deribit_options_pain_delta": 4,
+      "fng_extreme_positioning_delta": 8,
+      "oi_funding_snapshot_delta": 7,
+      "binance_official_event_alpha": 2,
+      "world_headline_desk_take": 2,
+      "session_liquidity_clock_delta": 1,
+      "relative_strength_pair_delta": 7,
+      "intraday_reversal_delta_tape": 7,
+      "perp_spot_basis_arbitrage": 7,
+      "altcoin_momentum_rotation": 7,
+      "neg_funding_basis": 8,
+      "ls_crowding_radar": 8,
+      "crowded_pos_funding_vs_spot": 7,
+      "volume_dominance_bstocks": -5,
+      "whale_quiet_volume": 7,
+      "eth_btc_leverage_density": 7,
+      "taker_flow_imbalance": 7,
+      "oversold_capitulation_watch": 7,
+      "defillama_protocol_rev": 8,
+      "defillama_stablecoin_flow": 8,
+      "defillama_chain_tvl_rotation": 8,
+      "cross_asset_macro_tape": -5
+    },
+    "recent_winners": [
+      {
+        "id": "398811967173243",
+        "views": 8953,
+        "likes": 6,
+        "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
+      },
+      {
+        "id": "398784918985767",
+        "views": 6170,
+        "likes": 3,
+        "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
+      },
+      {
+        "id": "398858672198691",
+        "views": 6112,
+        "likes": 2,
+        "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
+      },
+      {
+        "id": "398352440304374",
+        "views": 6078,
+        "likes": 6,
+        "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
+      },
+      {
+        "id": "398697741521758",
+        "views": 6038,
+        "likes": 1,
+        "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
+      }
+    ]
+  }
+}
