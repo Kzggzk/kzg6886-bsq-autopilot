@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T13:34:00.335Z",
+  "updated_at": "2026-12-15T13:39:05.416Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -9,7 +9,7 @@
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
-    "intraday_reversal": 1.41
+    "intraday_reversal": 1.42
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 8160,
+      "views": 8166,
       "likes": 6,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
@@ -58,7 +58,7 @@
     },
     {
       "id": "398697741521758",
-      "views": 5935,
+      "views": 5936,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "398858672198691",
-      "views": 5559,
+      "views": 5561,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     }
