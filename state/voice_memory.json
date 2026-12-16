@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:34:20.655Z",
+  "updated_at": "2026-12-16T11:39:24.966Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -46,19 +46,19 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 12646,
+      "views": 12671,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
       "id": "398784918985767",
-      "views": 6924,
+      "views": 6928,
       "likes": 3,
       "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
     },
     {
       "id": "398858672198691",
-      "views": 6416,
+      "views": 6420,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "398850084095980",
-      "views": 6143,
+      "views": 6148,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     }
