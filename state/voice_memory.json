@@ -1,58 +1,57 @@
 {
-  "updated_at": "2026-12-17T07:35:32.284Z",
-  "mature_sample_count": 118,
-  "baseline_median_views": 800,
+  "updated_at": "2026-12-17T07:40:36.633Z",
+  "mature_sample_count": 103,
+  "baseline_median_views": 1859,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 1.6,
-    "etf_capital_flow": 1.6,
-    "funding_squeeze": 1.6,
-    "intraday_reversal": 1.51
+    "fng_sentiment": 1.49,
+    "etf_capital_flow": 1.32,
+    "funding_squeeze": 1.24,
+    "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "fng_sentiment",
     "etf_capital_flow",
-    "funding_squeeze",
-    "intraday_reversal"
+    "funding_squeeze"
   ],
   "detector_boosts": {
-    "switch_callback_verdict": 8,
-    "world_macro_crypto_divergence": 1,
-    "deribit_options_pain_delta": 4,
-    "fng_extreme_positioning_delta": 8,
-    "oi_funding_snapshot_delta": 8,
-    "binance_official_event_alpha": 2,
-    "world_headline_desk_take": 2,
-    "session_liquidity_clock_delta": 1,
-    "relative_strength_pair_delta": 8,
-    "intraday_reversal_delta_tape": 8,
-    "perp_spot_basis_arbitrage": 8,
-    "altcoin_momentum_rotation": 8,
-    "neg_funding_basis": 8,
-    "ls_crowding_radar": 8,
-    "crowded_pos_funding_vs_spot": 8,
+    "switch_callback_verdict": 0,
+    "world_macro_crypto_divergence": -5,
+    "deribit_options_pain_delta": 2,
+    "fng_extreme_positioning_delta": 5,
+    "oi_funding_snapshot_delta": -1,
+    "binance_official_event_alpha": 0,
+    "world_headline_desk_take": 0,
+    "session_liquidity_clock_delta": -5,
+    "relative_strength_pair_delta": -1,
+    "intraday_reversal_delta_tape": 0,
+    "perp_spot_basis_arbitrage": -1,
+    "altcoin_momentum_rotation": -1,
+    "neg_funding_basis": 3,
+    "ls_crowding_radar": 3,
+    "crowded_pos_funding_vs_spot": -1,
     "volume_dominance_bstocks": -5,
-    "whale_quiet_volume": 8,
-    "eth_btc_leverage_density": 8,
-    "taker_flow_imbalance": 8,
-    "oversold_capitulation_watch": 8,
-    "defillama_protocol_rev": 8,
-    "defillama_stablecoin_flow": 8,
-    "defillama_chain_tvl_rotation": 8,
+    "whale_quiet_volume": -1,
+    "eth_btc_leverage_density": -1,
+    "taker_flow_imbalance": -1,
+    "oversold_capitulation_watch": -1,
+    "defillama_protocol_rev": 4,
+    "defillama_stablecoin_flow": 4,
+    "defillama_chain_tvl_rotation": 4,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 15880,
+      "views": 15889,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
       "id": "398850084095980",
-      "views": 7589,
+      "views": 7590,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     },
@@ -69,10 +68,10 @@
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     },
     {
-      "id": "398697741521758",
-      "views": 6566,
-      "likes": 1,
-      "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
+      "id": "398352440304374",
+      "views": 6091,
+      "likes": 6,
+      "snippet": "比特币ETF一周净流入5.71亿美元，结束连续六周流出。结果现货才47723，资金费率0.032个基点，一年化才0.35"
     }
   ]
 }
