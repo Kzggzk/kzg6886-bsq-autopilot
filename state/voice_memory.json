@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:39:40.602Z",
+  "updated_at": "2026-12-17T19:44:45.317Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -9,7 +9,7 @@
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
-    "intraday_reversal": 1.53
+    "intraday_reversal": 1.54
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -52,7 +52,7 @@
     },
     {
       "id": "398850084095980",
-      "views": 7973,
+      "views": 7977,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "398858672198691",
-      "views": 7373,
+      "views": 7378,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     },
