@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:28:17.257Z",
+  "updated_at": "2026-12-19T11:33:21.333Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 0,
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 18562,
+      "views": 18563,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
@@ -58,19 +58,19 @@
     },
     {
       "id": "398784918985767",
-      "views": 8186,
+      "views": 8188,
       "likes": 3,
       "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
     },
     {
       "id": "398858672198691",
-      "views": 7934,
+      "views": 7935,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     },
     {
       "id": "398697741521758",
-      "views": 7197,
+      "views": 7199,
       "likes": 1,
       "snippet": "手续费1680万一天，七天过1亿，结果币价居然不动。Tether先吃饱了，Circle一天687万，Hyperliqui"
     }
