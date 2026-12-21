@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T11:27:02.535Z",
-  "mature_sample_count": 118,
-  "baseline_median_views": 1974,
-  "pending_6h": 0,
+  "updated_at": "2026-12-21T11:32:07.001Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 1995,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 1.41,
-    "etf_capital_flow": 1.25,
-    "funding_squeeze": 1.54,
+    "fng_sentiment": 1.39,
+    "etf_capital_flow": 1.24,
+    "funding_squeeze": 1.53,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
@@ -20,7 +20,7 @@
     "switch_callback_verdict": -1,
     "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": 4,
-    "fng_extreme_positioning_delta": 7,
+    "fng_extreme_positioning_delta": 6,
     "oi_funding_snapshot_delta": 1,
     "binance_official_event_alpha": -1,
     "world_headline_desk_take": -1,
@@ -29,17 +29,17 @@
     "intraday_reversal_delta_tape": -1,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": 1,
-    "neg_funding_basis": 8,
-    "ls_crowding_radar": 8,
+    "neg_funding_basis": 7,
+    "ls_crowding_radar": 7,
     "crowded_pos_funding_vs_spot": 1,
     "volume_dominance_bstocks": -5,
     "whale_quiet_volume": 1,
     "eth_btc_leverage_density": 1,
     "taker_flow_imbalance": 1,
     "oversold_capitulation_watch": 1,
-    "defillama_protocol_rev": 4,
-    "defillama_stablecoin_flow": 4,
-    "defillama_chain_tvl_rotation": 4,
+    "defillama_protocol_rev": 3,
+    "defillama_stablecoin_flow": 3,
+    "defillama_chain_tvl_rotation": 3,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
@@ -51,13 +51,13 @@
     },
     {
       "id": "398850084095980",
-      "views": 9194,
+      "views": 9195,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     },
     {
       "id": "401190931847269",
-      "views": 8955,
+      "views": 9028,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
@@ -69,7 +69,7 @@
     },
     {
       "id": "398858672198691",
-      "views": 8213,
+      "views": 8214,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     }
