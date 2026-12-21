@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T11:32:07.001Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 1995,
+  "updated_at": "2026-12-21T12:02:53.547Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 1998,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
     "fng_sentiment": 1.39,
-    "etf_capital_flow": 1.24,
-    "funding_squeeze": 1.53,
+    "etf_capital_flow": 1.23,
+    "funding_squeeze": 1.59,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
@@ -20,23 +20,23 @@
     "switch_callback_verdict": -1,
     "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": 4,
-    "fng_extreme_positioning_delta": 6,
-    "oi_funding_snapshot_delta": 1,
+    "fng_extreme_positioning_delta": 7,
+    "oi_funding_snapshot_delta": 2,
     "binance_official_event_alpha": -1,
     "world_headline_desk_take": -1,
     "session_liquidity_clock_delta": -5,
-    "relative_strength_pair_delta": 1,
+    "relative_strength_pair_delta": 2,
     "intraday_reversal_delta_tape": -1,
-    "perp_spot_basis_arbitrage": 1,
-    "altcoin_momentum_rotation": 1,
-    "neg_funding_basis": 7,
-    "ls_crowding_radar": 7,
-    "crowded_pos_funding_vs_spot": 1,
+    "perp_spot_basis_arbitrage": 2,
+    "altcoin_momentum_rotation": 2,
+    "neg_funding_basis": 8,
+    "ls_crowding_radar": 8,
+    "crowded_pos_funding_vs_spot": 2,
     "volume_dominance_bstocks": -5,
-    "whale_quiet_volume": 1,
-    "eth_btc_leverage_density": 1,
-    "taker_flow_imbalance": 1,
-    "oversold_capitulation_watch": 1,
+    "whale_quiet_volume": 2,
+    "eth_btc_leverage_density": 2,
+    "taker_flow_imbalance": 2,
+    "oversold_capitulation_watch": 2,
     "defillama_protocol_rev": 3,
     "defillama_stablecoin_flow": 3,
     "defillama_chain_tvl_rotation": 3,
@@ -45,31 +45,31 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 19375,
+      "views": 19379,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
-      "id": "398850084095980",
-      "views": 9195,
-      "likes": 5,
-      "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
-    },
-    {
       "id": "401190931847269",
-      "views": 9028,
+      "views": 9371,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
     {
+      "id": "398850084095980",
+      "views": 9199,
+      "likes": 5,
+      "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
+    },
+    {
       "id": "398784918985767",
-      "views": 8506,
+      "views": 8507,
       "likes": 3,
       "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
     },
     {
       "id": "398858672198691",
-      "views": 8214,
+      "views": 8218,
       "likes": 2,
       "snippet": "这滚雪球速度确实有点吓人。 ​ Anthropic CEO Dario Amodei刚亲口摊牌，两年前AI给模型研发提速"
     }
