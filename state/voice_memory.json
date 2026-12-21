@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T13:08:02.651Z",
-  "mature_sample_count": 116,
-  "baseline_median_views": 1934,
-  "pending_6h": 1,
+  "updated_at": "2026-12-21T13:37:49.659Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 2040,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
-    "fng_sentiment": 1.44,
-    "etf_capital_flow": 1.27,
+    "fng_sentiment": 1.36,
+    "etf_capital_flow": 1.21,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
   },
@@ -37,9 +37,9 @@
     "eth_btc_leverage_density": 2,
     "taker_flow_imbalance": 2,
     "oversold_capitulation_watch": 2,
-    "defillama_protocol_rev": 4,
-    "defillama_stablecoin_flow": 4,
-    "defillama_chain_tvl_rotation": 4,
+    "defillama_protocol_rev": 3,
+    "defillama_stablecoin_flow": 3,
+    "defillama_chain_tvl_rotation": 3,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
@@ -51,13 +51,13 @@
     },
     {
       "id": "401190931847269",
-      "views": 10013,
+      "views": 10220,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
     {
       "id": "398850084095980",
-      "views": 9199,
+      "views": 9200,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     },
