@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T19:17:47.373Z",
+  "updated_at": "2026-12-21T19:37:52.602Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 1955,
-  "pending_6h": 2,
+  "baseline_median_views": 1853,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.35,
-    "fng_sentiment": 1.42,
-    "etf_capital_flow": 1.28,
+    "options_deribit": 1.43,
+    "fng_sentiment": 1.5,
+    "etf_capital_flow": 1.35,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
   },
@@ -21,7 +21,7 @@
     "switch_callback_verdict": 0,
     "world_macro_crypto_divergence": -5,
     "deribit_options_pain_delta": 7,
-    "fng_extreme_positioning_delta": 7,
+    "fng_extreme_positioning_delta": 8,
     "oi_funding_snapshot_delta": 2,
     "binance_official_event_alpha": 0,
     "world_headline_desk_take": 0,
@@ -38,9 +38,9 @@
     "eth_btc_leverage_density": 2,
     "taker_flow_imbalance": 2,
     "oversold_capitulation_watch": 2,
-    "defillama_protocol_rev": 4,
-    "defillama_stablecoin_flow": 4,
-    "defillama_chain_tvl_rotation": 4,
+    "defillama_protocol_rev": 5,
+    "defillama_stablecoin_flow": 5,
+    "defillama_chain_tvl_rotation": 5,
     "cross_asset_macro_tape": -5
   },
   "recent_winners": [
@@ -52,7 +52,7 @@
     },
     {
       "id": "401190931847269",
-      "views": 11693,
+      "views": 11728,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },

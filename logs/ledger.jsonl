@@ -4408,3 +4408,4 @@
 {"ts":"2026-12-21T18:47:55.724Z","bj":"2026-12-22 02:47:55 BJ","event":"skipped_spacing","minsSinceLast":2.9,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["BTC波动5.2%","17个活跃币波动>=10%","11个极端费率","标普+5.09%","恐贪14","突发消息4条"]}}
 {"ts":"2026-12-21T18:48:54.371Z","bj":"2026-12-22 02:48:54 BJ","event":"skipped_spacing","minsSinceLast":3.9,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["BTC波动5.2%","17个活跃币波动>=10%","11个极端费率","标普+5.08%","恐贪14","突发消息4条"]}}
 {"ts":"2026-12-21T19:17:47.374Z","bj":"2026-12-22 03:17:47 BJ","event":"skipped_spacing","minsSinceLast":12.7,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["BTC波动5.2%","18个活跃币波动>=10%","10个极端费率","标普+5.02%","恐贪14","突发消息4条"]}}
+{"ts":"2026-12-21T19:37:52.603Z","bj":"2026-12-22 03:37:52 BJ","event":"skipped_spacing","minsSinceLast":12.8,"minGap":32,"heat":{"score":100,"regime":"hot","drivers":["BTC波动5.2%","17个活跃币波动>=10%","9个极端费率","标普+5%","恐贪14","突发消息5条"]}}
