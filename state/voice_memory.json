@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:21:57.846Z",
+  "updated_at": "2026-12-21T11:27:02.535Z",
   "mature_sample_count": 118,
   "baseline_median_views": 1974,
   "pending_6h": 0,
@@ -8,7 +8,7 @@
     "options_deribit": 1,
     "fng_sentiment": 1.41,
     "etf_capital_flow": 1.25,
-    "funding_squeeze": 1.53,
+    "funding_squeeze": 1.54,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
@@ -29,8 +29,8 @@
     "intraday_reversal_delta_tape": -1,
     "perp_spot_basis_arbitrage": 1,
     "altcoin_momentum_rotation": 1,
-    "neg_funding_basis": 7,
-    "ls_crowding_radar": 7,
+    "neg_funding_basis": 8,
+    "ls_crowding_radar": 8,
     "crowded_pos_funding_vs_spot": 1,
     "volume_dominance_bstocks": -5,
     "whale_quiet_volume": 1,
@@ -45,7 +45,7 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 19374,
+      "views": 19375,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
@@ -57,7 +57,7 @@
     },
     {
       "id": "401190931847269",
-      "views": 8905,
+      "views": 8955,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
