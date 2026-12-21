@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-21T08:33:19.094Z",
+  "updated_at": "2026-12-21T08:38:23.840Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1906,
+  "baseline_median_views": 1910,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
     "fng_sentiment": 1.46,
     "etf_capital_flow": 1.29,
-    "funding_squeeze": 1.52,
+    "funding_squeeze": 1.53,
     "intraday_reversal": 0.66
   },
   "top_human_themes": [
@@ -45,7 +45,7 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 19365,
+      "views": 19366,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
