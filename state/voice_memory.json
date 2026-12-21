@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T12:32:52.829Z",
-  "mature_sample_count": 116,
-  "baseline_median_views": 1998,
-  "pending_6h": 1,
+  "updated_at": "2026-12-21T13:02:57.977Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 1995,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1,
     "fng_sentiment": 1.39,
-    "etf_capital_flow": 1.23,
+    "etf_capital_flow": 1.24,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
   },
@@ -45,13 +45,13 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 19380,
+      "views": 19386,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
     {
       "id": "401190931847269",
-      "views": 9688,
+      "views": 9971,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
@@ -63,7 +63,7 @@
     },
     {
       "id": "398784918985767",
-      "views": 8511,
+      "views": 8514,
       "likes": 3,
       "snippet": "真没想到，华尔街对Anthropic居然连一家唱空的都没有。 ​ 上市静默期刚解禁，高盛和摩根士丹利带头，至少9家机构周"
     },
