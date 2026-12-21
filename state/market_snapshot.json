@@ -1,63 +1,63 @@
 {
-  "ts": "2026-12-21T02:00:11.443Z",
+  "ts": "2026-12-21T02:05:16.355Z",
   "fng": 14,
   "deribitBtcPc": 0.79,
   "majors": {
     "BTCUSDT": {
-      "mark": 46063.9,
-      "oiUsdM": 5168.7910186211,
-      "fundPct": -0.000733,
-      "longPct": 68.81,
-      "takerRatio": 0.8005,
-      "volM": 8953.4340056
+      "mark": 46036.1,
+      "oiUsdM": 5168.8774662107,
+      "fundPct": -0.0010890000000000001,
+      "longPct": 69.89999999999999,
+      "takerRatio": 1.069,
+      "volM": 8963.19399987
     },
     "ETHUSDT": {
-      "mark": 1518.12,
-      "oiUsdM": 4294.915690629599,
-      "fundPct": -0.000922,
-      "longPct": 58.26,
-      "takerRatio": 0.7759,
-      "volM": 6651.7573251
+      "mark": 1516.47,
+      "oiUsdM": 4288.5150302241,
+      "fundPct": -0.0010190000000000002,
+      "longPct": 60.01,
+      "takerRatio": 0.9521,
+      "volM": 6651.9024999700005
     },
     "SOLUSDT": {
-      "mark": 59.03119343,
-      "oiUsdM": 548.4567378988736,
-      "fundPct": 0.002194,
-      "longPct": 73.65,
-      "takerRatio": 0.7021,
-      "volM": 1152.2061025613
+      "mark": 59.1,
+      "oiUsdM": 548.1116548080001,
+      "fundPct": 0.002147,
+      "longPct": 73.85000000000001,
+      "takerRatio": 1.1751,
+      "volM": 1154.950820526
     },
     "BNBUSDT": {
-      "mark": 448.07124427,
-      "oiUsdM": 239.1022641627631,
+      "mark": 448.12758489,
+      "oiUsdM": 239.10661987755282,
       "fundPct": 0,
-      "longPct": 69.45,
-      "takerRatio": 0.9524,
-      "volM": 185.466085117
+      "longPct": 69.76,
+      "takerRatio": 1.1348,
+      "volM": 185.736400997
     },
     "XRPUSDT": {
-      "mark": 0.7705,
-      "oiUsdM": 183.06739092275,
-      "fundPct": 0.0031940000000000002,
-      "longPct": 69.07,
-      "takerRatio": 0.6663,
-      "volM": 380.0820959393
+      "mark": 0.7706,
+      "oiUsdM": 183.08676622866,
+      "fundPct": 0.003336,
+      "longPct": 69.11,
+      "takerRatio": 1.2358,
+      "volM": 379.4253527917
     },
     "HYPEUSDT": {
-      "mark": 66.6259454,
-      "oiUsdM": 324.0978398867766,
+      "mark": 66.618,
+      "oiUsdM": 324.2917540782,
       "fundPct": 0.005,
-      "longPct": 64.71000000000001,
-      "takerRatio": 0.6841,
-      "volM": 311.2726421247
+      "longPct": 64.74,
+      "takerRatio": 1.0306,
+      "volM": 312.50042588875004
     },
     "PAXGUSDT": {
-      "mark": 3646.51,
-      "oiUsdM": 66.19895768409,
-      "fundPct": 0.001106,
-      "longPct": 68.44,
-      "takerRatio": 1.0784,
-      "volM": 13.3727930715
+      "mark": 3640.91,
+      "oiUsdM": 66.08600085087,
+      "fundPct": 0.0008280000000000001,
+      "longPct": 68.24,
+      "takerRatio": 0.8373,
+      "volM": 13.4869783696
     }
   }
 }
