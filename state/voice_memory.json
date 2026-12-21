@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T06:53:56.327Z",
+  "updated_at": "2026-12-21T06:59:00.142Z",
   "mature_sample_count": 117,
-  "baseline_median_views": 1072,
+  "baseline_median_views": 1148,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
@@ -9,7 +9,7 @@
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
-    "intraday_reversal": 1.18
+    "intraday_reversal": 1.1
   },
   "top_human_themes": [
     "fng_sentiment",
@@ -19,13 +19,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": 5,
-    "world_macro_crypto_divergence": -1,
+    "world_macro_crypto_divergence": -2,
     "deribit_options_pain_delta": 4,
     "fng_extreme_positioning_delta": 8,
     "oi_funding_snapshot_delta": 5,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
-    "session_liquidity_clock_delta": -1,
+    "session_liquidity_clock_delta": -2,
     "relative_strength_pair_delta": 5,
     "intraday_reversal_delta_tape": 5,
     "perp_spot_basis_arbitrage": 5,
@@ -52,7 +52,7 @@
     },
     {
       "id": "398850084095980",
-      "views": 9169,
+      "views": 9171,
       "likes": 5,
       "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
     },
