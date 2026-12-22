@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T05:53:37.333Z",
+  "updated_at": "2026-12-22T05:58:42.060Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1747,
-  "pending_6h": 1,
+  "baseline_median_views": 1777,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.59,
+    "fng_sentiment": 1.56,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
@@ -70,7 +70,7 @@
     },
     {
       "id": "401316269168868",
-      "views": 8335,
+      "views": 8355,
       "likes": 2,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     }
