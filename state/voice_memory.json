@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:51:10.043Z",
+  "updated_at": "2026-12-22T02:56:15.079Z",
   "mature_sample_count": 118,
   "baseline_median_views": 800,
   "pending_6h": 7,
@@ -52,7 +52,7 @@
     },
     {
       "id": "401190931847269",
-      "views": 12088,
+      "views": 12090,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
