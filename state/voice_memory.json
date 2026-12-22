@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-22T05:58:42.060Z",
+  "updated_at": "2026-12-22T06:03:46.670Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1777,
+  "baseline_median_views": 1815,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.56,
+    "fng_sentiment": 1.53,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
@@ -46,7 +46,7 @@
   "recent_winners": [
     {
       "id": "398811967173243",
-      "views": 19392,
+      "views": 19393,
       "likes": 8,
       "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "401316269168868",
-      "views": 8355,
+      "views": 8378,
       "likes": 2,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     }
