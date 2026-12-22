@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T05:48:33.412Z",
+  "updated_at": "2026-12-22T05:53:37.333Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1722,
+  "baseline_median_views": 1747,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1.6,
-    "fng_sentiment": 1.6,
+    "fng_sentiment": 1.59,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "options_deribit",
-    "fng_sentiment",
     "etf_capital_flow",
-    "funding_squeeze"
+    "funding_squeeze",
+    "fng_sentiment"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 2,
@@ -52,7 +52,7 @@
     },
     {
       "id": "401190931847269",
-      "views": 12158,
+      "views": 12159,
       "likes": 8,
       "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "401316269168868",
-      "views": 8321,
+      "views": 8335,
       "likes": 2,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     }
