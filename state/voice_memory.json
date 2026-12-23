@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T05:44:04.732Z",
+  "updated_at": "2026-12-23T05:49:09.040Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1975,
+  "baseline_median_views": 1994,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.56,
-    "fng_sentiment": 1.41,
+    "options_deribit": 1.55,
+    "fng_sentiment": 1.39,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 1
@@ -58,13 +58,13 @@
     },
     {
       "id": "401536238334694",
-      "views": 12519,
+      "views": 12522,
       "likes": 4,
       "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
     },
     {
       "id": "401316269168868",
-      "views": 12306,
+      "views": 12311,
       "likes": 4,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     },
