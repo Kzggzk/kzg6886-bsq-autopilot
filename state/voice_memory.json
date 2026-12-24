@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T15:22:49.793Z",
-  "mature_sample_count": 118,
-  "baseline_median_views": 2071,
-  "pending_6h": 0,
+  "updated_at": "2026-12-24T15:27:55.066Z",
+  "mature_sample_count": 117,
+  "baseline_median_views": 2093,
+  "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.51,
-    "fng_sentiment": 1.34,
+    "options_deribit": 1.49,
+    "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 1
   },
   "top_human_themes": [
+    "fng_sentiment",
     "etf_capital_flow",
     "funding_squeeze",
-    "options_deribit",
-    "fng_sentiment"
+    "options_deribit"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 4,
     "world_macro_crypto_divergence": -2,
     "deribit_options_pain_delta": 8,
-    "fng_extreme_positioning_delta": 7,
+    "fng_extreme_positioning_delta": 8,
     "oi_funding_snapshot_delta": 4,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
@@ -52,7 +52,7 @@
     },
     {
       "id": "401536238334694",
-      "views": 13541,
+      "views": 13544,
       "likes": 4,
       "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
     },
