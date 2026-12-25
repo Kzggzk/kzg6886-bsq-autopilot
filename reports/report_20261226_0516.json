@@ -1,0 +1,131 @@
+{
+  "generated_at_bj": "2026-12-26 05:16:18 BJ",
+  "window_6h": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "window_24h": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "img24": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "txt24": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "top5": [],
+  "recent_6h": [],
+  "voice_memory": {
+    "updated_at": "2026-12-25T21:16:19.714Z",
+    "mature_sample_count": 118,
+    "baseline_median_views": 2150,
+    "pending_6h": 0,
+    "theme_multipliers": {
+      "macro_equities": 0.65,
+      "options_deribit": 1.46,
+      "fng_sentiment": 1.6,
+      "etf_capital_flow": 1.6,
+      "funding_squeeze": 1.6,
+      "intraday_reversal": 1
+    },
+    "top_human_themes": [
+      "fng_sentiment",
+      "etf_capital_flow",
+      "funding_squeeze",
+      "options_deribit"
+    ],
+    "detector_boosts": {
+      "switch_callback_verdict": 4,
+      "world_macro_crypto_divergence": -2,
+      "deribit_options_pain_delta": 7,
+      "fng_extreme_positioning_delta": 8,
+      "oi_funding_snapshot_delta": 4,
+      "binance_official_event_alpha": 2,
+      "world_headline_desk_take": 2,
+      "session_liquidity_clock_delta": -2,
+      "relative_strength_pair_delta": 4,
+      "intraday_reversal_delta_tape": 4,
+      "perp_spot_basis_arbitrage": 4,
+      "altcoin_momentum_rotation": 4,
+      "neg_funding_basis": 8,
+      "ls_crowding_radar": 8,
+      "crowded_pos_funding_vs_spot": 4,
+      "volume_dominance_bstocks": -5,
+      "whale_quiet_volume": 4,
+      "eth_btc_leverage_density": 4,
+      "taker_flow_imbalance": 4,
+      "oversold_capitulation_watch": 4,
+      "defillama_protocol_rev": 8,
+      "defillama_stablecoin_flow": 8,
+      "defillama_chain_tvl_rotation": 8,
+      "cross_asset_macro_tape": -5
+    },
+    "recent_winners": [
+      {
+        "id": "398811967173243",
+        "views": 19405,
+        "likes": 8,
+        "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
+      },
+      {
+        "id": "401536238334694",
+        "views": 13717,
+        "likes": 4,
+        "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
+      },
+      {
+        "id": "401190931847269",
+        "views": 12827,
+        "likes": 8,
+        "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
+      },
+      {
+        "id": "401316269168868",
+        "views": 12655,
+        "likes": 4,
+        "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
+      },
+      {
+        "id": "398850084095980",
+        "views": 9218,
+        "likes": 5,
+        "snippet": "半年走了104亿美元 $USDT ，结果Tether至今只冻了6个钱包。 ​ 链上追踪刚扒穿，克里姆林宫支持的支付公司直"
+      }
+    ]
+  }
+}
