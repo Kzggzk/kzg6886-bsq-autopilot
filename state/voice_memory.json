@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T04:03:48.665Z",
+  "updated_at": "2026-12-28T04:32:54.876Z",
   "mature_sample_count": 117,
   "baseline_median_views": 2095,
-  "pending_6h": 1,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
     "options_deribit": 1.5,
@@ -64,13 +64,13 @@
     },
     {
       "id": "401316269168868",
-      "views": 12673,
+      "views": 12674,
       "likes": 4,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     },
     {
       "id": "402369368845331",
-      "views": 10230,
+      "views": 10233,
       "likes": 3,
       "snippet": "美军把进攻性网络行动直接外包给私企了？ ​ 五角大楼刚发布2026网络战略，正式告别过去以防御为主的路线，专门开了条新口"
     }
