@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T16:59:00.631Z",
+  "updated_at": "2026-12-28T17:04:04.451Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 2116,
+  "baseline_median_views": 2121,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.49,
+    "options_deribit": 1.48,
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
@@ -70,7 +70,7 @@
     },
     {
       "id": "402369368845331",
-      "views": 10329,
+      "views": 10332,
       "likes": 3,
       "snippet": "美军把进攻性网络行动直接外包给私企了？ ​ 五角大楼刚发布2026网络战略，正式告别过去以防御为主的路线，专门开了条新口"
     }
