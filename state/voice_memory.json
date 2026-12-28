@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T11:32:59.893Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 2095,
-  "pending_6h": 1,
+  "updated_at": "2026-12-28T12:02:52.780Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 2073,
+  "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.5,
+    "options_deribit": 1.52,
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
@@ -52,7 +52,7 @@
     },
     {
       "id": "401536238334694",
-      "views": 13866,
+      "views": 13867,
       "likes": 4,
       "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
     },
@@ -64,13 +64,13 @@
     },
     {
       "id": "401316269168868",
-      "views": 12676,
+      "views": 12677,
       "likes": 4,
       "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
     },
     {
       "id": "402369368845331",
-      "views": 10299,
+      "views": 10302,
       "likes": 3,
       "snippet": "美军把进攻性网络行动直接外包给私企了？ ​ 五角大楼刚发布2026网络战略，正式告别过去以防御为主的路线，专门开了条新口"
     }
