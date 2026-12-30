@@ -6796,3 +6796,4 @@
 {"ts":"2026-12-30T12:02:52.227Z","bj":"2026-12-30 20:02:52 BJ","event":"skipped_spacing","minsSinceLast":2.8,"minGap":32,"heat":{"score":80,"regime":"hot","drivers":["22个活跃币波动>=10%","8个极端费率","恐贪10","突发消息5条"]}}
 {"ts":"2026-12-30T12:32:50.931Z","bj":"2026-12-30 20:32:50 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2026-12-30T12:37:55.498Z","bj":"2026-12-30 20:37:55 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
+{"ts":"2026-12-30T12:42:59.797Z","bj":"2026-12-30 20:42:59 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
