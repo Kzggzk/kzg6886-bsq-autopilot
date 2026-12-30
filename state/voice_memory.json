@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-30T14:48:28.647Z",
+  "updated_at": "2026-12-30T14:53:33.990Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 1967,
+  "baseline_median_views": 1996,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.6,
+    "options_deribit": 1.58,
     "fng_sentiment": 1.6,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.6,
     "intraday_reversal": 1
   },
   "top_human_themes": [
-    "options_deribit",
     "fng_sentiment",
     "etf_capital_flow",
-    "funding_squeeze"
+    "funding_squeeze",
+    "options_deribit"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 4,
