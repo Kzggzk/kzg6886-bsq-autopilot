@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-30T11:33:11.521Z",
-  "mature_sample_count": 117,
-  "baseline_median_views": 2335,
+  "updated_at": "2026-12-30T12:02:52.226Z",
+  "mature_sample_count": 116,
+  "baseline_median_views": 2193,
   "pending_6h": 1,
   "theme_multipliers": {
     "macro_equities": 0.65,
-    "options_deribit": 1.35,
-    "fng_sentiment": 1.51,
-    "etf_capital_flow": 1.58,
-    "funding_squeeze": 1.5,
+    "options_deribit": 1.44,
+    "fng_sentiment": 1.6,
+    "etf_capital_flow": 1.6,
+    "funding_squeeze": 1.6,
     "intraday_reversal": 1
   },
   "top_human_themes": [
-    "etf_capital_flow",
     "fng_sentiment",
+    "etf_capital_flow",
     "funding_squeeze",
     "options_deribit"
   ],
   "detector_boosts": {
     "switch_callback_verdict": 4,
     "world_macro_crypto_divergence": -2,
-    "deribit_options_pain_delta": 6,
-    "fng_extreme_positioning_delta": 7,
+    "deribit_options_pain_delta": 7,
+    "fng_extreme_positioning_delta": 8,
     "oi_funding_snapshot_delta": 4,
     "binance_official_event_alpha": 2,
     "world_headline_desk_take": 2,
@@ -30,8 +30,8 @@
     "intraday_reversal_delta_tape": 4,
     "perp_spot_basis_arbitrage": 4,
     "altcoin_momentum_rotation": 4,
-    "neg_funding_basis": 7,
-    "ls_crowding_radar": 7,
+    "neg_funding_basis": 8,
+    "ls_crowding_radar": 8,
     "crowded_pos_funding_vs_spot": 4,
     "volume_dominance_bstocks": -5,
     "whale_quiet_volume": 4,
@@ -52,7 +52,7 @@
     },
     {
       "id": "401536238334694",
-      "views": 13882,
+      "views": 13883,
       "likes": 4,
       "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
     },
@@ -70,7 +70,7 @@
     },
     {
       "id": "402369368845331",
-      "views": 10378,
+      "views": 10380,
       "likes": 3,
       "snippet": "美军把进攻性网络行动直接外包给私企了？ ​ 五角大楼刚发布2026网络战略，正式告别过去以防御为主的路线，专门开了条新口"
     }
