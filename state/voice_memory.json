@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-31T19:43:50.046Z",
+  "updated_at": "2026-12-31T19:48:54.887Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 2503,
+  "baseline_median_views": 2506,
   "pending_6h": 0,
   "theme_multipliers": {
     "macro_equities": 0.96,
     "options_deribit": 1.26,
     "fng_sentiment": 1.1,
     "etf_capital_flow": 1.48,
-    "funding_squeeze": 1.41,
+    "funding_squeeze": 1.4,
     "intraday_reversal": 0.72
   },
   "top_human_themes": [
