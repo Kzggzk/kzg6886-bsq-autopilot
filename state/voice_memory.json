@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T23:06:53.027Z",
+  "updated_at": "2027-01-01T23:11:57.745Z",
   "mature_sample_count": 118,
-  "baseline_median_views": 2786,
+  "baseline_median_views": 2795,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 0.9,
+    "macro_equities": 0.89,
     "options_deribit": 1.08,
-    "fng_sentiment": 0.99,
-    "etf_capital_flow": 1.52,
+    "fng_sentiment": 0.98,
+    "etf_capital_flow": 1.51,
     "funding_squeeze": 1.26,
     "intraday_reversal": 0.73
   },
@@ -31,7 +31,7 @@
     "neg_funding_basis": 4,
     "ls_crowding_radar": 4,
     "crowded_pos_funding_vs_spot": 0,
-    "volume_dominance_bstocks": -1,
+    "volume_dominance_bstocks": -2,
     "whale_quiet_volume": 0,
     "eth_btc_leverage_density": 0,
     "taker_flow_imbalance": 0,
@@ -39,7 +39,7 @@
     "defillama_protocol_rev": 7,
     "defillama_stablecoin_flow": 7,
     "defillama_chain_tvl_rotation": 7,
-    "cross_asset_macro_tape": -1
+    "cross_asset_macro_tape": -2
   },
   "recent_winners": [
     {
