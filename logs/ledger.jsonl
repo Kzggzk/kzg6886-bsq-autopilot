@@ -7245,3 +7245,4 @@
 {"ts":"2027-01-01T06:43:55.409Z","bj":"2027-01-01 14:43:55 BJ","event":"skipped_spacing","minsSinceLast":3.8,"minGap":23,"heat":{"score":92,"regime":"hot","drivers":["BTC波动5.4%","13个活跃币波动>=10%","10个极端费率","标普-1.53%","恐贪19"]}}
 {"ts":"2027-01-01T07:03:54.268Z","bj":"2027-01-01 15:03:54 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
 {"ts":"2027-01-01T07:08:59.261Z","bj":"2027-01-01 15:08:59 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
+{"ts":"2027-01-01T07:14:03.930Z","bj":"2027-01-01 15:14:03 BJ","event":"skipped_anti_ai_no_template_fallback","reason":"queue/ empty and Cloud LLM unavailable; JS template engine permanently killed to prevent AI slop","llm_configured":false}
