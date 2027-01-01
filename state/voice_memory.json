@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01T04:32:52.179Z",
+  "updated_at": "2027-01-01T05:02:57.116Z",
   "mature_sample_count": 116,
-  "baseline_median_views": 2642,
-  "pending_6h": 2,
+  "baseline_median_views": 2644,
+  "pending_6h": 3,
   "theme_multipliers": {
     "macro_equities": 0.93,
     "options_deribit": 1.19,
     "fng_sentiment": 1.04,
     "etf_capital_flow": 1.6,
     "funding_squeeze": 1.33,
-    "intraday_reversal": 0.73
+    "intraday_reversal": 0.65
   },
   "top_human_themes": [
     "etf_capital_flow",
@@ -18,13 +18,13 @@
   ],
   "detector_boosts": {
     "switch_callback_verdict": 2,
-    "world_macro_crypto_divergence": -2,
+    "world_macro_crypto_divergence": -3,
     "deribit_options_pain_delta": 4,
     "fng_extreme_positioning_delta": 3,
     "oi_funding_snapshot_delta": 0,
     "binance_official_event_alpha": 4,
     "world_headline_desk_take": 4,
-    "session_liquidity_clock_delta": -2,
+    "session_liquidity_clock_delta": -3,
     "relative_strength_pair_delta": 0,
     "intraday_reversal_delta_tape": 2,
     "perp_spot_basis_arbitrage": 0,
