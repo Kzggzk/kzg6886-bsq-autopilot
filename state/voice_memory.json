@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T09:43:44.518Z",
+  "updated_at": "2027-01-02T09:48:49.067Z",
   "mature_sample_count": 118,
   "baseline_median_views": 2807,
   "pending_6h": 0,
   "theme_multipliers": {
-    "macro_equities": 0.9,
+    "macro_equities": 0.91,
     "options_deribit": 1.08,
     "fng_sentiment": 0.98,
     "etf_capital_flow": 1.32,
@@ -50,7 +50,7 @@
     },
     {
       "id": "401536238334694",
-      "views": 13895,
+      "views": 13897,
       "likes": 4,
       "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
     },
