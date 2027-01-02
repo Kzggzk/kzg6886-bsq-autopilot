@@ -1,0 +1,193 @@
+{
+  "generated_at_bj": "2027-01-03 00:00:51 BJ",
+  "window_6h": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "window_24h": {
+    "count": 3,
+    "totalViews": 10535,
+    "avgViews": 3512,
+    "medViews": 3600,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "img24": {
+    "count": 0,
+    "totalViews": 0,
+    "avgViews": 0,
+    "medViews": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "txt24": {
+    "count": 3,
+    "totalViews": 10535,
+    "avgViews": 3512,
+    "medViews": 3600,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0,
+    "over5k": 0,
+    "over5kPct": 0,
+    "pending": 0
+  },
+  "top5": [
+    {
+      "id": "405386071809729",
+      "tsMs": 1798862408000,
+      "published_bj": "2027-01-02 12:00:08 BJ",
+      "views": 3624,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 1,
+      "engRatePct": 0.028,
+      "factCheck": "PASS",
+      "hasImage": false,
+      "len": 140,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "这操作挺微妙。 ​ 特朗普嘴上嫌没必要、拒绝签字，结果也没否决，国会全票通过的对华芯",
+      "webLink": "https://www.binance.com/zh-CN/square/post/405386071809729"
+    },
+    {
+      "id": "405393437376346",
+      "tsMs": 1798864207000,
+      "published_bj": "2027-01-02 12:30:07 BJ",
+      "views": 3600,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 1,
+      "engRatePct": 0.028,
+      "factCheck": "PASS",
+      "hasImage": false,
+      "len": 82,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "真把别的赛道吸干了。PitchBook刚出的2026年数据，美国初创公司全年融了61",
+      "webLink": "https://www.binance.com/zh-CN/square/post/405393437376346"
+    },
+    {
+      "id": "405400820843692",
+      "tsMs": 1798866009000,
+      "published_bj": "2027-01-02 13:00:09 BJ",
+      "views": 3311,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "quotes": 0,
+      "eng": 1,
+      "engRatePct": 0.03,
+      "factCheck": "clean",
+      "hasImage": false,
+      "len": 54,
+      "category": "live_post",
+      "source": "external_or_manual",
+      "detector": "external_or_manual",
+      "ev": null,
+      "snippet": "机构真撤了？美国比特币现货ETF上市后首次年度净流出，全年流出72.9亿美元创纪录，",
+      "webLink": "https://www.binance.com/zh-CN/square/post/405400820843692"
+    }
+  ],
+  "recent_6h": [],
+  "voice_memory": {
+    "updated_at": "2027-01-02T16:00:53.388Z",
+    "mature_sample_count": 118,
+    "baseline_median_views": 3076,
+    "pending_6h": 0,
+    "theme_multipliers": {
+      "macro_equities": 0.83,
+      "options_deribit": 0.98,
+      "fng_sentiment": 0.89,
+      "etf_capital_flow": 1.2,
+      "funding_squeeze": 1.14,
+      "intraday_reversal": 0.75
+    },
+    "top_human_themes": [
+      "etf_capital_flow",
+      "funding_squeeze"
+    ],
+    "detector_boosts": {
+      "switch_callback_verdict": 0,
+      "world_macro_crypto_divergence": -3,
+      "deribit_options_pain_delta": 1,
+      "fng_extreme_positioning_delta": 0,
+      "oi_funding_snapshot_delta": -1,
+      "binance_official_event_alpha": 0,
+      "world_headline_desk_take": 0,
+      "session_liquidity_clock_delta": -3,
+      "relative_strength_pair_delta": -1,
+      "intraday_reversal_delta_tape": 0,
+      "perp_spot_basis_arbitrage": -1,
+      "altcoin_momentum_rotation": -1,
+      "neg_funding_basis": 2,
+      "ls_crowding_radar": 2,
+      "crowded_pos_funding_vs_spot": -1,
+      "volume_dominance_bstocks": -2,
+      "whale_quiet_volume": -1,
+      "eth_btc_leverage_density": -1,
+      "taker_flow_imbalance": -1,
+      "oversold_capitulation_watch": -1,
+      "defillama_protocol_rev": 3,
+      "defillama_stablecoin_flow": 3,
+      "defillama_chain_tvl_rotation": 3,
+      "cross_asset_macro_tape": -2
+    },
+    "recent_winners": [
+      {
+        "id": "398811967173243",
+        "views": 19410,
+        "likes": 8,
+        "snippet": "没想到居然压了七周。 ​ 美国国安局NSA介入协调，把OpenAI和Anthropic原本要发的加密漏洞警告硬生生往后推"
+      },
+      {
+        "id": "401536238334694",
+        "views": 13898,
+        "likes": 4,
+        "snippet": "风水轮流转，这波居然让英特尔捡了个大漏。 ​ 英伟达几款对华合规AI芯片刚因为审查停发，字节、阿里和腾讯转头就向英特尔给"
+      },
+      {
+        "id": "401190931847269",
+        "views": 12840,
+        "likes": 8,
+        "snippet": "真没想到2026年底跨链桥还能出这种低级漏洞。 ​ 黑客在doge.gay跨链桥直接绕过充值校验，凭空印出2后面带24个"
+      },
+      {
+        "id": "401316269168868",
+        "views": 12692,
+        "likes": 4,
+        "snippet": "真没想到最后关头还能这么玩。 ​ 趁着明年一月新国会换届前，美国参议院共和党人周日凌晨居然连夜打包批完超100名特朗普政"
+      },
+      {
+        "id": "402369368845331",
+        "views": 10404,
+        "likes": 3,
+        "snippet": "美军把进攻性网络行动直接外包给私企了？ ​ 五角大楼刚发布2026网络战略，正式告别过去以防御为主的路线，专门开了条新口"
+      }
+    ]
+  }
+}
